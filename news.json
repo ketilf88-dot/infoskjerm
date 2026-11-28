@@ -1,8 +1,9 @@
 {
- "updated": "2026-11-28T13:35:37.522705+00:00",
+ "updated": "2026-11-28T21:19:09.772823+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -109,6 +110,16 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
+   "title": "Argentina’s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
+   "source": "gCaptain Offshore",
+   "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) – Argentina’s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback...",
+   "img": "",
+   "date": "2026-11-28T14:58:06+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
    "title": "U.S. Holds Historic Deep-Sea Mining Lease Sale",
    "source": "gCaptain Offshore",
    "summary": "The Trump administration on Thursday completed the first-ever U.S. offshore critical minerals lease auction, drawing $6 million in high bids for more than 31.5 million acres of seabed off American...",
@@ -179,56 +190,6 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "U.S. Shipbuilding Delays Push Empire Wind’s First Power Into 2027",
-   "source": "gCaptain Offshore",
-   "summary": "Delays involving U.S.-built support vessels have pushed back turbine installation at Equinor’s Empire Wind offshore wind project off New York, with first power now expected in the first half of...",
-   "img": "",
-   "date": "2026-10-29T16:39:42+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Seamec lands fresh DSV charter offshore India",
-   "source": "Splash247",
-   "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-buil",
-   "img": "https://splash247.com/wp-content/uploads/2025/06/Seamec-III-Seamec.jpg",
-   "date": "2026-11-27T13:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Netherlands opens 2GW offshore wind tender",
-   "source": "Splash247",
-   "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development",
-   "img": "https://splash247.com/wp-content/uploads/2025/11/Alpha-Ventus-offshore-wind.jpg",
-   "date": "2026-11-27T12:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "EDT Offshore kicks off fleet renewal with subsea newbuild",
-   "source": "Splash247",
-   "summary": "Cyprus-based EDT Offshore has ordered a subsea construction vessel at China’s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities. The Limassol-headquartered owner has signed a contract with ",
-   "img": "https://splash247.com/wp-content/uploads/2026/11/EDT-Offshore-subsea-vessel-newbuild.jpg",
-   "date": "2026-11-27T11:05:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
-   "source": "Splash247",
-   "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish gas transmission operator Enagás and its ",
-   "img": "https://splash247.com/wp-content/uploads/2024/05/Wood-workers.jpg",
-   "date": "2026-11-27T09:20:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Saipem wins Equinor extension for Njord subsea drone services through 2034",
    "source": "World Oil",
    "summary": "",
@@ -259,21 +220,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "ConocoPhillips to Exit Norway in $4.43 Billion Deal with Vaar Energi",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "summary": "",
-   "img": "",
-   "date": "2026-11-23T19:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Equinor Extends Saipem's Subsea Robotics Contract off Norway",
    "source": "Offshore Engineer Magazine",
    "summary": "",
    "img": "",
    "date": "2026-11-24T12:13:59+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Mermaid launches i-DECOM for dismantling in the North Sea",
+   "source": "Inspenet",
+   "summary": "",
+   "img": "",
+   "date": "2026-11-23T20:41:36+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -306,24 +267,44 @@
    "date": "2026-11-23T15:09:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "Brava takes control of Pescada fields cluster offshore Brazil",
-   "source": "Offshore Magazine",
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "ExxonMobil signs off on $4 billion FID as new discovery signals more oil potential at Angolan offshore block",
+   "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-11-21T19:44:34+00:00"
+   "date": "2026-11-24T14:44:31+00:00"
   },
   {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "$2.3 billion integrated LNG-to-power project on the development agenda in South Africa",
-   "source": "Offshore Energy",
+   "title": "Etu Energias acquires interests in Angola’s offshore blocks 14 and 14K",
+   "source": "Yahoo Finance",
    "summary": "",
    "img": "",
-   "date": "2026-11-24T10:06:57+00:00"
+   "date": "2026-11-23T10:27:58+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "I tårer etter seier mot Molde – bekrefter enighet med ny klubb",
+   "source": "NRK Trøndelag",
+   "summary": "Kampen mellom Rosenborg og Molde ser ut til å ha vært Freyr Alexanderssons siste.",
+   "img": "",
+   "date": "2026-11-28T19:11:20+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Molde tapte viktig oppgjør i kampen om europaplass",
+   "source": "NRK Trøndelag",
+   "summary": "Molde tapte 1–2 mot Rosenborg og ligger nå seks poeng bak trønderne i kampen om europaplassene.",
+   "img": "",
+   "date": "2026-11-28T19:04:25+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -339,71 +320,31 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Tjoelmem loeveni jïh maanagïertem rïhpesti",
+   "title": "Gen-Z sendes på telefonkurs",
    "source": "NRK Trøndelag",
-   "summary": "Ij mubpie-tjïeltenåejvie baantem bietskieh, men soehpenje-tjoelmem loeveni gosse Luvlege maanagïertem rïhpesti Plaassjesne.",
+   "summary": "Mange under 30 år vegrer seg for telefonsamtaler uten forvarsel. Nå må nyansatte på kurs for å lære seg å snakke sammen.",
    "img": "",
-   "date": "2026-11-27T18:44:54+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Trondheim Kino utsatt for dataangrep: – Vi beklager på det sterkeste",
-   "source": "NRK Trøndelag",
-   "summary": "Flere personopplysninger har kommet på avveie.",
-   "img": "",
-   "date": "2026-11-27T16:07:33+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Frontkollisjon på E14 – to barn til sykehus med alvorlige skader",
-   "source": "NRK Trøndelag",
-   "summary": "Flere personer er skadd etter frontkollisjonen på E14 i Stjørdal. Vegen åpnet igjen kl. 19.27.",
-   "img": "",
-   "date": "2026-11-27T13:39:33+00:00"
+   "date": "2026-11-28T06:47:07+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Ler av stortalentets feiring etter Klæbo-knusing: – Plutselig får han to i promille",
+   "title": "Alarmen går hos politiet: – Ungdommen er bruk og kast for disse nettverkene",
    "source": "NRK",
-   "summary": "Oskar Opstad Vike knuste Johannes Høsflot Klæbo på sprinten i Ruka. Så feiret 22-åringen på en måte som kommer til å bli husket.",
-   "img": "https://gfx.nrk.no/4osdshLDMu4ykT__BT14KQrAUFAzq8J6svyMqKnBp6tg.jpg",
-   "date": "2026-11-28T12:05:22+00:00"
+   "summary": "Kriminelle nettverk lokker sårbare tenåringer med raske penger og status. – Når du først er involvert, er det vanskelig å komme seg ut, advarer politiet etter flere alvorlige rettssaker.",
+   "img": "https://gfx.nrk.no/50uKzB8Guhtby9WnH9HLogdJj2u15X7pr196jnF_hWuQ.jpg",
+   "date": "2026-11-28T21:02:21+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Slik snudde de trenden og ble best i landet: – Jeg unner alle å være her",
+   "title": "Brenner i grisefjøs: – Alle dyra blir avlivet",
    "source": "NRK",
-   "summary": "På ungdomsskolen satt Mari Svendsen (18) mye alene. Nå utdanner hun seg til sveiser – og er en del av forklaringen på hvorfor Troms har færrest unge utenfor arbeidslivet i landet.",
-   "img": "https://gfx.nrk.no/WbsCsOqnK9V8uCu5i4JUrA8vQXgG5-u4QEztmOFmr_gg.jpg",
-   "date": "2026-11-28T12:01:02+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Stjerneskudd i tårer etter nedtur: – Roter det til",
-   "source": "NRK",
-   "summary": "Milla Grosberghaugen Andreassen gikk en gnistrende kvalifisering i klassisksprinten i Ruka, men i kvartfinalen gikk det meste galt for 21-åringen.",
-   "img": "https://gfx.nrk.no/3mNxIHuG8996kZYacF08CQ-qJvzDRIOoRfz1kt6V8LmQ.jpg",
-   "date": "2026-11-28T11:02:45+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ja, United kan faktisk rykke ned",
-   "source": "NRK",
-   "summary": "Premier League er ikke lenger idiotsikker for de største.",
-   "img": "https://gfx.nrk.no/PqaxAY_6XuWcftmgBViS9gm-xsxndkEMj98cpDtkRwNA.jpg",
-   "date": "2026-11-28T07:27:43+00:00"
+   "summary": "Det ble startet evakuering av flere hundre griser. Nå må de avlives.",
+   "img": "https://gfx.nrk.no/sdSnLEgExvMcMfLhwpc-7Qj8KvJcR6DPECCL3aTA7Zmg.jpg",
+   "date": "2026-11-28T18:21:46+00:00"
   }
  ]
 }
