@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:19:09.772823+00:00",
+ "updated": "2026-11-29T02:23:13.343567+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy",
@@ -270,21 +270,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "ExxonMobil signs off on $4 billion FID as new discovery signals more oil potential at Angolan offshore block",
+   "title": "$2.3 billion integrated LNG-to-power project on the development agenda in South Africa",
    "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-11-24T14:44:31+00:00"
+   "date": "2026-11-24T10:06:57+00:00"
   },
   {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Etu Energias acquires interests in Angola’s offshore blocks 14 and 14K",
-   "source": "Yahoo Finance",
+   "title": "Preparing for Angola’s next offshore upswing",
+   "source": "The Energy Year",
    "summary": "",
    "img": "",
-   "date": "2026-11-23T10:27:58+00:00"
+   "date": "2026-11-24T11:02:17+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -325,6 +325,16 @@
    "summary": "Mange under 30 år vegrer seg for telefonsamtaler uten forvarsel. Nå må nyansatte på kurs for å lære seg å snakke sammen.",
    "img": "",
    "date": "2026-11-28T06:47:07+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Person alvorlig skadet etter kollisjon i Stavanger",
+   "source": "NRK",
+   "summary": "En person er fraktet til sykehus etter en kollisjon ved Hillevågstunnelen i Stavanger natt til søndag. Operasjonsleder Roger Litlatun i Sør-Vest politidistrikt opplyser at personen fremstår som alvorlig skadet. – Kriminalteknisk er varslet og rykker ut til ste",
+   "img": "",
+   "date": "2026-11-29T01:51:18+00:00"
   },
   {
    "tag": "Norge",
