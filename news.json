@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:44:22.351096+00:00",
+ "updated": "2026-11-29T18:53:27.909481+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -269,11 +269,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Mermaid launches i-DECOM for dismantling in the North Sea",
-   "source": "Inspenet",
+   "title": "Subsea 7 Secures Further Vessel Contract Extension from Equinor",
+   "source": "marketscreener.com",
    "summary": "",
    "img": "",
-   "date": "2026-11-23T20:41:36+00:00"
+   "date": "2026-11-26T15:12:12+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -329,6 +329,16 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Bolighus i full fyr – fare for spredning",
+   "source": "NRK Trøndelag",
+   "summary": "Nødetatene har rykket ut til et bolighus i Hommelvik i Malvik som står i brann.",
+   "img": "",
+   "date": "2026-11-29T18:25:45+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "I tårer etter seier mot Molde – bekrefter enighet med ny klubb",
    "source": "NRK Trøndelag",
    "summary": "Kampen mellom Rosenborg og Molde ser ut til å ha vært Freyr Alexanderssons siste.",
@@ -356,44 +366,34 @@
    "date": "2026-11-28T07:49:10+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Gen-Z sendes på telefonkurs",
-   "source": "NRK Trøndelag",
-   "summary": "Mange under 30 år vegrer seg for telefonsamtaler uten forvarsel. Nå må nyansatte på kurs for å lære seg å snakke sammen.",
-   "img": "",
-   "date": "2026-11-28T06:47:07+00:00"
+   "title": "Denne situasjonen skaper het debatt i toppoppgjøret: – Forstår det ikke",
+   "source": "NRK",
+   "summary": "Det sto ikke på tenningen og dramatikken da Erling Braut Haalands City møtte Martin Ødegaards Arsenal.",
+   "img": "https://gfx.nrk.no/sfjnTwcPdIdcZrHCax66IAZv3O_1CT4iQy1gwe2kensg.jpg",
+   "date": "2026-11-29T18:27:26+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Togene står på Gjøvikbanen",
+   "title": "Rekdal fyrte løs etter dramatisk Aalesund-tap: – Føler deg lurt og ranet",
    "source": "NRK",
-   "summary": "Bare timer etter at banen ble åpnet etter reparasjoner, står togene på Gjøvikbanen. Også andre steder er det forsinkelser søndag.",
-   "img": "https://gfx.nrk.no/vnVB1eUUzvhnUL3F2GQpAALFsOKGEFzjp05vcx_xRZFw.jpg",
-   "date": "2026-11-29T07:39:23+00:00"
+   "summary": "Aalesund styrte mot tre uhyre viktige poeng i snødrevet i Fredrikstad, men etter dramatiske sluttminutter satt de igjen med null.",
+   "img": "https://gfx.nrk.no/wqaT1CQtjW097CuVzaJk9gnJV5SRLmRykXrOLcJO5EJg.jpg",
+   "date": "2026-11-29T15:48:56+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Tangerte Bjørgen og vartet opp med tommelgest: – Knust meg her og knust meg der",
+   "title": "Dramatisk da Heidi Weng falt under kvinnenes fellesstart: – Følte at hun ikke fikk puste",
    "source": "NRK",
-   "summary": "Først tangerte han Marit Bjørgens rekord. Så slo Johannes Høsflot Klæbo tilbake mot «alle som har snakket om den dårlige helgen hans».",
-   "img": "https://gfx.nrk.no/945RjGw8DdAFr_lMR7Vh-w8feOwPJ2667J-k8qdJpeGg.jpg",
-   "date": "2026-11-29T09:45:51+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Advokater i ny undersøkelse: «Blitt holdt fast i heis, uønsket kyssing, uønsket sex»",
-   "source": "NRK",
-   "summary": "Ti år etter metoo: Én av tre kvinner i advokatbransjen har opplevd uønsket seksuell oppmerksomhet, viser NRK-undersøkelse.",
-   "img": "https://gfx.nrk.no/viVCJTmWO41FDYlxGLka2ADCnkGsqFqzpPEU4wDIGuNg.jpg",
-   "date": "2026-11-29T09:39:35+00:00"
+   "summary": "Svenskene parkerte de norske damene under kvinnenes fellesstart på 20 kilometer. På den siste runden gikk Heidi Weng i bakken.",
+   "img": "https://gfx.nrk.no/uQDPd47odO6gJLdms6k9_g0BGBLDLROAiNqjHCbAUo_g.jpg",
+   "date": "2026-11-29T11:45:55+00:00"
   }
  ]
 }
