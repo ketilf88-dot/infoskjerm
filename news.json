@@ -1,9 +1,8 @@
 {
- "updated": "2026-11-29T02:23:13.343567+00:00",
+ "updated": "2026-11-29T10:44:22.351096+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -187,6 +186,46 @@
    "date": "2026-10-30T17:36:50+00:00"
   },
   {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Seamec lands fresh DSV charter offshore India",
+   "source": "Splash247",
+   "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-buil",
+   "img": "https://splash247.com/wp-content/uploads/2025/06/Seamec-III-Seamec.jpg",
+   "date": "2026-11-27T13:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Netherlands opens 2GW offshore wind tender",
+   "source": "Splash247",
+   "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development",
+   "img": "https://splash247.com/wp-content/uploads/2025/11/Alpha-Ventus-offshore-wind.jpg",
+   "date": "2026-11-27T12:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "EDT Offshore kicks off fleet renewal with subsea newbuild",
+   "source": "Splash247",
+   "summary": "Cyprus-based EDT Offshore has ordered a subsea construction vessel at China’s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities. The Limassol-headquartered owner has signed a contract with ",
+   "img": "https://splash247.com/wp-content/uploads/2026/11/EDT-Offshore-subsea-vessel-newbuild.jpg",
+   "date": "2026-11-27T11:05:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
+   "source": "Splash247",
+   "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish gas transmission operator Enagás and its ",
+   "img": "https://splash247.com/wp-content/uploads/2024/05/Wood-workers.jpg",
+   "date": "2026-11-27T09:20:00+00:00"
+  },
+  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -240,21 +279,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Shearwater wins TotalEnergies 4D seismic survey offshore Angola",
-   "source": "World Oil",
-   "summary": "",
-   "img": "",
-   "date": "2026-11-25T21:16:10+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Telecom Egypt Advances Egypt’s Eastern Digital Corridor with Sharm El Sheikh–Taba Subsea Cable",
    "source": "Submarine Networks",
    "summary": "",
    "img": "",
    "date": "2026-11-28T08:39:53+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater wins TotalEnergies 4D seismic survey offshore Angola",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-11-25T21:16:10+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -330,31 +369,31 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Person alvorlig skadet etter kollisjon i Stavanger",
+   "title": "Togene står på Gjøvikbanen",
    "source": "NRK",
-   "summary": "En person er fraktet til sykehus etter en kollisjon ved Hillevågstunnelen i Stavanger natt til søndag. Operasjonsleder Roger Litlatun i Sør-Vest politidistrikt opplyser at personen fremstår som alvorlig skadet. – Kriminalteknisk er varslet og rykker ut til ste",
-   "img": "",
-   "date": "2026-11-29T01:51:18+00:00"
+   "summary": "Bare timer etter at banen ble åpnet etter reparasjoner, står togene på Gjøvikbanen. Også andre steder er det forsinkelser søndag.",
+   "img": "https://gfx.nrk.no/vnVB1eUUzvhnUL3F2GQpAALFsOKGEFzjp05vcx_xRZFw.jpg",
+   "date": "2026-11-29T07:39:23+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Alarmen går hos politiet: – Ungdommen er bruk og kast for disse nettverkene",
+   "title": "Tangerte Bjørgen og vartet opp med tommelgest: – Knust meg her og knust meg der",
    "source": "NRK",
-   "summary": "Kriminelle nettverk lokker sårbare tenåringer med raske penger og status. – Når du først er involvert, er det vanskelig å komme seg ut, advarer politiet etter flere alvorlige rettssaker.",
-   "img": "https://gfx.nrk.no/50uKzB8Guhtby9WnH9HLogdJj2u15X7pr196jnF_hWuQ.jpg",
-   "date": "2026-11-28T21:02:21+00:00"
+   "summary": "Først tangerte han Marit Bjørgens rekord. Så slo Johannes Høsflot Klæbo tilbake mot «alle som har snakket om den dårlige helgen hans».",
+   "img": "https://gfx.nrk.no/945RjGw8DdAFr_lMR7Vh-w8feOwPJ2667J-k8qdJpeGg.jpg",
+   "date": "2026-11-29T09:45:51+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Brenner i grisefjøs: – Alle dyra blir avlivet",
+   "title": "Advokater i ny undersøkelse: «Blitt holdt fast i heis, uønsket kyssing, uønsket sex»",
    "source": "NRK",
-   "summary": "Det ble startet evakuering av flere hundre griser. Nå må de avlives.",
-   "img": "https://gfx.nrk.no/sdSnLEgExvMcMfLhwpc-7Qj8KvJcR6DPECCL3aTA7Zmg.jpg",
-   "date": "2026-11-28T18:21:46+00:00"
+   "summary": "Ti år etter metoo: Én av tre kvinner i advokatbransjen har opplevd uønsket seksuell oppmerksomhet, viser NRK-undersøkelse.",
+   "img": "https://gfx.nrk.no/viVCJTmWO41FDYlxGLka2ADCnkGsqFqzpPEU4wDIGuNg.jpg",
+   "date": "2026-11-29T09:39:35+00:00"
   }
  ]
 }
