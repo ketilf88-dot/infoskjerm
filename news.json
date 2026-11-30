@@ -1,11 +1,40 @@
 {
- "updated": "2026-11-30T00:58:05.297201+00:00",
+ "updated": "2026-11-30T09:26:43.753468+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247"
+  "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Odfjell Rig III Ltd - Equinor Exercises Option for Additional Well for Deepsea Atlantic",
+   "source": "Odfjell Rig III Ltd.",
+   "summary": "Odfjell Rig III Ltd is pleased to announce that Equinor Energy AS has exercised a priced option for an additional well for Deepsea Atlantic, in direct continuation of the rig's current contract.",
+   "img": "",
+   "date": "2026-11-30T07:43:12.700Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Borr Drilling Limited - Notification of PDMR Transaction",
+   "source": "Borr Drilling Limited",
+   "summary": "Hamilton, Bermuda, November 30, 2026 - Borr Drilling Limited (NYSE and OSE: BORR) (the \"Company\") has received notification of a transaction in its securities related to Mr.",
+   "img": "",
+   "date": "2026-11-30T06:12:59.133Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Balder Phase VI on stream, adding high-value barrels through the Jotun FPSO",
+   "source": "Vår Energi ASA",
+   "summary": "Sandnes, Norway, 30 November 2026: Vår Energi ASA (OSE: VAR, \"Vår Energi\") has started production from the Balder Phase VI project in the North Sea, according to plan.",
+   "img": "",
+   "date": "2026-11-30T06:00:13.974Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -65,46 +94,6 @@
    "summary": "Equinor (OSE: EQNR, NYSE: EQNR) updates its production guidance following specific temporary shut-ins and operational challenges. Temporary shut-ins at Bacalhau and Visund are expected to reduce the average production by 15-20 mboe per day for the year.",
    "img": "",
    "date": "2026-11-25T16:15:39.893Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Equinor oppdaterer forventet produksjonsvekst for 2026 etter midlertidig produksjonsstans",
-   "source": "Equinor ASA",
-   "summary": "Equinor (OSE: EQNR, NYSE: EQNR) oppdaterer forventet produksjonsvekst grunnet spesifikke midlertidige produksjonsstanser og driftsutfordringer. Hendelsene er ikke relaterte.",
-   "img": "",
-   "date": "2026-11-25T16:15:39.825Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Vår Energi ASA: New share capital registered",
-   "source": "Vår Energi ASA",
-   "summary": "NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, IN WHOLE OR IN PART, DIRECTLY OR INDIRECTLY, IN OR INTO THE UNITED STATES, CANADA, JAPAN, AUSTRALIA OR ANY OTHER JURISDICTION IN WHICH THE RELEASE, PUBLICATION OR DISTRIBUTION WOULD REQUIRE THE APPROVAL OF LOCAL …",
-   "img": "",
-   "date": "2026-11-25T15:40:59.452Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "BW Offshore: Dividend information",
-   "source": "BW Offshore Limited",
-   "summary": "Dividend information Reference is made to the Q3 2026 Presentation released 25 November 2026. BW Offshore Limited (\"BW Offshore\") provides the following key information relating to its cash dividend for Q3 2026.",
-   "img": "",
-   "date": "2026-11-25T06:45:01.133Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "BW Offshore: Third quarter results 2026",
-   "source": "BW Offshore Limited",
-   "summary": "Third quarter results 2026 HIGHLIGHTS * Q3 EBITDA of USD 82.2 million and operating cash flow of USD 91.0 million * Robust balance sheet with USD 476 million in available liquidity * Q3 cash dividend of USD 0.063 per share * BW Opal achieved nameplate …",
-   "img": "",
-   "date": "2026-11-25T06:30:06.170Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -187,6 +176,16 @@
    "date": "2026-10-30T17:36:50+00:00"
   },
   {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Argentina loses bid to halt Falklands offshore oil development",
+   "source": "Splash247",
+   "summary": "The International Tribunal for the Law of the Sea (ITLOS) has rejected Argentina’s request to halt offshore oil development in waters surrounding the Falkland Islands, handing the UK a legal victory in the dispute over the Sea Lion project. The Hamburg-based t",
+   "img": "https://splash247.com/wp-content/uploads/2026/11/Falkland-Islands.com_.jpg",
+   "date": "2026-11-30T02:40:00+00:00"
+  },
+  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -195,6 +194,16 @@
    "summary": "",
    "img": "",
    "date": "2026-11-26T05:48:31+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Hydrone-R to continue subsea inspections at Njord Field offshore mid-Norway",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-11-24T18:40:35+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -220,11 +229,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Equinor Extends Saipem's Subsea Robotics Contract off Norway",
-   "source": "Offshore Engineer Magazine",
+   "title": "ConocoPhillips to Exit Norway in $4.43 Billion Deal with Vaar Energi",
+   "source": "Crude Oil Prices Today | OilPrice.com",
    "summary": "",
    "img": "",
-   "date": "2026-11-24T12:13:59+00:00"
+   "date": "2026-11-23T19:30:00+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -260,27 +269,27 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "ExxonMobil signs off on $4 billion FID as new discovery signals more oil potential at Angolan offshore block",
+   "title": "$2.3 billion integrated LNG-to-power project on the development agenda in South Africa",
    "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-11-24T14:44:31+00:00"
+   "date": "2026-11-24T10:06:57+00:00"
   },
   {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Etu Energias acquires interests in Angola’s offshore blocks 14 and 14K",
-   "source": "Yahoo Finance",
+   "title": "Preparing for Angola’s next offshore upswing",
+   "source": "The Energy Year",
    "summary": "",
    "img": "",
-   "date": "2026-11-23T10:27:58+00:00"
+   "date": "2026-11-24T11:02:17+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Bolighus brenner ned – over 20 personer er evakuert",
+   "title": "Over 20 personer ble evakuert etter brann",
    "source": "NRK Trøndelag",
    "summary": "Et hus i Hommelvik var overtent da brannvesenet kom til stedet, og kommer til å brenne ned. Totalt elleve hus er evakuert som følge av brannen.",
    "img": "",
@@ -320,31 +329,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Alvorlig arbeidsulykke i Oslo",
+   "source": "NRK",
+   "summary": "Nødetatene er på vei til Stovner i Oslo hvor det har vært en arbeidsulykke med fall fra stor høyde. Til VG sier politiet at det dreier seg om en arbeidsulykke. – Den betegnes som alvorlig, sier operasjonsleder Christer Martinsen. Han sier nødetatene er på sted",
+   "img": "",
+   "date": "2026-11-30T08:49:57+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Mjøndalen Toppfotball mot konkurs",
+   "source": "NRK",
+   "summary": "Mjøndalen Toppfotball befinner seg i en svært alvorlig økonomisk situasjon og kjemper nå for å overleve. Både ansatte og spillere har fått beskjed om at det ikke finnes penger til å utbetale lønn denne måneden.",
+   "img": "https://gfx.nrk.no/ezqRe1b3Nm2px86Yo0CJdwlp9ysOmr0vzOrO_FXWaxzA.jpg",
+   "date": "2026-11-30T04:48:15+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Forklarer tårene på TV: – Så lavt nede tror jeg ikke at jeg har vært før",
+   "source": "NRK",
+   "summary": "Kasper Moen Flatla (27) fikk en utrolig opptur i Finland og da presset tårene på. Nå takker han kjæresten for støtten.",
+   "img": "https://gfx.nrk.no/J2Wv9BlLzs8fsYwkED_jhgBflsXlrd6fRkUE0DeEGBjw.jpg",
+   "date": "2026-11-30T05:06:17+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Valet i Spania: Klart fleirtal for høgresida",
    "source": "NRK",
    "summary": "For første gong sidan landet blei eit demokrati, kan ytre høgre få plass i regjeringa.",
    "img": "https://gfx.nrk.no/0FBuP0o6ZzIKKsHfRtYpfQQ0ApzOsA0NA1-geO-AGb7g.jpg",
    "date": "2026-11-29T19:14:08+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Agnes Klevmark om å vera pårørande: – Prøver å vera sterk",
-   "source": "NRK",
-   "summary": "Midt i sitt livs hardaste kamp finn Agnes Klevmark og Lage Dokken styrke i eit forfalle småbruk, sju sauer – og kvarandre.",
-   "img": "https://gfx.nrk.no/CCImF845R1K_eOwzt7acTgUlqn3i9JUT_tkALzjiF4IQ.jpg",
-   "date": "2026-11-29T18:18:34+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Situasjonen skaper het debatt etter toppoppgjøret – Manchester City krever forklaring",
-   "source": "NRK",
-   "summary": "Det ble full tenning og VAR-dramatikk da Erling Braut Haalands City møtte Martin Ødegaards Arsenal. Etter kampen hagler reaksjonene – og City varsler protest.",
-   "img": "https://gfx.nrk.no/sfjnTwcPdIdcZrHCax66IAZv3O_1CT4iQy1gwe2kensg.jpg",
-   "date": "2026-11-29T18:27:26+00:00"
   }
  ]
 }
