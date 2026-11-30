@@ -1,10 +1,30 @@
 {
- "updated": "2026-11-30T09:26:43.753468+00:00",
+ "updated": "2026-11-30T22:48:52.883050+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "EIOF - Contract extension for Seven Viking",
+   "source": "Eidesvik Offshore ASA",
+   "summary": "Reference is made to the stock exchange notice published on 27 November 2026. Subsea7 has exercised the option to extend the contract with Eidesvik Seven Chartering AS, a joint venture company between Subsea7 and Eidesvik Offshore ASA (\"Eidesvik\"), for the …",
+   "img": "",
+   "date": "2026-11-30T12:19:10.407Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "OKEA ASA - Changes to the board of directors and notice of extraordinary general meeting",
+   "source": "OKEA ASA",
+   "summary": "(Trondheim, 30 November 2026) OKEA ASA (OSE: OKEA) In connection with planned leadership changes in the Bangchak group, Chaiwat Kovavisarach (chairman) and Mike Fischer (vice chair) have resigned from the board of directors of OKEA ASA with effect from 1 …",
+   "img": "",
+   "date": "2026-11-30T12:00:18.741Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -49,16 +69,6 @@
    "tag": "Oslo Børs",
    "cls": "t-bors",
    "weight": 3,
-   "title": "EIOF - Expected contract extension for Seven Viking",
-   "source": "Eidesvik Offshore ASA",
-   "summary": "Reference is made to the stock exchange notice published by Subsea7 S.A. 26 November 2026 regarding Equinor's extension of its frame agreement for Seven Viking.",
-   "img": "",
-   "date": "2026-11-27T07:45:00.000Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
    "title": "Subsea7 awarded contract extension offshore Norway",
    "source": "Subsea 7 S.A.",
    "summary": "Luxembourg - 26 November 2026 - Subsea7 S.A. (Oslo Børs: SUBC, ADR: SUBCY) today announced the award of a sizeable(1) extension of an existing frame agreement by Equinor for Seven Viking through to the end of 2028.",
@@ -74,26 +84,6 @@
    "summary": "Se vedlegg på www.newsweb.no",
    "img": "",
    "date": "2026-11-26T12:35:25.809Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Odfjell Technology - Further extension of Master Service Agreement in the UK to June 2029 ",
-   "source": "Odfjell Technology Ltd",
-   "summary": "Odfjell Technology (UK) Ltd is pleased to announce that a North Sea operator has exercised the two remaining one-year extension options under its Master Service Agreement, extending the firm contract period from 15 June 2027 to 15 June 2029.",
-   "img": "",
-   "date": "2026-11-26T12:00:22.195Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Equinor updates 2026 production guidance following temporary shut-ins ",
-   "source": "Equinor ASA",
-   "summary": "Equinor (OSE: EQNR, NYSE: EQNR) updates its production guidance following specific temporary shut-ins and operational challenges. Temporary shut-ins at Bacalhau and Visund are expected to reduce the average production by 15-20 mboe per day for the year.",
-   "img": "",
-   "date": "2026-11-25T16:15:39.893Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -179,11 +169,31 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Argentina loses bid to halt Falklands offshore oil development",
+   "title": "Seamec awards fresh subsea work to Adsun",
    "source": "Splash247",
-   "summary": "The International Tribunal for the Law of the Sea (ITLOS) has rejected Argentina’s request to halt offshore oil development in waters surrounding the Falkland Islands, handing the UK a legal victory in the dispute over the Sea Lion project. The Hamburg-based t",
-   "img": "https://splash247.com/wp-content/uploads/2026/11/Falkland-Islands.com_.jpg",
-   "date": "2026-11-30T02:40:00+00:00"
+   "summary": "Indian offshore services provider Seamec has awarded a contract to compatriot Adsun Offshore Diving Contractors for subsea work on an offshore pipeline replacement project. The agreement covers diving services aboard the Seamec Princess for state-owned Oil and",
+   "img": "https://splash247.com/wp-content/uploads/2026/11/Seamec-Princess-MarineTraffic-Satveer-Singh.jpg",
+   "date": "2026-11-30T12:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Timor-Leste offshore oil project moves ahead with $583m investment",
+   "source": "Splash247",
+   "summary": "Australia’s Finder Energy and Timor-Leste’s national oil company, Timor GAP, have made the final investment decision on the $583m Kuda Tasi and Jahal (KTJ) offshore oil development. The investment decision comes following approval of the development work progr",
+   "img": "https://splash247.com/wp-content/uploads/2025/12/Petrojarl-I-FPSO.jpg",
+   "date": "2026-11-30T11:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "OceanSTAR Elite and Weihua strike FPSO hull deal",
+   "source": "Splash247",
+   "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy Industry, covers the construction of hulls b",
+   "img": "https://splash247.com/wp-content/uploads/2026/11/OceanSTAR-Elite-FPSO.jpg",
+   "date": "2026-11-30T10:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -219,21 +229,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "$4.4 billion play for ConocoPhillips’ Norwegian oil & gas assets and UK infrastructure expands Vår Energi’s North Sea footprint",
-   "source": "Offshore Energy",
+   "title": "Equinor Extends Saipem's Subsea Robotics Contract off Norway",
+   "source": "Offshore Engineer Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-11-23T15:10:00+00:00"
+   "date": "2026-11-24T12:13:59+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
    "weight": 3,
-   "title": "ConocoPhillips to Exit Norway in $4.43 Billion Deal with Vaar Energi",
-   "source": "Crude Oil Prices Today | OilPrice.com",
+   "title": "Opinion: Like a phoenix from the ashes, West Africa rebounds",
+   "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-11-23T19:30:00+00:00"
+   "date": "2026-11-30T20:46:57+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -259,16 +269,6 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "ATF 2026: La Réunion launches a new Africa-Asia subsea cable project",
-   "source": "Connecting Africa",
-   "summary": "",
-   "img": "",
-   "date": "2026-11-23T15:09:00+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "$2.3 billion integrated LNG-to-power project on the development agenda in South Africa",
    "source": "Offshore Energy",
    "summary": "",
@@ -279,11 +279,31 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Preparing for Angola’s next offshore upswing",
-   "source": "The Energy Year",
+   "title": "Chevron Starts Well in Surge of Oil Drilling Offshore Namibia",
+   "source": "Bloomberg.com",
    "summary": "",
    "img": "",
-   "date": "2026-11-24T11:02:17+00:00"
+   "date": "2026-11-30T13:01:30+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Kuene gikk bæsjerk på kontoret",
+   "source": "NRK Trøndelag",
+   "summary": "Det ble en sikkelig drittdag på jobb for Ina og Camillla.",
+   "img": "",
+   "date": "2026-11-30T18:45:13+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Kjører på E6 uten setebelter: – Du rammer jo andre om du kastes rundt i bussen",
+   "source": "NRK Trøndelag",
+   "summary": "Metrobussene i Trondheim kjører i opptil 70 km/t uten setebelter. Kollektivselskapet AtB mener sikkerheten i bussene er godt ivaretatt.",
+   "img": "",
+   "date": "2026-11-30T13:52:21+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -306,64 +326,44 @@
    "date": "2026-11-28T19:11:20+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Molde tapte viktig oppgjør i kampen om europaplass",
-   "source": "NRK Trøndelag",
-   "summary": "Molde tapte 1–2 mot Rosenborg og ligger nå seks poeng bak trønderne i kampen om europaplassene.",
-   "img": "",
-   "date": "2026-11-28T19:04:25+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Løste lasso-knuten og åpnet barnehagen",
-   "source": "NRK Trøndelag",
-   "summary": "Ingen snor ble klippet, men en lassoknute ble løst da varaordføreren åpnet Luvlege maanagïerte / Ysterhagaen barnehage i Røros.",
-   "img": "",
-   "date": "2026-11-28T07:49:10+00:00"
+   "title": "Eksplosiv vekst: Forsvarsindustrien til himmels",
+   "source": "NRK",
+   "summary": "Forsvarssektoren er nå den raskest voksende industrien i Norge.",
+   "img": "https://gfx.nrk.no/7Z_4Hv-H9uvUdltS0iAvyw52rR28CLBid-Sbg8nWyUjg.jpg",
+   "date": "2026-11-30T21:59:15+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Alvorlig arbeidsulykke i Oslo",
+   "title": "Reiselivsgründer: – Hysteri fra folk som ikke aner hva de prater om",
    "source": "NRK",
-   "summary": "Nødetatene er på vei til Stovner i Oslo hvor det har vært en arbeidsulykke med fall fra stor høyde. Til VG sier politiet at det dreier seg om en arbeidsulykke. – Den betegnes som alvorlig, sier operasjonsleder Christer Martinsen. Han sier nødetatene er på sted",
-   "img": "",
-   "date": "2026-11-30T08:49:57+00:00"
+   "summary": "Bedrift ble nektet å ha ansatte guider i vannet under hvalsafari. Nå raser sjefen mot myndighetene, som han mener ikke har peiling på ville dyr.",
+   "img": "https://gfx.nrk.no/huwrybivDFVQcg9SdjUWugJ6HK2L9MWxBX1d8XlkHYMA.jpg",
+   "date": "2026-11-30T21:23:52+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Mjøndalen Toppfotball mot konkurs",
+   "title": "Ekspert meiner jobben står på spel: – Ville vore ein liten katastrofe",
    "source": "NRK",
-   "summary": "Mjøndalen Toppfotball befinner seg i en svært alvorlig økonomisk situasjon og kjemper nå for å overleve. Både ansatte og spillere har fått beskjed om at det ikke finnes penger til å utbetale lønn denne måneden.",
-   "img": "https://gfx.nrk.no/ezqRe1b3Nm2px86Yo0CJdwlp9ysOmr0vzOrO_FXWaxzA.jpg",
-   "date": "2026-11-30T04:48:15+00:00"
+   "summary": "Desember kan starte med ellevill jubel. Men det kan også bli bekmørke dagar for Gemma Grainger.",
+   "img": "https://gfx.nrk.no/Z0EJ4MXL5oDElZwYFsXrjwy4Ggq9rafBQC1_xv3jlIxA.jpg",
+   "date": "2026-11-30T20:19:00+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Forklarer tårene på TV: – Så lavt nede tror jeg ikke at jeg har vært før",
+   "title": "To menn tiltalt for å dumpe olje og kjemikalier rett i fjorden",
    "source": "NRK",
-   "summary": "Kasper Moen Flatla (27) fikk en utrolig opptur i Finland og da presset tårene på. Nå takker han kjæresten for støtten.",
-   "img": "https://gfx.nrk.no/J2Wv9BlLzs8fsYwkED_jhgBflsXlrd6fRkUE0DeEGBjw.jpg",
-   "date": "2026-11-30T05:06:17+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Valet i Spania: Klart fleirtal for høgresida",
-   "source": "NRK",
-   "summary": "For første gong sidan landet blei eit demokrati, kan ytre høgre få plass i regjeringa.",
-   "img": "https://gfx.nrk.no/0FBuP0o6ZzIKKsHfRtYpfQQ0ApzOsA0NA1-geO-AGb7g.jpg",
-   "date": "2026-11-29T19:14:08+00:00"
+   "summary": "Politiet mener avfallsselskapet sparte millioner på ulovlig dumping i oljebyen Stavanger.",
+   "img": "https://gfx.nrk.no/u66uulGdGpCgyFv5m_8Mtg51f2f-MzaYg694KhaLtduA.jpg",
+   "date": "2026-11-30T20:14:09+00:00"
   }
  ]
 }
