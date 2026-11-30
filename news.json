@@ -1,8 +1,9 @@
 {
- "updated": "2026-11-29T18:53:27.909481+00:00",
+ "updated": "2026-11-30T00:58:05.297201+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -186,46 +187,6 @@
    "date": "2026-10-30T17:36:50+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Seamec lands fresh DSV charter offshore India",
-   "source": "Splash247",
-   "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-buil",
-   "img": "https://splash247.com/wp-content/uploads/2025/06/Seamec-III-Seamec.jpg",
-   "date": "2026-11-27T13:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Netherlands opens 2GW offshore wind tender",
-   "source": "Splash247",
-   "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development",
-   "img": "https://splash247.com/wp-content/uploads/2025/11/Alpha-Ventus-offshore-wind.jpg",
-   "date": "2026-11-27T12:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "EDT Offshore kicks off fleet renewal with subsea newbuild",
-   "source": "Splash247",
-   "summary": "Cyprus-based EDT Offshore has ordered a subsea construction vessel at China’s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities. The Limassol-headquartered owner has signed a contract with ",
-   "img": "https://splash247.com/wp-content/uploads/2026/11/EDT-Offshore-subsea-vessel-newbuild.jpg",
-   "date": "2026-11-27T11:05:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
-   "source": "Splash247",
-   "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish gas transmission operator Enagás and its ",
-   "img": "https://splash247.com/wp-content/uploads/2024/05/Wood-workers.jpg",
-   "date": "2026-11-27T09:20:00+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -239,11 +200,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Hydrone-R to continue subsea inspections at Njord Field offshore mid-Norway",
-   "source": "Offshore Magazine",
+   "title": "Equinor Cuts 2026 Production Growth Forecast After Offshore Outages",
+   "source": "Yahoo Finance",
    "summary": "",
    "img": "",
-   "date": "2026-11-24T18:40:35+00:00"
+   "date": "2026-11-26T03:01:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -264,16 +225,6 @@
    "summary": "",
    "img": "",
    "date": "2026-11-24T12:13:59+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea 7 Secures Further Vessel Contract Extension from Equinor",
-   "source": "marketscreener.com",
-   "summary": "",
-   "img": "",
-   "date": "2026-11-26T15:12:12+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -309,29 +260,29 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "$2.3 billion integrated LNG-to-power project on the development agenda in South Africa",
+   "title": "ExxonMobil signs off on $4 billion FID as new discovery signals more oil potential at Angolan offshore block",
    "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-11-24T10:06:57+00:00"
+   "date": "2026-11-24T14:44:31+00:00"
   },
   {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Preparing for Angola’s next offshore upswing",
-   "source": "The Energy Year",
+   "title": "Etu Energias acquires interests in Angola’s offshore blocks 14 and 14K",
+   "source": "Yahoo Finance",
    "summary": "",
    "img": "",
-   "date": "2026-11-24T11:02:17+00:00"
+   "date": "2026-11-23T10:27:58+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Bolighus i full fyr – fare for spredning",
+   "title": "Bolighus brenner ned – over 20 personer er evakuert",
    "source": "NRK Trøndelag",
-   "summary": "Nødetatene har rykket ut til et bolighus i Hommelvik i Malvik som står i brann.",
+   "summary": "Et hus i Hommelvik var overtent da brannvesenet kom til stedet, og kommer til å brenne ned. Totalt elleve hus er evakuert som følge av brannen.",
    "img": "",
    "date": "2026-11-29T18:25:45+00:00"
   },
@@ -369,31 +320,31 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Denne situasjonen skaper het debatt i toppoppgjøret: – Forstår det ikke",
+   "title": "Valet i Spania: Klart fleirtal for høgresida",
    "source": "NRK",
-   "summary": "Det sto ikke på tenningen og dramatikken da Erling Braut Haalands City møtte Martin Ødegaards Arsenal.",
+   "summary": "For første gong sidan landet blei eit demokrati, kan ytre høgre få plass i regjeringa.",
+   "img": "https://gfx.nrk.no/0FBuP0o6ZzIKKsHfRtYpfQQ0ApzOsA0NA1-geO-AGb7g.jpg",
+   "date": "2026-11-29T19:14:08+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Agnes Klevmark om å vera pårørande: – Prøver å vera sterk",
+   "source": "NRK",
+   "summary": "Midt i sitt livs hardaste kamp finn Agnes Klevmark og Lage Dokken styrke i eit forfalle småbruk, sju sauer – og kvarandre.",
+   "img": "https://gfx.nrk.no/CCImF845R1K_eOwzt7acTgUlqn3i9JUT_tkALzjiF4IQ.jpg",
+   "date": "2026-11-29T18:18:34+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Situasjonen skaper het debatt etter toppoppgjøret – Manchester City krever forklaring",
+   "source": "NRK",
+   "summary": "Det ble full tenning og VAR-dramatikk da Erling Braut Haalands City møtte Martin Ødegaards Arsenal. Etter kampen hagler reaksjonene – og City varsler protest.",
    "img": "https://gfx.nrk.no/sfjnTwcPdIdcZrHCax66IAZv3O_1CT4iQy1gwe2kensg.jpg",
    "date": "2026-11-29T18:27:26+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Rekdal fyrte løs etter dramatisk Aalesund-tap: – Føler deg lurt og ranet",
-   "source": "NRK",
-   "summary": "Aalesund styrte mot tre uhyre viktige poeng i snødrevet i Fredrikstad, men etter dramatiske sluttminutter satt de igjen med null.",
-   "img": "https://gfx.nrk.no/wqaT1CQtjW097CuVzaJk9gnJV5SRLmRykXrOLcJO5EJg.jpg",
-   "date": "2026-11-29T15:48:56+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Dramatisk da Heidi Weng falt under kvinnenes fellesstart: – Følte at hun ikke fikk puste",
-   "source": "NRK",
-   "summary": "Svenskene parkerte de norske damene under kvinnenes fellesstart på 20 kilometer. På den siste runden gikk Heidi Weng i bakken.",
-   "img": "https://gfx.nrk.no/uQDPd47odO6gJLdms6k9_g0BGBLDLROAiNqjHCbAUo_g.jpg",
-   "date": "2026-11-29T11:45:55+00:00"
   }
  ]
 }
