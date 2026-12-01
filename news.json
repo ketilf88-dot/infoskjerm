@@ -1,10 +1,30 @@
 {
- "updated": "2026-11-30T22:48:52.883050+00:00",
+ "updated": "2026-12-01T11:21:44.162445+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Henrik Melsom takes over as CEO of Moreld Apply",
+   "source": "Moreld ASA",
+   "summary": "Henrik Melsom has today assumed the role of CEO of Moreld Apply, as announced on 30 June 2026. He succeeds Karsten Gudmundset, who retires after leading the company since 2016, when it was Apply Sørco.",
+   "img": "",
+   "date": "2026-12-01T07:00:14.941Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Panoro Energy - Ex Cash Distribution Today",
+   "source": "Panoro Energy ASA",
+   "summary": "Oslo, 1 December 2026 - The shares in Panoro Energy ASA will be traded ex cash distribution (NOK 0.356 per share) as from today, 1 December 2026. The payment date will be on or around 21 December 2026.",
+   "img": "",
+   "date": "2026-12-01T06:00:07.174Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -64,26 +84,6 @@
    "summary": "Finansiell kalender for Odfjell SE REGNSKAPSÅR 2026 19.03.2027 - Årsrapport 10.02.2027 - Kvartalsrapport - Q4 REGNSKAPSÅR 2027 17.08.2027 - Halvårsrapport 04.05.2027 - Ordinær generalforsamling 04.05.2027 - Kvartalsrapport - Q1 03.11.2027 - Kvartalsrapport - …",
    "img": "",
    "date": "2026-11-27T12:57:48.685Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Subsea7 awarded contract extension offshore Norway",
-   "source": "Subsea 7 S.A.",
-   "summary": "Luxembourg - 26 November 2026 - Subsea7 S.A. (Oslo Børs: SUBC, ADR: SUBCY) today announced the award of a sizeable(1) extension of an existing frame agreement by Equinor for Seven Viking through to the end of 2028.",
-   "img": "",
-   "date": "2026-11-26T14:08:38.408Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Ny rente",
-   "source": "BW Offshore Limited",
-   "summary": "Se vedlegg på www.newsweb.no",
-   "img": "",
-   "date": "2026-11-26T12:35:25.809Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -166,34 +166,24 @@
    "date": "2026-10-30T17:36:50+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Seamec awards fresh subsea work to Adsun",
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "RWE and TotalEnergies combine German offshore wind projects into 5GW hub",
    "source": "Splash247",
-   "summary": "Indian offshore services provider Seamec has awarded a contract to compatriot Adsun Offshore Diving Contractors for subsea work on an offshore pipeline replacement project. The agreement covers diving services aboard the Seamec Princess for state-owned Oil and",
-   "img": "https://splash247.com/wp-content/uploads/2026/11/Seamec-Princess-MarineTraffic-Satveer-Singh.jpg",
-   "date": "2026-11-30T12:00:00+00:00"
+   "summary": "German energy group RWE and France’s TotalEnergies have completed a share swap involving three offshore wind projects in the German North Sea, creating a combined development portfolio with a planned capacity of 5GW. The transaction combines the 2 GW Windboste",
+   "img": "https://splash247.com/wp-content/uploads/2024/07/RWE-off-wind.jpg",
+   "date": "2026-12-01T11:00:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Timor-Leste offshore oil project moves ahead with $583m investment",
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Germany’s offshore carbon storage legislation faces legal challenge",
    "source": "Splash247",
-   "summary": "Australia’s Finder Energy and Timor-Leste’s national oil company, Timor GAP, have made the final investment decision on the $583m Kuda Tasi and Jahal (KTJ) offshore oil development. The investment decision comes following approval of the development work progr",
-   "img": "https://splash247.com/wp-content/uploads/2025/12/Petrojarl-I-FPSO.jpg",
-   "date": "2026-11-30T11:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "OceanSTAR Elite and Weihua strike FPSO hull deal",
-   "source": "Splash247",
-   "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy Industry, covers the construction of hulls b",
-   "img": "https://splash247.com/wp-content/uploads/2026/11/OceanSTAR-Elite-FPSO.jpg",
-   "date": "2026-11-30T10:00:00+00:00"
+   "summary": "German environmental organisation BUND has launched a constitutional challenge against legislation paving the way for commercial-scale carbon capture and storage (CCS), including the permanent storage of carbon dioxide beneath the North Sea. The organisation, ",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/CCS-carbon-capture-and-storage-AI-generated.jpg",
+   "date": "2026-12-01T10:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -219,21 +209,31 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Equinor Cuts 2026 Production Growth Forecast After Offshore Outages",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "img": "",
-   "date": "2026-11-26T03:01:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Equinor Extends Saipem's Subsea Robotics Contract off Norway",
    "source": "Offshore Engineer Magazine",
    "summary": "",
    "img": "",
    "date": "2026-11-24T12:13:59+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "North Sea supply chain bottlenecks loom as $32.4 billion decom wave and offshore wind expansion collide",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-11-27T11:00:22+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Equinor keeps Subsea 7 vessel working through 2028",
+   "source": "Splash247",
+   "summary": "",
+   "img": "",
+   "date": "2026-11-27T07:21:46+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -269,21 +269,31 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "$2.3 billion integrated LNG-to-power project on the development agenda in South Africa",
-   "source": "Offshore Energy",
-   "summary": "",
-   "img": "",
-   "date": "2026-11-24T10:06:57+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Chevron Starts Well in Surge of Oil Drilling Offshore Namibia",
    "source": "Bloomberg.com",
    "summary": "",
    "img": "",
    "date": "2026-11-30T13:01:30+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "img": "",
+   "date": "2026-11-27T17:16:00+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Klubben bekreftar: Alexandersson ferdig i Rosenborg",
+   "source": "NRK Trøndelag",
+   "summary": "Laurdagens kamp mellom Rosenborg og Molde blei Freyr Alexandersson sin siste som trenar for trønderane.",
+   "img": "",
+   "date": "2026-12-01T10:02:32+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -316,54 +326,34 @@
    "date": "2026-11-29T18:25:45+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "I tårer etter seier mot Molde – bekrefter enighet med ny klubb",
-   "source": "NRK Trøndelag",
-   "summary": "Kampen mellom Rosenborg og Molde ser ut til å ha vært Freyr Alexanderssons siste.",
+   "title": "Brukar sinne som superkraft i julestria",
+   "source": "NRK",
+   "summary": "– Sinne er ei kjempepositiv kraft, då får du ting gjort! Håvard Lilleheie demonstrerer dette til fulle i «Bakemesterskapet julespesial».",
+   "img": "https://gfx.nrk.no/HPqIBvpYXfL2QdEU9u9iNgGGtOkApzXNDVrkcV0p1msQ.jpg",
+   "date": "2026-12-01T11:09:17+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Konkurransetilsynet gransker SAS og Norwegian",
+   "source": "NRK",
+   "summary": "Konkurransetilsynet undersøker om flyselskapene SAS og Norwegian kan ha svekket konkurransen i luftfartsmarkedet. Tilsynet skal undersøke om SAS og Norwegian kan ha «svekket konkurransen i luftfartsmarkedet gjennom offentlig prissignalisering eller annen form ",
    "img": "",
-   "date": "2026-11-28T19:11:20+00:00"
+   "date": "2026-12-01T11:03:00+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Eksplosiv vekst: Forsvarsindustrien til himmels",
+   "title": "Norse har gjeld på nær 7 milliarder",
    "source": "NRK",
-   "summary": "Forsvarssektoren er nå den raskest voksende industrien i Norge.",
-   "img": "https://gfx.nrk.no/7Z_4Hv-H9uvUdltS0iAvyw52rR28CLBid-Sbg8nWyUjg.jpg",
-   "date": "2026-11-30T21:59:15+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Reiselivsgründer: – Hysteri fra folk som ikke aner hva de prater om",
-   "source": "NRK",
-   "summary": "Bedrift ble nektet å ha ansatte guider i vannet under hvalsafari. Nå raser sjefen mot myndighetene, som han mener ikke har peiling på ville dyr.",
-   "img": "https://gfx.nrk.no/huwrybivDFVQcg9SdjUWugJ6HK2L9MWxBX1d8XlkHYMA.jpg",
-   "date": "2026-11-30T21:23:52+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ekspert meiner jobben står på spel: – Ville vore ein liten katastrofe",
-   "source": "NRK",
-   "summary": "Desember kan starte med ellevill jubel. Men det kan også bli bekmørke dagar for Gemma Grainger.",
-   "img": "https://gfx.nrk.no/Z0EJ4MXL5oDElZwYFsXrjwy4Ggq9rafBQC1_xv3jlIxA.jpg",
-   "date": "2026-11-30T20:19:00+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "To menn tiltalt for å dumpe olje og kjemikalier rett i fjorden",
-   "source": "NRK",
-   "summary": "Politiet mener avfallsselskapet sparte millioner på ulovlig dumping i oljebyen Stavanger.",
-   "img": "https://gfx.nrk.no/u66uulGdGpCgyFv5m_8Mtg51f2f-MzaYg694KhaLtduA.jpg",
-   "date": "2026-11-30T20:14:09+00:00"
+   "summary": "Flyselskapet Norse slo seg selv konkurs i forrige uke. Selskapet har enorm gjeld.",
+   "img": "https://gfx.nrk.no/eBrxNm3phGmHZpKB90EjiwaL389QJzVZYJslFmKM0DVg.jpg",
+   "date": "2026-12-01T10:54:19+00:00"
   }
  ]
 }
