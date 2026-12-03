@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:14:01.836476+00:00",
+ "updated": "2026-12-03T11:36:36.302056+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -9,11 +9,51 @@
    "tag": "Oslo Børs",
    "cls": "t-bors",
    "weight": 3,
-   "title": "Sentia awarded design and build contract for Equinor s new headquarters at Forus",
-   "source": "Sentia ASA",
-   "summary": "HENT AS, a subsidiary of Sentia ASA, has signed a design and build contract (phase 2) for the redevelopment and refurbishment of Equinor's new headquarters at Forus Øst in Stavanger, Norway.",
+   "title": "Subsea 7 S.A. Notification of major holding",
+   "source": "Subsea 7 S.A.",
+   "summary": "Subsea 7 S.A. has received notification of transactions in its shares by a major shareholder. Please see the attachment for details.",
    "img": "",
-   "date": "2026-12-02T07:45:03.200Z"
+   "date": "2026-12-03T11:32:14.646Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "OKEA ASA - Production from Bestla ahead of schedule",
+   "source": "OKEA ASA",
+   "summary": "(Trondheim, 3 December 2026) OKEA ASA (OSE: OKEA) has started production from the Bestla field. The project was completed ahead of schedule and below budget.",
+   "img": "",
+   "date": "2026-12-03T11:00:05.323Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "DNO Announces First Oil from Bestla Field",
+   "source": "DNO ASA",
+   "summary": "Oslo, 3 December 2026 - DNO ASA, the Norwegian oil and gas operator, today announced that production has started from the Bestla oil and gas field in the northern North Sea, ahead of schedule and below budget.",
+   "img": "",
+   "date": "2026-12-03T11:00:00.946Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "The Goldman Sachs Group, Inc. Disclosure in BORR DRILLING LIMITED",
+   "source": "Borr Drilling Limited",
+   "summary": "Please see attachment on www.newsweb.no",
+   "img": "",
+   "date": "2026-12-03T07:16:16.177Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "TGS Awarded 4D OBN Contract for Petrobras ",
+   "source": "TGS ASA",
+   "summary": "OSLO, Norway (3 December 2026) - TGS, a leading global provider of energy data and intelligence, is pleased to announce the award of a 4D OBN monitoring contract for Petrobras over the Búzios field in the Santos Basin offshore Brazil.",
+   "img": "",
+   "date": "2026-12-03T06:00:01.196Z"
   },
   {
    "tag": "Oslo Børs",
@@ -54,46 +94,6 @@
    "summary": "Det er fastsatt ny Obligasjonsrente for NO0013572438. Ny Obligasjonsrente i Renteperioden 03.12.2026 - 03.03.2027 er 7.43. Ticker: ODF12 Den nye Obligasjonsrenten og Renteperioden er fastsatt i henhold til Obligasjonsavtalen.",
    "img": "",
    "date": "2026-12-01T12:45:01.636Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Henrik Melsom takes over as CEO of Moreld Apply",
-   "source": "Moreld ASA",
-   "summary": "Henrik Melsom has today assumed the role of CEO of Moreld Apply, as announced on 30 June 2026. He succeeds Karsten Gudmundset, who retires after leading the company since 2016, when it was Apply Sørco.",
-   "img": "",
-   "date": "2026-12-01T07:00:14.941Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Panoro Energy - Ex Cash Distribution Today",
-   "source": "Panoro Energy ASA",
-   "summary": "Oslo, 1 December 2026 - The shares in Panoro Energy ASA will be traded ex cash distribution (NOK 0.356 per share) as from today, 1 December 2026. The payment date will be on or around 21 December 2026.",
-   "img": "",
-   "date": "2026-12-01T06:00:07.174Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "EIOF - Contract extension for Seven Viking",
-   "source": "Eidesvik Offshore ASA",
-   "summary": "Reference is made to the stock exchange notice published on 27 November 2026. Subsea7 has exercised the option to extend the contract with Eidesvik Seven Chartering AS, a joint venture company between Subsea7 and Eidesvik Offshore ASA (\"Eidesvik\"), for the …",
-   "img": "",
-   "date": "2026-11-30T12:19:10.407Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "OKEA ASA - Changes to the board of directors and notice of extraordinary general meeting",
-   "source": "OKEA ASA",
-   "summary": "(Trondheim, 30 November 2026) OKEA ASA (OSE: OKEA) In connection with planned leadership changes in the Bangchak group, Chaiwat Kovavisarach (chairman) and Mike Fischer (vice chair) have resigned from the board of directors of OKEA ASA with effect from 1 …",
-   "img": "",
-   "date": "2026-11-30T12:00:18.741Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -176,34 +176,24 @@
    "date": "2026-11-04T16:41:18+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Transocean completes landmark $5.8bn Valaris deal",
-   "source": "Splash247",
-   "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when announced in February, closed on Tuesday follo",
-   "img": "https://splash247.com/wp-content/uploads/2021/10/Valaris-DS-9.jpg",
-   "date": "2026-12-02T02:40:16+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Harbour Energy books Well-Safe jackup for decom campaign",
-   "source": "Splash247",
-   "summary": "Aberdeen-based decommissioning specialist Well-Safe Solutions has secured a rig contract with UK independent Harbour Energy for well abandonment work in the East Irish Sea. The deal will see the company deploy its harsh-environment jackup rig Well-Safe Protect",
-   "img": "https://splash247.com/wp-content/uploads/2024/11/Well-Safe-Protector-in-North-Sea-.jpg",
-   "date": "2026-12-02T02:30:00+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
-   "weight": 3,
-   "title": "Saipem wins Equinor extension for Njord subsea drone services through 2034",
-   "source": "World Oil",
-   "summary": "",
-   "img": "",
-   "date": "2026-11-26T05:48:31+00:00"
+   "weight": 2,
+   "title": "Ithaca Energy hands EnerMech five-year offshore services deal",
+   "source": "Splash247",
+   "summary": "Aberdeen-based engineering services specialist EnerMech has secured a five-year contract from Ithaca Energy covering crane and lifting equipment operations across its North Sea asset portfolio. The deal will see the company continue supporting Ithaca’s offshor",
+   "img": "https://splash247.com/wp-content/uploads/2021/01/Neptune-Energy-Cygnus.jpg",
+   "date": "2026-12-03T11:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Petrobras taps TGS for five-month Búzios survey",
+   "source": "Splash247",
+   "summary": "Oslo-listed seismic specialist TGS has secured a 4D OBN monitoring contract for Petrobras over the Búzios field in Brazil’s Santos Basin. The survey area is located approximately 180 km offshore Rio de Janeiro, in water depths of around 1,700 to 2,100 m. Acqui",
+   "img": "https://splash247.com/wp-content/uploads/2026/08/Ramform-Titan-TGS.jpg",
+   "date": "2026-12-03T10:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -219,6 +209,16 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
+   "title": "Subsea7 wins Equinor extension for Seven Viking IMR work through 2028",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-11-27T08:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
    "title": "Equinor keeps Subsea 7 vessel working through 2028",
    "source": "Splash247",
    "summary": "",
@@ -229,11 +229,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Equinor Cuts 2026 Production Growth Forecast After Offshore Outages",
-   "source": "Yahoo Finance",
+   "title": "New discovery for Equinor and partners offshore Norway",
+   "source": "Upstream Online",
    "summary": "",
    "img": "",
-   "date": "2026-11-26T03:01:00+00:00"
+   "date": "2026-12-02T07:56:18+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -269,101 +269,101 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Shearwater wins TotalEnergies 4D seismic survey offshore Angola",
-   "source": "World Oil",
+   "title": "Chevron Starts Drilling in Namibia as Offshore Activity Surges",
+   "source": "Yahoo Finance",
    "summary": "",
    "img": "",
-   "date": "2026-11-25T21:16:10+00:00"
+   "date": "2026-12-01T14:18:00+00:00"
   },
   {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Chevron Starts Well in Surge of Oil Drilling Offshore Namibia",
-   "source": "Bloomberg.com",
+   "title": "Sintana Energy confirms Chevron has begun drilling Nabba-1X well offshore Namibia",
+   "source": "Proactive financial news",
    "summary": "",
    "img": "",
-   "date": "2026-11-30T13:01:30+00:00"
+   "date": "2026-12-01T07:07:00+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Mener konflikten rundt Fosen-rein er sterkt overdrevet",
+   "title": "Hedda (19) og trøndersk sodd tok Europa med storm",
+   "source": "NRK Trøndelag",
+   "summary": "Hedda Lund Børresen (19) slo unge kokkar frå heile Europa med sin eigen versjon av trøndersk sodd.",
+   "img": "",
+   "date": "2026-12-03T10:13:29+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Dette grepet skal gjøre VM-håpet raskere: – Har latterlig mye å si",
+   "source": "NRK Trøndelag",
+   "summary": "En bitte liten plastbit skal forhåpentligvis bidra til at Fredrik Møller (26) knekker koden i utfor denne vinteren.",
+   "img": "",
+   "date": "2026-12-03T04:45:53+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Vogntog sakset på E6",
    "source": "NRK Trøndelag",
    "summary": "",
    "img": "",
-   "date": "2026-12-02T06:27:27+00:00"
+   "date": "2026-12-02T20:43:10+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Her går Molde-supporterane til angrep: – Ser alvorleg på det som skjedde",
+   "title": "Foreslår lavere fart på ny motorvei",
    "source": "NRK Trøndelag",
-   "summary": "Politiet er kjent med valdsepisoden på Lerkendal, men har ikkje oppretta sak.",
+   "summary": "Trygg Trafikk krever tiltak etter flere trafikkfarlige situasjoner på ny E6 i Trøndelag.",
    "img": "",
-   "date": "2026-12-01T16:40:57+00:00"
+   "date": "2026-12-02T18:00:33+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Ulykke ved to tunneler i Trondheim – store trafikale problemer",
-   "source": "NRK Trøndelag",
-   "summary": "Det har vært både trafikkuhell og ulykke i to ulike tunneler i Trondheim. Nå står trafikken på E6 flere steder.",
+   "title": "PST om å reise til Russland: Risikerer avhør og press",
+   "source": "NRK",
+   "summary": "Russland har rekruttert reisende fra Norge til å gjøre «oppdrag» for seg, mener PST. En ny melding til reisende minner om faren ved å krysse grensa.",
+   "img": "https://gfx.nrk.no/Rdoif1wv3HMZEVxxjdQbGAinJ9sRVX-ur6g_lYGu5Rfg.jpg",
+   "date": "2026-12-03T10:44:32+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Boligprisene i Norge falt 0,8 prosent i november, ifølge Eiendom Norge",
+   "source": "NRK",
+   "summary": "Boligprisene gikk ned 0,8 prosent i november, viser ferske tall fra Eiendom Norge. Hittil i år har boligprisene i landet steget med 2,4 prosent. Det er vanlig at boligprisene faller om høsten, ifølge Eiendom Norge.",
    "img": "",
-   "date": "2026-12-01T15:48:32+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Åtte bilistar har køyrd feil veg i 110-sona – set framleis ikkje inn tiltak",
-   "source": "NRK Trøndelag",
-   "summary": "Trass i at åtte bilistar har køyrd mot trafikken i 110-sona på nye E6 i Trøndelag blir tiltak for å unngå dette førebels berre vurdert.",
-   "img": "",
-   "date": "2026-12-01T14:26:44+00:00"
+   "date": "2026-12-03T10:00:24+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Henlegger saken etter storbrannen i Krokstadelva",
+   "title": "Oransje farevarsel i store delar av Nord-Norge: – Atmosfærisk elv",
    "source": "NRK",
-   "summary": "Statsadvokaten har bestemt at man henlegger saken mot mannen som ble mistenkt etter brannen i Krokstadelva.",
-   "img": "https://gfx.nrk.no/FKpwRBtj30lMbSjZGaQV0QpFz3WEpnFGAUw1_GwqaFww.jpg",
-   "date": "2026-12-02T09:06:17+00:00"
+   "summary": "Både Meteorologisk institutt og NVE har oppgradert til oransje farevarsel, og åtvarar mot fleire større skredhendingar og overvatn i Nord-Norge.",
+   "img": "https://gfx.nrk.no/XyFEj6o4t-_cjo0Re_MhJAPru7OZricvwgzjj9AHJvYw.jpg",
+   "date": "2026-12-03T09:34:58+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Politiet forbereder seg på økt trafikk fra Russland",
+   "title": "Jakob Ingebrigtsen bryter med Sandnes IL: – Trist å erkjenne",
    "source": "NRK",
-   "summary": "Politiet i Finnmark ruster seg for økt trafikk ved Storskog etter at Estland stengte grensen mot Russland. Forsker mener en omvei via Kirkenes er lite sannsynlig.",
-   "img": "https://gfx.nrk.no/9OnIGKLOU_IvZRFITRgSNwxxCwCm4zt3MFJCP6VAQZAQ.jpg",
-   "date": "2026-12-02T06:12:40+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Enormt inntektshopp for Kjetil Knutsen – knuser landslagstrener Ståle Solbakken",
-   "source": "NRK",
-   "summary": "Kjetil Knutsens Mesterliga-eventyr med Bodø/Glimt betaler godt. Skattelistene for 2025 viser at han tjente langt bedre enn landslagstrener Ståle Solbakken.",
-   "img": "https://gfx.nrk.no/vvwi9zeLoSO7IAmcc8w80QpQ_cHTXRpY9eUCB9_JB0qA.jpg",
-   "date": "2026-12-02T06:16:32+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Saltfjellet stengt etter ulykke med flere biler – håper å åpne veien snart",
-   "source": "NRK",
-   "summary": "Flere biler kolliderte ved Randalen langs E6 i Rana tirsdag kveld. Veien er stengt i begge retninger ved Bolna bom.",
-   "img": "https://gfx.nrk.no/xd1IRZeP7MdaLuVdw-TuJgtuPVjcdnVI9joI6n1den8g.jpg",
-   "date": "2026-12-01T22:08:33+00:00"
+   "summary": "Løperstjernen Jakob Ingebrigtsen bryter med Sandnes IL og har meldt overgang til Spring IL.",
+   "img": "https://gfx.nrk.no/JV9M6RoMl5jLFh-PySYehQLjl21yESNAgCung_I9yN_w.jpg",
+   "date": "2026-12-03T08:43:19+00:00"
   }
  ]
 }
