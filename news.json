@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:23:57.644408+00:00",
+ "updated": "2026-12-04T16:10:50.630807+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -179,31 +179,21 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "SLB OneSubsea lands Timor-Leste subsea deal",
+   "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
    "source": "Splash247",
-   "summary": "Australian oil and gas company Finder Energy has awarded SLB OneSubsea an early works contract for the Kuda Tasi and Jahal (KTJ) offshore oil development in Timor-Leste. The contract will allow engineering and procurement activities for the subsea production s",
-   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
-   "date": "2026-12-04T02:40:00+00:00"
+   "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more th",
+   "img": "https://splash247.com/wp-content/uploads/2022/02/Ministry-of-Defense-Ukraine.jpeg",
+   "date": "2026-12-04T09:25:55+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Vattenfall and CIP greenlight 1GW Dutch offshore wind farm",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Germany moves to let developers hand back offshore wind sites",
    "source": "Splash247",
-   "summary": "Swedish utility Vattenfall and Copenhagen Infrastructure Partners (CIP) have taken a final investment decision on the first phase of the 1GW Zeevonk offshore wind development in the Dutch North Sea. Construction is scheduled to begin in 2028, with completion e",
-   "img": "https://splash247.com/wp-content/uploads/2021/12/Vattenfall.jpg",
-   "date": "2026-12-04T02:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Scotland approves world’s largest floating offshore wind project",
-   "source": "Splash247",
-   "summary": "The Scottish government has granted development consent for the proposed 3.6GW Ossian floating offshore wind farm in the North Sea. Located around 84 km off the Aberdeenshire coast, the development will feature up to 265 floating wind turbines across an area o",
-   "img": "https://splash247.com/wp-content/uploads/2024/10/Equinor-floating-wind.jpg",
-   "date": "2026-12-04T02:20:00+00:00"
+   "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy mi",
+   "img": "https://splash247.com/wp-content/uploads/2024/07/RWE-off-wind.jpg",
+   "date": "2026-12-04T09:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -229,11 +219,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Subsea7 wins Equinor extension for Seven Viking IMR work through 2028",
-   "source": "World Oil",
+   "title": "Equinor farms down 30% Bay du Nord stake to Petronas",
+   "source": "Oil & Gas Journal",
    "summary": "",
    "img": "",
-   "date": "2026-11-27T08:00:00+00:00"
+   "date": "2026-12-04T13:43:13+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -249,21 +239,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Resolving Norway competition concerns could secure EU approval for Saipem-Subsea 7 merger",
-   "source": "Baird Maritime",
+   "title": "Petronas joins Equinor and Shell in $10 billion oil project offshore Canada",
+   "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-12-01T18:15:12+00:00"
+   "date": "2026-12-04T12:07:32+00:00"
   },
   {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Opinion: Like a phoenix from the ashes, West Africa rebounds",
+   "title": "Offshore West Africa Regional Report 2026",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-11-30T20:46:57+00:00"
+   "date": "2026-12-04T00:21:29+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -299,81 +289,81 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Fekk tilgang til nesten 500 Telenor-kontoar ved ein feil: «Good nudes sjekk ofte»",
+   "title": "Skal ha mishandla kona i 52 år: – Vi var jo voldelige mot hverandre",
    "source": "NRK Trøndelag",
-   "summary": "Feilen gjorde at mannen ikkje trengde passord for å få tilgang til private bilete og videoar. – Svært lei oss for at dette har skjedd, seier Telenor.",
+   "summary": "Mannen i 70-åra erkjenner å ha utøvd vold mot kona, men mener begge parter bidro til at krangler eskalerte.",
    "img": "",
-   "date": "2026-12-03T18:05:26+00:00"
+   "date": "2026-12-04T14:21:52+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Skal ha blitt mishandla av ektemannen i over 50 år: – Jeg er såpass gammel at nå får jeg holde ut",
-   "source": "NRK Trøndelag",
-   "summary": "Mannen skal jevnlig ha slått, sparket, lugget og kløpet kvinna i underlivet siden 70-tallet.",
-   "img": "",
-   "date": "2026-12-03T17:06:01+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Ram­la fem me­ter ned fra tak",
+   "title": "Satt ned farta på E6 etter mange feilkjøringer",
    "source": "NRK Trøndelag",
    "summary": "",
    "img": "",
-   "date": "2026-12-03T14:45:51+00:00"
+   "date": "2026-12-04T12:25:20+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Spesialenheten har henlagt drapssaken i Stjørdal",
+   "title": "Verner fire skogområder i Nordland",
    "source": "NRK Trøndelag",
-   "summary": "Spesialenheten for politisaker har undersøkt om politiet har gjort noe galt i forbindelse med at Linea Bjørnnes (20) ble funnet i livløs tilstand og senere døde.",
+   "summary": "",
    "img": "",
-   "date": "2026-12-03T13:12:25+00:00"
+   "date": "2026-12-04T11:30:53+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Regjeringa ønsker å bruke 25 millioner på villaksen",
+   "source": "NRK Trøndelag",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-04T11:07:35+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Sametingsråd fikk «blackout» under klima­toppmøtet",
+   "title": "Økning i cyberangrep og fremmede rundt anleggene: – Pakker sakene fort og forsvinner",
    "source": "NRK",
-   "summary": "Sametingsråd Jon-Christer Mudenia måtte beklage overfor både hotellet og den norske ambassaden etter en kveld med alkohol under FNs klimatoppmøte. Nå mener sametingspresidenten at han bør få sjansen til å gjenvinne tilliten.",
-   "img": "https://gfx.nrk.no/9o3G6iTlriM2E7dzIYbnmAzh4dkW_P6p_0BVHFtf3p-A.jpg",
-   "date": "2026-12-04T06:04:12+00:00"
+   "summary": "Kongsberg Gruppen opplever en tydelig økning i sikkerhetshendelser i 2026. Nå styrker forsvarsbedriften vaktholdet og trener ansatte i å oppdage unormal aktivitet.",
+   "img": "https://gfx.nrk.no/iJj4QxcJkpPI75_1HEo5aQ0XVaCiqD9T8tOjjuVYJ-LA.jpg",
+   "date": "2026-12-04T14:26:45+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Advares mot å kjøre kroppen i senk: – Kan få problemer en god stund",
+   "title": "Her døydde 22.600 torskar på éi natt",
    "source": "NRK",
-   "summary": "Sist sesong ble OL-drømmen knust av egne lunger. Nå har Harald Østberg Amundsen tatt grep - og merker effekten allerede.",
-   "img": "https://gfx.nrk.no/uqwYPJkVcgqScdf32XlWUwHaRr9HL6IEHIML3ZXzhH7Q.jpg",
-   "date": "2026-12-04T05:52:25+00:00"
+   "summary": "Store mengder torsk døydde i merda på Sunnmøre. Oppdrettselskapet trur fisken blei skremd til døde. Mattilsynet ser alvorleg på saka.",
+   "img": "https://gfx.nrk.no/dAmLgSBPe40LgiyhbDvypQQpRfxqV3rjJ3JCRUxPgzGQ.jpg",
+   "date": "2026-12-04T14:02:16+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Sønnen havnet i fengsel – mamma satt igjen på utsiden uten hjelp",
+   "title": "OL-mesteren i langrenn tilbake med seier: – Han pisser på skiskytterne",
    "source": "NRK",
-   "summary": "Mange pårørende av straffedømte opplever å få lite eller ingen hjelp fra det offentlige. For noen betyr det år i isolasjon med skam og skyldfølelse.",
-   "img": "https://gfx.nrk.no/Ul3vSXP2CLDNnjXLAHtbEALctbrtJPd2548TcAl6uEGQ.jpg",
-   "date": "2026-12-03T20:40:05+00:00"
+   "summary": "Einar Hedegart (25) leverte et kjempeløp og vant da han var tilbake i det gjeveste selskapet.",
+   "img": "https://gfx.nrk.no/aEkPitZOwHcynGuhX2gChgOBgX6TAmikH1Yt0K0EdywA.jpg",
+   "date": "2026-12-04T13:50:47+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kopierte treningstriks fra anime-serie: – Psyker ut de andre",
+   "title": "Kommunene kan innføre cruise­avgift: – Vi er positive",
    "source": "NRK",
-   "summary": "Før denne sesongen ville Sturla Holm Lægreid «røske opp» og gjøre ting annerledes i treningen. Et triks fra anime tror han har bidratt til å gjøre ham bedre.",
-   "img": "https://gfx.nrk.no/MDrL-uE9Rgc5PfWFYCRXdgeU4gspud-SEkaV_NaGmxHw.jpg",
-   "date": "2026-12-03T20:22:56+00:00"
+   "summary": "Kommuner med stor cruisetrafikk, kan fra neste år kreve inn 50 kroner per cruisepassasjer. Det er halvparten av det regjeringen opprinnelig foreslo.",
+   "img": "https://gfx.nrk.no/u-D2w9eEFSdI6rMT3L5yawP0lEipuxAmNh8KIPOOufdg.jpg",
+   "date": "2026-12-04T11:07:14+00:00"
   }
  ]
 }
