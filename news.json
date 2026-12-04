@@ -1,10 +1,40 @@
 {
- "updated": "2026-12-03T11:36:36.302056+00:00",
+ "updated": "2026-12-04T07:23:57.644408+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 4,
+   "title": "TGS Awarded Streamer Contract in West Africa ",
+   "source": "TGS ASA",
+   "summary": "OSLO, Norway (4 December 2026) - TGS, a leading provider of energy data and intelligence, is pleased to announce the award of a 3D streamer acquisition contract in the West Africa region.",
+   "img": "",
+   "date": "2026-12-04T06:00:01.260Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Vår Energi receives credit rating upgrade from Moody's",
+   "source": "Vår Energi ASA",
+   "summary": "Sandnes, Norway, 3 December 2026: Vår Energi ASA (OSE: VAR, \"Vår Energi\", \"the Company\") has been upgraded by Moody's Ratings (\"Moody's\") to a long-term issuer credit rating of Baa2 from Baa3, with a stable outlook.",
+   "img": "",
+   "date": "2026-12-03T17:19:51.577Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "OKEA ASA increases ownership in the Brage hub",
+   "source": "OKEA ASA",
+   "summary": "Trondheim, 3 December 2026 - OKEA ASA (OSE: OKEA) has entered into a sale and purchase agreement with Lime Petroleum AS (\"LIME\") to acquire its 33.8434% working interest (\"WI\") in the Brage field and 17% WI in the Bestla field for a cash consideration of USD …",
+   "img": "",
+   "date": "2026-12-03T16:00:05.540Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -49,11 +79,11 @@
    "tag": "Oslo Børs",
    "cls": "t-bors",
    "weight": 3,
-   "title": "TGS Awarded 4D OBN Contract for Petrobras ",
-   "source": "TGS ASA",
-   "summary": "OSLO, Norway (3 December 2026) - TGS, a leading global provider of energy data and intelligence, is pleased to announce the award of a 4D OBN monitoring contract for Petrobras over the Búzios field in the Santos Basin offshore Brazil.",
+   "title": "Sentia awarded design and build contract for Equinor s new headquarters at Forus",
+   "source": "Sentia ASA",
+   "summary": "HENT AS, a subsidiary of Sentia ASA, has signed a design and build contract (phase 2) for the redevelopment and refurbishment of Equinor's new headquarters at Forus Øst in Stavanger, Norway.",
    "img": "",
-   "date": "2026-12-03T06:00:01.196Z"
+   "date": "2026-12-02T07:45:03.200Z"
   },
   {
    "tag": "Oslo Børs",
@@ -66,34 +96,14 @@
    "date": "2026-12-02T06:10:03.299Z"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "OKEA ASA - Trading ex. dividend of NOK 2.00 today",
-   "source": "OKEA ASA",
-   "summary": "Trondheim, 2 December 2026, OKEA ASA (OSE: OKEA) The shares in OKEA ASA will be traded ex. dividend NOK 2.00 per share as from today, 2 December 2026. The payment date will be on, or about 15 December 2026.",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
+   "source": "gCaptain Offshore",
+   "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
    "img": "",
-   "date": "2026-12-02T06:00:16.422Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "TGS Announces Three New Multi-Client 3D Surveys Onshore Canada ",
-   "source": "TGS ASA",
-   "summary": "OSLO, Norway (2 December 2026) - TGS, a leading provider of energy data and intelligence, today announced three new onshore multi-client 3D seismic surveys in West-Central Alberta, Canada: Kakwa South, Grassy Lake and South Simonette.",
-   "img": "",
-   "date": "2026-12-02T06:00:03.034Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Rentefastsettelse",
-   "source": "Odfjell SE",
-   "summary": "Det er fastsatt ny Obligasjonsrente for NO0013572438. Ny Obligasjonsrente i Renteperioden 03.12.2026 - 03.03.2027 er 7.43. Ticker: ODF12 Den nye Obligasjonsrenten og Renteperioden er fastsatt i henhold til Obligasjonsavtalen.",
-   "img": "",
-   "date": "2026-12-01T12:45:01.636Z"
+   "date": "2026-12-03T17:17:12+00:00"
   },
   {
    "tag": "Offshore · Globalt",
@@ -168,42 +178,52 @@
   {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
-   "weight": 2,
-   "title": "Democratic Sweep Puts Trump’s Maritime Agenda in Question",
-   "source": "gCaptain Offshore",
-   "summary": "Democrats’ takeover of both chambers of Congress in Tuesday’s midterm elections has raised new questions about the future of U.S. maritime policy, with implications for tariffs, shipbuilding, the Jones Act,...",
-   "img": "",
-   "date": "2026-11-04T16:41:18+00:00"
+   "weight": 1,
+   "title": "SLB OneSubsea lands Timor-Leste subsea deal",
+   "source": "Splash247",
+   "summary": "Australian oil and gas company Finder Energy has awarded SLB OneSubsea an early works contract for the Kuda Tasi and Jahal (KTJ) offshore oil development in Timor-Leste. The contract will allow engineering and procurement activities for the subsea production s",
+   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
+   "date": "2026-12-04T02:40:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 2,
-   "title": "Ithaca Energy hands EnerMech five-year offshore services deal",
+   "title": "Vattenfall and CIP greenlight 1GW Dutch offshore wind farm",
    "source": "Splash247",
-   "summary": "Aberdeen-based engineering services specialist EnerMech has secured a five-year contract from Ithaca Energy covering crane and lifting equipment operations across its North Sea asset portfolio. The deal will see the company continue supporting Ithaca’s offshor",
-   "img": "https://splash247.com/wp-content/uploads/2021/01/Neptune-Energy-Cygnus.jpg",
-   "date": "2026-12-03T11:00:00+00:00"
+   "summary": "Swedish utility Vattenfall and Copenhagen Infrastructure Partners (CIP) have taken a final investment decision on the first phase of the 1GW Zeevonk offshore wind development in the Dutch North Sea. Construction is scheduled to begin in 2028, with completion e",
+   "img": "https://splash247.com/wp-content/uploads/2021/12/Vattenfall.jpg",
+   "date": "2026-12-04T02:30:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Petrobras taps TGS for five-month Búzios survey",
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Scotland approves world’s largest floating offshore wind project",
    "source": "Splash247",
-   "summary": "Oslo-listed seismic specialist TGS has secured a 4D OBN monitoring contract for Petrobras over the Búzios field in Brazil’s Santos Basin. The survey area is located approximately 180 km offshore Rio de Janeiro, in water depths of around 1,700 to 2,100 m. Acqui",
-   "img": "https://splash247.com/wp-content/uploads/2026/08/Ramform-Titan-TGS.jpg",
-   "date": "2026-12-03T10:00:00+00:00"
+   "summary": "The Scottish government has granted development consent for the proposed 3.6GW Ossian floating offshore wind farm in the North Sea. Located around 84 km off the Aberdeenshire coast, the development will feature up to 265 floating wind turbines across an area o",
+   "img": "https://splash247.com/wp-content/uploads/2024/10/Equinor-floating-wind.jpg",
+   "date": "2026-12-04T02:20:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Equinor, EnEarth and NextGeo advance offshore energy projects across Europe",
+   "title": "OKEA starts up North Sea Bestla-Brage subsea tieback",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-01T20:27:18+00:00"
+   "date": "2026-12-03T23:38:28+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "EXCLUSIVE: Saipem, Subsea7 deal on track for EU approval if Norway issues can be resolved, sources say",
+   "source": "Reuters",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-01T16:29:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -214,16 +234,6 @@
    "summary": "",
    "img": "",
    "date": "2026-11-27T08:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Equinor keeps Subsea 7 vessel working through 2028",
-   "source": "Splash247",
-   "summary": "",
-   "img": "",
-   "date": "2026-11-27T07:21:46+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -269,101 +279,101 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Chevron Starts Drilling in Namibia as Offshore Activity Surges",
-   "source": "Yahoo Finance",
+   "title": "Chevron Starts Well in Surge of Oil Drilling Offshore Namibia",
+   "source": "Bloomberg.com",
    "summary": "",
    "img": "",
-   "date": "2026-12-01T14:18:00+00:00"
+   "date": "2026-11-30T13:01:30+00:00"
   },
   {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Sintana Energy confirms Chevron has begun drilling Nabba-1X well offshore Namibia",
-   "source": "Proactive financial news",
+   "title": "Chevron started drilling offshore Namibia as oil majors race to explore",
+   "source": "Quartz",
    "summary": "",
    "img": "",
-   "date": "2026-12-01T07:07:00+00:00"
+   "date": "2026-11-30T14:23:54+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Hedda (19) og trøndersk sodd tok Europa med storm",
+   "title": "Fekk tilgang til nesten 500 Telenor-kontoar ved ein feil: «Good nudes sjekk ofte»",
    "source": "NRK Trøndelag",
-   "summary": "Hedda Lund Børresen (19) slo unge kokkar frå heile Europa med sin eigen versjon av trøndersk sodd.",
+   "summary": "Feilen gjorde at mannen ikkje trengde passord for å få tilgang til private bilete og videoar. – Svært lei oss for at dette har skjedd, seier Telenor.",
    "img": "",
-   "date": "2026-12-03T10:13:29+00:00"
+   "date": "2026-12-03T18:05:26+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Dette grepet skal gjøre VM-håpet raskere: – Har latterlig mye å si",
+   "title": "Skal ha blitt mishandla av ektemannen i over 50 år: – Jeg er såpass gammel at nå får jeg holde ut",
    "source": "NRK Trøndelag",
-   "summary": "En bitte liten plastbit skal forhåpentligvis bidra til at Fredrik Møller (26) knekker koden i utfor denne vinteren.",
+   "summary": "Mannen skal jevnlig ha slått, sparket, lugget og kløpet kvinna i underlivet siden 70-tallet.",
    "img": "",
-   "date": "2026-12-03T04:45:53+00:00"
+   "date": "2026-12-03T17:06:01+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Vogntog sakset på E6",
+   "title": "Ram­la fem me­ter ned fra tak",
    "source": "NRK Trøndelag",
    "summary": "",
    "img": "",
-   "date": "2026-12-02T20:43:10+00:00"
+   "date": "2026-12-03T14:45:51+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Foreslår lavere fart på ny motorvei",
+   "title": "Spesialenheten har henlagt drapssaken i Stjørdal",
    "source": "NRK Trøndelag",
-   "summary": "Trygg Trafikk krever tiltak etter flere trafikkfarlige situasjoner på ny E6 i Trøndelag.",
+   "summary": "Spesialenheten for politisaker har undersøkt om politiet har gjort noe galt i forbindelse med at Linea Bjørnnes (20) ble funnet i livløs tilstand og senere døde.",
    "img": "",
-   "date": "2026-12-02T18:00:33+00:00"
+   "date": "2026-12-03T13:12:25+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "PST om å reise til Russland: Risikerer avhør og press",
+   "title": "Sametingsråd fikk «blackout» under klima­toppmøtet",
    "source": "NRK",
-   "summary": "Russland har rekruttert reisende fra Norge til å gjøre «oppdrag» for seg, mener PST. En ny melding til reisende minner om faren ved å krysse grensa.",
-   "img": "https://gfx.nrk.no/Rdoif1wv3HMZEVxxjdQbGAinJ9sRVX-ur6g_lYGu5Rfg.jpg",
-   "date": "2026-12-03T10:44:32+00:00"
+   "summary": "Sametingsråd Jon-Christer Mudenia måtte beklage overfor både hotellet og den norske ambassaden etter en kveld med alkohol under FNs klimatoppmøte. Nå mener sametingspresidenten at han bør få sjansen til å gjenvinne tilliten.",
+   "img": "https://gfx.nrk.no/9o3G6iTlriM2E7dzIYbnmAzh4dkW_P6p_0BVHFtf3p-A.jpg",
+   "date": "2026-12-04T06:04:12+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Boligprisene i Norge falt 0,8 prosent i november, ifølge Eiendom Norge",
+   "title": "Advares mot å kjøre kroppen i senk: – Kan få problemer en god stund",
    "source": "NRK",
-   "summary": "Boligprisene gikk ned 0,8 prosent i november, viser ferske tall fra Eiendom Norge. Hittil i år har boligprisene i landet steget med 2,4 prosent. Det er vanlig at boligprisene faller om høsten, ifølge Eiendom Norge.",
-   "img": "",
-   "date": "2026-12-03T10:00:24+00:00"
+   "summary": "Sist sesong ble OL-drømmen knust av egne lunger. Nå har Harald Østberg Amundsen tatt grep - og merker effekten allerede.",
+   "img": "https://gfx.nrk.no/uqwYPJkVcgqScdf32XlWUwHaRr9HL6IEHIML3ZXzhH7Q.jpg",
+   "date": "2026-12-04T05:52:25+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Oransje farevarsel i store delar av Nord-Norge: – Atmosfærisk elv",
+   "title": "Sønnen havnet i fengsel – mamma satt igjen på utsiden uten hjelp",
    "source": "NRK",
-   "summary": "Både Meteorologisk institutt og NVE har oppgradert til oransje farevarsel, og åtvarar mot fleire større skredhendingar og overvatn i Nord-Norge.",
-   "img": "https://gfx.nrk.no/XyFEj6o4t-_cjo0Re_MhJAPru7OZricvwgzjj9AHJvYw.jpg",
-   "date": "2026-12-03T09:34:58+00:00"
+   "summary": "Mange pårørende av straffedømte opplever å få lite eller ingen hjelp fra det offentlige. For noen betyr det år i isolasjon med skam og skyldfølelse.",
+   "img": "https://gfx.nrk.no/Ul3vSXP2CLDNnjXLAHtbEALctbrtJPd2548TcAl6uEGQ.jpg",
+   "date": "2026-12-03T20:40:05+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Jakob Ingebrigtsen bryter med Sandnes IL: – Trist å erkjenne",
+   "title": "Kopierte treningstriks fra anime-serie: – Psyker ut de andre",
    "source": "NRK",
-   "summary": "Løperstjernen Jakob Ingebrigtsen bryter med Sandnes IL og har meldt overgang til Spring IL.",
-   "img": "https://gfx.nrk.no/JV9M6RoMl5jLFh-PySYehQLjl21yESNAgCung_I9yN_w.jpg",
-   "date": "2026-12-03T08:43:19+00:00"
+   "summary": "Før denne sesongen ville Sturla Holm Lægreid «røske opp» og gjøre ting annerledes i treningen. Et triks fra anime tror han har bidratt til å gjøre ham bedre.",
+   "img": "https://gfx.nrk.no/MDrL-uE9Rgc5PfWFYCRXdgeU4gspud-SEkaV_NaGmxHw.jpg",
+   "date": "2026-12-03T20:22:56+00:00"
   }
  ]
 }
