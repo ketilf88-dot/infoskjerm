@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:10:50.630807+00:00",
+ "updated": "2026-12-04T23:13:18.333267+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -99,6 +99,16 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
+   "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
+   "source": "gCaptain Offshore",
+   "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
+   "img": "",
+   "date": "2026-12-04T20:46:33+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
    "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
    "source": "gCaptain Offshore",
    "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
@@ -164,16 +174,6 @@
    "summary": "The U.S. Department of Energy has closed a $480 million loan to modernize 22 offshore platforms in the Gulf of Mexico, marking the department’s first completed loan financing domestic oil...",
    "img": "",
    "date": "2026-11-10T19:46:23+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Ørsted’s Revolution Wind Reaches Full Operations After Trump Administration Shutdowns",
-   "source": "gCaptain Offshore",
-   "summary": "Danish offshore wind developer Ørsted has completed its 704-megawatt Revolution Wind project off the U.S. East Coast, marking a major milestone for a development that faced repeated shutdown orders from...",
-   "img": "",
-   "date": "2026-11-05T19:52:12+00:00"
   },
   {
    "tag": "Offshore · Globalt",
@@ -279,11 +279,11 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Chevron started drilling offshore Namibia as oil majors race to explore",
-   "source": "Quartz",
+   "title": "Chevron spuds well in Namibian waters with Stena Drilling’s drillship",
+   "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-11-30T14:23:54+00:00"
+   "date": "2026-12-01T14:23:06+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -329,41 +329,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Økning i cyberangrep og fremmede rundt anleggene: – Pakker sakene fort og forsvinner",
+   "title": "Reagerer på nødbolig: – Ingen skal trenge å bo sånn",
    "source": "NRK",
-   "summary": "Kongsberg Gruppen opplever en tydelig økning i sikkerhetshendelser i 2026. Nå styrker forsvarsbedriften vaktholdet og trener ansatte i å oppdage unormal aktivitet.",
-   "img": "https://gfx.nrk.no/iJj4QxcJkpPI75_1HEo5aQ0XVaCiqD9T8tOjjuVYJ-LA.jpg",
-   "date": "2026-12-04T14:26:45+00:00"
+   "summary": "Da 36-åringen låste seg inn i nødboligen fra Nav ble han sjokkert over det han så. Han sier han har sovet på gulvet i fire dager.",
+   "img": "https://gfx.nrk.no/c4nMqyys7ujq-c3HfG56MQS68HYfKSl_tXThY0hO9Z6w.jpg",
+   "date": "2026-12-04T16:33:03+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Her døydde 22.600 torskar på éi natt",
+   "title": "Mener Norge sviktet på dette: – Unødvendig",
    "source": "NRK",
-   "summary": "Store mengder torsk døydde i merda på Sunnmøre. Oppdrettselskapet trur fisken blei skremd til døde. Mattilsynet ser alvorleg på saka.",
-   "img": "https://gfx.nrk.no/dAmLgSBPe40LgiyhbDvypQQpRfxqV3rjJ3JCRUxPgzGQ.jpg",
-   "date": "2026-12-04T14:02:16+00:00"
+   "summary": "Henny Reistad (27) sto for 13 mål og hadde en stor del av æren for at Norge unngikk en katastrofe i EM-åpningen mot Romania. Men landslagssjefen var tydelig irritert over spillet.",
+   "img": "https://gfx.nrk.no/XupZK07NRRhrmv5JrEL0NwTJbkc75DG3GqJW1ZEXRsiA.jpg",
+   "date": "2026-12-04T20:30:23+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "OL-mesteren i langrenn tilbake med seier: – Han pisser på skiskytterne",
+   "title": "Nidal Hasan skal skytes i morgen",
    "source": "NRK",
-   "summary": "Einar Hedegart (25) leverte et kjempeløp og vant da han var tilbake i det gjeveste selskapet.",
-   "img": "https://gfx.nrk.no/aEkPitZOwHcynGuhX2gChgOBgX6TAmikH1Yt0K0EdywA.jpg",
-   "date": "2026-12-04T13:50:47+00:00"
+   "summary": "USAs høyesterett vil ikke stoppe henrettelsen av Nidal Hasan, som etter planen skal skytes i morgen. Det vil bli den første militære henrettelsen i USA siden 1961. Hasan var psykiater ansatt i det amerikanske forsvaret da han 5. november 2009 tok livet av 12 u",
+   "img": "https://gfx.nrk.no/MKJKEGw_qxAgpy5nKA78zQ9jZxpw4sT2aW_--mI1Fy4Q.jpg",
+   "date": "2026-12-04T19:34:30+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kommunene kan innføre cruise­avgift: – Vi er positive",
+   "title": "Vil ikkje sende kraft til datasenter i nabofylket",
    "source": "NRK",
-   "summary": "Kommuner med stor cruisetrafikk, kan fra neste år kreve inn 50 kroner per cruisepassasjer. Det er halvparten av det regjeringen opprinnelig foreslo.",
-   "img": "https://gfx.nrk.no/u-D2w9eEFSdI6rMT3L5yawP0lEipuxAmNh8KIPOOufdg.jpg",
-   "date": "2026-12-04T11:07:14+00:00"
+   "summary": "Lokalpolitikare i Agder steiler over planane om å byggje ei kraftlinje frå Agder til Telemark som skal sikre nok straum til datasenter.",
+   "img": "https://gfx.nrk.no/wSiJ8q0tkEVnr7DhlhFuaQUIAVPIQogQnkJtN15GEcng.jpg",
+   "date": "2026-12-04T19:27:45+00:00"
   }
  ]
 }
