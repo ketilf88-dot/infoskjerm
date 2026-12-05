@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:21:54.817760+00:00",
+ "updated": "2026-12-05T13:34:32.204213+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -259,16 +259,6 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Telecom Egypt Advances Egypt’s Eastern Digital Corridor with Sharm El Sheikh–Taba Subsea Cable",
-   "source": "Submarine Networks",
-   "summary": "",
-   "img": "",
-   "date": "2026-11-28T08:39:53+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Chevron Starts Well in Surge of Oil Drilling Offshore Namibia",
    "source": "Bloomberg.com",
    "summary": "",
@@ -284,6 +274,36 @@
    "summary": "",
    "img": "",
    "date": "2026-11-30T14:23:54+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Nextgeo Set To Survey Mediterranean Subsea Power Route",
+   "source": "Marine Technology News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-04T15:22:41+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Håper på toppår i nord – mot full stopp i sør",
+   "source": "NRK Trøndelag",
+   "summary": "Mens flere elver ved Trondheimsfjorden kan bli stengt for laksefiske neste år, planlegges det for en ny fiskesesong i Namsenvassdraget.",
+   "img": "",
+   "date": "2026-12-05T10:30:02+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Klæbo spurtslått av ny unggutt: – Det er en arvtaker som mener alvor",
+   "source": "NRK Trøndelag",
+   "summary": "Klæbo ble spurtslått av Lars Heggen på hjemmebane.",
+   "img": "",
+   "date": "2026-12-05T10:04:25+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -306,64 +326,34 @@
    "date": "2026-12-04T12:25:20+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Verner fire skogområder i Nordland",
-   "source": "NRK Trøndelag",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-04T11:30:53+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Regjeringa ønsker å bruke 25 millioner på villaksen",
-   "source": "NRK Trøndelag",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-04T11:07:35+00:00"
+   "title": "United-supportere prøver å blokkere",
+   "source": "NRK",
+   "summary": "Manchester United-supportere skal ønske å få Premier League-kampen mot Coventry lørdag stanset. De har møtt opp i stort antall ved treningsanlegget Carrington for å protestere. Målet skal ifølge nyhetsbyrået PA og The Athletic være å blokkere slik at spillerbu",
+   "img": "https://gfx.nrk.no/YcQfshgo3jYJNZUFEP0sIw5VI_19ugS9onXHiWGPti5Q.jpg",
+   "date": "2026-12-05T13:05:59+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Reagerer på nødbolig: – Ingen skal trenge å bo sånn",
+   "title": "Supertalent irritert etter disk: Meiner dommarane er strengare fordi ho er norsk",
    "source": "NRK",
-   "summary": "Da 36-åringen låste seg inn i nødboligen fra Nav ble han sjokkert over det han så. Han sier han har sovet på gulvet i fire dager.",
-   "img": "https://gfx.nrk.no/c4nMqyys7ujq-c3HfG56MQS68HYfKSl_tXThY0hO9Z6w.jpg",
-   "date": "2026-12-04T16:33:03+00:00"
+   "summary": "Det var knytt stor spenning til om dei norske skijentene kunne hamle opp med den svenske dominansen, under sprinten i Granåsen laurdag. Det vart kaos frå start.",
+   "img": "https://gfx.nrk.no/sLruylUC13UuU4LoZ1z7qQF1xCQxsqycrXxpllOSOJRA.jpg",
+   "date": "2026-12-05T12:59:07+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Mener Norge sviktet på dette: – Unødvendig",
+   "title": "Knotten én bom unna sin første seier",
    "source": "NRK",
-   "summary": "Henny Reistad (27) sto for 13 mål og hadde en stor del av æren for at Norge unngikk en katastrofe i EM-åpningen mot Romania. Men landslagssjefen var tydelig irritert over spillet.",
-   "img": "https://gfx.nrk.no/XupZK07NRRhrmv5JrEL0NwTJbkc75DG3GqJW1ZEXRsiA.jpg",
-   "date": "2026-12-04T20:30:23+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Nidal Hasan skal skytes i morgen",
-   "source": "NRK",
-   "summary": "USAs høyesterett vil ikke stoppe henrettelsen av Nidal Hasan, som etter planen skal skytes i morgen. Det vil bli den første militære henrettelsen i USA siden 1961. Hasan var psykiater ansatt i det amerikanske forsvaret da han 5. november 2009 tok livet av 12 u",
-   "img": "https://gfx.nrk.no/MKJKEGw_qxAgpy5nKA78zQ9jZxpw4sT2aW_--mI1Fy4Q.jpg",
-   "date": "2026-12-04T19:34:30+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Vil ikkje sende kraft til datasenter i nabofylket",
-   "source": "NRK",
-   "summary": "Lokalpolitikare i Agder steiler over planane om å byggje ei kraftlinje frå Agder til Telemark som skal sikre nok straum til datasenter.",
-   "img": "https://gfx.nrk.no/wSiJ8q0tkEVnr7DhlhFuaQUIAVPIQogQnkJtN15GEcng.jpg",
-   "date": "2026-12-04T19:27:45+00:00"
+   "summary": "Karoline Knotten (31) var nær sin første verdenscuptriumf lørdag. – 19 treff, og det gikk bedre i løypa enn jeg fryktet, sier hun til NRK etter 2. plass. – Det var dritkult å lede nesten hele løpet. Jeg ristet og mistet magasinet og gjorde alle sånne feil. Jeg",
+   "img": "https://gfx.nrk.no/JD1-EMn1vBFenGdTX3rV-gpeDXAnzSSbkvjpd14UwPtg.jpg",
+   "date": "2026-12-05T11:45:06+00:00"
   }
  ]
 }
