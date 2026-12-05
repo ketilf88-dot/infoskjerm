@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:34:32.204213+00:00",
+ "updated": "2026-12-05T21:29:48.020866+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -199,6 +199,16 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
+   "title": "EXCLUSIVE: Saipem, Subsea7 deal on track for EU approval if Norway issues can be resolved, sources say",
+   "source": "Reuters",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-03T08:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
    "title": "OKEA starts up North Sea Bestla-Brage subsea tieback",
    "source": "Offshore Magazine",
    "summary": "",
@@ -209,11 +219,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "EXCLUSIVE: Saipem, Subsea7 deal on track for EU approval if Norway issues can be resolved, sources say",
-   "source": "Reuters",
+   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
+   "source": "EnergyNow.com",
    "summary": "",
    "img": "",
-   "date": "2026-12-03T08:00:00+00:00"
+   "date": "2026-12-05T10:27:51+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -234,16 +244,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-01T00:16:51+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "New discovery for Equinor and partners offshore Norway",
-   "source": "Upstream Online",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-02T07:56:18+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -269,21 +269,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Chevron started drilling offshore Namibia as oil majors race to explore",
-   "source": "Quartz",
+   "title": "Africa's richest man pitched a 'people's IPO.' He made $29 billion; debut-day buyers are underwater",
+   "source": "Fortune",
    "summary": "",
    "img": "",
-   "date": "2026-11-30T14:23:54+00:00"
+   "date": "2026-12-05T10:53:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "Nextgeo Set To Survey Mediterranean Subsea Power Route",
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater Lands Four-Month Seismic Job Offshore Angola",
    "source": "Marine Technology News",
    "summary": "",
    "img": "",
-   "date": "2026-12-04T15:22:41+00:00"
+   "date": "2026-12-01T13:12:15+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -299,9 +299,9 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Klæbo spurtslått av ny unggutt: – Det er en arvtaker som mener alvor",
+   "title": "Rystet Klæbo – nå er han redd for å trigge skikongen",
    "source": "NRK Trøndelag",
-   "summary": "Klæbo ble spurtslått av Lars Heggen på hjemmebane.",
+   "summary": "Johannes Høsflot Klæbo måtte se seg slått igjen. Nå håper Lars Heggen at han ikke har trigget langrennskongen etter spurtseieren.",
    "img": "",
    "date": "2026-12-05T10:04:25+00:00"
   },
@@ -329,31 +329,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "United-supportere prøver å blokkere",
+   "title": "Strømkrise i alpinbakken: Kan bruke opp mot 120.000 kroner på ett døgn",
    "source": "NRK",
-   "summary": "Manchester United-supportere skal ønske å få Premier League-kampen mot Coventry lørdag stanset. De har møtt opp i stort antall ved treningsanlegget Carrington for å protestere. Målet skal ifølge nyhetsbyrået PA og The Athletic være å blokkere slik at spillerbu",
-   "img": "https://gfx.nrk.no/YcQfshgo3jYJNZUFEP0sIw5VI_19ugS9onXHiWGPti5Q.jpg",
-   "date": "2026-12-05T13:05:59+00:00"
+   "summary": "Nå etterlyser de mindre alpinsentrene Norgespris på strømmen.",
+   "img": "https://gfx.nrk.no/vZE3Fe0Q3H9T54qS6vuNaA42FoSnT-beK7Mh_3CGrWQg.jpg",
+   "date": "2026-12-05T20:56:24+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Supertalent irritert etter disk: Meiner dommarane er strengare fordi ho er norsk",
+   "title": "Møtte på sykehus med stikkskader",
    "source": "NRK",
-   "summary": "Det var knytt stor spenning til om dei norske skijentene kunne hamle opp med den svenske dominansen, under sprinten i Granåsen laurdag. Det vart kaos frå start.",
-   "img": "https://gfx.nrk.no/sLruylUC13UuU4LoZ1z7qQF1xCQxsqycrXxpllOSOJRA.jpg",
-   "date": "2026-12-05T12:59:07+00:00"
+   "summary": "Nødetatene er på Ullevål sykehus etter at tre personer møtte opp med stikkskader.",
+   "img": "https://gfx.nrk.no/nJ_r2vf7UO9rdULW6vPSxww6FAiwYRvPB0Sd0GTNwtAg.jpg",
+   "date": "2026-12-05T19:41:41+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Knotten én bom unna sin første seier",
+   "title": "Etterlengtet United-seier etter supporterprotest – første ligaseier siden august",
    "source": "NRK",
-   "summary": "Karoline Knotten (31) var nær sin første verdenscuptriumf lørdag. – 19 treff, og det gikk bedre i løypa enn jeg fryktet, sier hun til NRK etter 2. plass. – Det var dritkult å lede nesten hele løpet. Jeg ristet og mistet magasinet og gjorde alle sånne feil. Jeg",
-   "img": "https://gfx.nrk.no/JD1-EMn1vBFenGdTX3rV-gpeDXAnzSSbkvjpd14UwPtg.jpg",
-   "date": "2026-12-05T11:45:06+00:00"
+   "summary": "Maskerte og forbannede Manchester United-fans gjorde at kampen mot Coventry ble kraftig forsinket. Da den først kom i gang, tok United en viktig seier.",
+   "img": "https://gfx.nrk.no/o3GcV0sFydgbLEk8YoQFFAMsOPw9LAENoAYhbJhN1yEQ.jpg",
+   "date": "2026-12-05T14:10:40+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Rekdal raser etter nytt VAR-drama: – Null tillit til dommerstanden",
+   "source": "NRK",
+   "summary": "Bodø/Glimt tok et stort steg mot seriegull med seier borte mot Aalesund. Underveis raste hjemmelaget, etter at de mente de ble frarøvet en scoring.",
+   "img": "https://gfx.nrk.no/pZV7sNBH16QJ_GSVx_pV7w0JRJFPguDjMsVnLlQtyXLA.jpg",
+   "date": "2026-12-05T17:02:44+00:00"
   }
  ]
 }
