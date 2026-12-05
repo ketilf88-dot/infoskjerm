@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:13:18.333267+00:00",
+ "updated": "2026-12-05T04:21:54.817760+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -213,7 +213,7 @@
    "source": "Reuters",
    "summary": "",
    "img": "",
-   "date": "2026-12-01T16:29:00+00:00"
+   "date": "2026-12-03T08:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -229,21 +229,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "New discovery for Equinor and partners offshore Norway",
-   "source": "Upstream Online",
+   "title": "Subsea7 Bags Major Equinor Extension for Seven Viking Vessel",
+   "source": "Marine News Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-02T07:56:18+00:00"
+   "date": "2026-12-01T00:16:51+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Petronas joins Equinor and Shell in $10 billion oil project offshore Canada",
-   "source": "Offshore Energy",
+   "title": "New discovery for Equinor and partners offshore Norway",
+   "source": "Upstream Online",
    "summary": "",
    "img": "",
-   "date": "2026-12-04T12:07:32+00:00"
+   "date": "2026-12-02T07:56:18+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -279,11 +279,11 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Chevron spuds well in Namibian waters with Stena Drilling’s drillship",
-   "source": "Offshore Energy",
+   "title": "Chevron started drilling offshore Namibia as oil majors race to explore",
+   "source": "Quartz",
    "summary": "",
    "img": "",
-   "date": "2026-12-01T14:23:06+00:00"
+   "date": "2026-11-30T14:23:54+00:00"
   },
   {
    "tag": "Trøndelag",
