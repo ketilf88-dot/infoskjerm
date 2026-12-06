@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:29:48.020866+00:00",
+ "updated": "2026-12-06T02:36:09.405780+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -279,11 +279,11 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Shearwater Lands Four-Month Seismic Job Offshore Angola",
-   "source": "Marine Technology News",
+   "title": "Chevron started drilling offshore Namibia as oil majors race to explore",
+   "source": "Quartz",
    "summary": "",
    "img": "",
-   "date": "2026-12-01T13:12:15+00:00"
+   "date": "2026-11-30T14:23:54+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -329,6 +329,26 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Sunniva (29) var gründer: Straffet seg på CV-en",
+   "source": "NRK",
+   "summary": "Flere unge starter egen bedrift. Men gründererfaring kan gjøre veien tilbake til arbeidslivet vanskeligere. Det fikk Sunniva Larsen erfare da hun søkte fast jobb.",
+   "img": "https://gfx.nrk.no/d5qBpMy7YSVsPl8cIkq9NAuh7UGVi4anUsK9wy3lYePg.jpg",
+   "date": "2026-12-05T22:06:35+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Våteste desemberdøgn på 91 år: – Veien går delvis i oppløsning",
+   "source": "NRK",
+   "summary": "Ikke siden 1935 har det kommet så mye nedbør på ett desemberdøgn i Tromsø. Regnet har ført til vann i boliger og store hull i veiene.",
+   "img": "https://gfx.nrk.no/o_VkFjXZoPNu2kI-eN2poAMXmcjIgSr31QxPtruBZHlQ.jpg",
+   "date": "2026-12-05T21:17:16+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Strømkrise i alpinbakken: Kan bruke opp mot 120.000 kroner på ett døgn",
    "source": "NRK",
    "summary": "Nå etterlyser de mindre alpinsentrene Norgespris på strømmen.",
@@ -339,31 +359,11 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Møtte på sykehus med stikkskader",
+   "title": "Tre personer tok seg til Ullevål sykehus med stikkskader – alle utenfor livsfare",
    "source": "NRK",
-   "summary": "Nødetatene er på Ullevål sykehus etter at tre personer møtte opp med stikkskader.",
+   "summary": "Tre personer i 40- og 50-årene ankom Ullevål sykehus med stikkskader lørdag kveld. Alle var bevisste og er utenfor livsfare, opplyser politiet",
    "img": "https://gfx.nrk.no/nJ_r2vf7UO9rdULW6vPSxww6FAiwYRvPB0Sd0GTNwtAg.jpg",
    "date": "2026-12-05T19:41:41+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Etterlengtet United-seier etter supporterprotest – første ligaseier siden august",
-   "source": "NRK",
-   "summary": "Maskerte og forbannede Manchester United-fans gjorde at kampen mot Coventry ble kraftig forsinket. Da den først kom i gang, tok United en viktig seier.",
-   "img": "https://gfx.nrk.no/o3GcV0sFydgbLEk8YoQFFAMsOPw9LAENoAYhbJhN1yEQ.jpg",
-   "date": "2026-12-05T14:10:40+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Rekdal raser etter nytt VAR-drama: – Null tillit til dommerstanden",
-   "source": "NRK",
-   "summary": "Bodø/Glimt tok et stort steg mot seriegull med seier borte mot Aalesund. Underveis raste hjemmelaget, etter at de mente de ble frarøvet en scoring.",
-   "img": "https://gfx.nrk.no/pZV7sNBH16QJ_GSVx_pV7w0JRJFPguDjMsVnLlQtyXLA.jpg",
-   "date": "2026-12-05T17:02:44+00:00"
   }
  ]
 }
