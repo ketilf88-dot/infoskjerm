@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:52:16.334622+00:00",
+ "updated": "2026-12-06T18:57:57.054066+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -289,6 +289,26 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Oppdaget tusenvis av åpne databaser hos amerikansk selskap",
+   "source": "NRK Trøndelag",
+   "summary": "Ved hjelp av KI fant selskapet et kritisk sikkerhetshull hos en teknologigigant. Nå advarer de norske bedrifter.",
+   "img": "",
+   "date": "2026-12-06T17:54:46+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Strømkrise i alpinbakken: Kan bruke opp mot 120.000 kroner på ett døgn",
+   "source": "NRK Trøndelag",
+   "summary": "Nå etterlyser de mindre alpinsentrene Norgespris på strømmen.",
+   "img": "",
+   "date": "2026-12-05T20:56:24+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Håper på toppår i nord – mot full stopp i sør",
    "source": "NRK Trøndelag",
    "summary": "Mens flere elver ved Trondheimsfjorden kan bli stengt for laksefiske neste år, planlegges det for en ny fiskesesong i Namsenvassdraget.",
@@ -306,64 +326,44 @@
    "date": "2026-12-05T10:04:25+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Skal ha mishandla kona i 52 år: – Vi var jo voldelige mot hverandre",
-   "source": "NRK Trøndelag",
-   "summary": "Mannen i 70-åra erkjenner å ha utøvd vold mot kona, men mener begge parter bidro til at krangler eskalerte.",
-   "img": "",
-   "date": "2026-12-04T14:21:52+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Satt ned farta på E6 etter mange feilkjøringer",
-   "source": "NRK Trøndelag",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-04T12:25:20+00:00"
+   "title": "Gabriel reddet Arsenal – Kudus med kunstscoring",
+   "source": "NRK",
+   "summary": "En drømmescoring fra Mohammed Kudus så ut til å sørge for at Tottenham skulle vinne 1–0 over Arsenal på hjemmebane, men så dukket Gabriel opp for gjestene. – Man må bare ta av seg hatten for dem – de får ikke panikk, men fortsetter å spille på akkurat samme må",
+   "img": "https://gfx.nrk.no/FLr0DpsyMNEFmUBvXnas3gyr4PJfdT8d076n9GE9OUTg.jpg",
+   "date": "2026-12-06T18:21:09+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Johaug irritert etter full sprekk: – Ingen unnskyldninger",
+   "title": "Norge kan få nabo-duell på veien mot EM: – Sportslig er det en drømmetrekning",
    "source": "NRK",
-   "summary": "Therese Johaug drømte om å klare OL-kravet i maratondebuten i Valencia, men gikk på en stjernesmell.",
-   "img": "https://gfx.nrk.no/BH9dqdaFkME7m34nQVnBSQZV_7VLFD3L0WUGfY_P25IQ.jpg",
-   "date": "2026-12-06T08:39:31+00:00"
+   "summary": "Sverige kan bli en av Norges EM-kvalik-motstandere. Men da må de slå England i mars.",
+   "img": "https://gfx.nrk.no/Suh9o1HQYpbxa05ZSc9WTg1buSm3Px0Rv2rJLVIj_liQ.jpg",
+   "date": "2026-12-06T16:41:18+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Savio på Munchmuseet: – Føles rett å bringe ham hit",
+   "title": "KrF: Uaktuelt å hjelpe Støre",
    "source": "NRK",
-   "summary": "Hele niende etasje på Munchmuseet er nå fylt med kunst av den samiske pioneren John Andreas Savio. – Dette er stort, sier hans sambygdinger.",
-   "img": "https://gfx.nrk.no/3EQ6qBxkuyZc2HJ47o6xRALObnP7xQiR3MSDCjx9fp0A.jpg",
-   "date": "2026-12-06T08:14:43+00:00"
+   "summary": "Arbeiderpartiet (Ap) kjemper mot klokka for å få med MDG på statsbudsjettet. Dersom MDG sier nei til budsjettavtalen, kan KrF sikre flertall. Men Ap vil ikke få noen hjelpende hånd derfra: – Det er uaktuelt for KrF å støtte budsjettavtalen som er utarbeidet av",
+   "img": "https://gfx.nrk.no/4G5w_vfKwsr2Oo5gOoT2QgWvAbGbxRzXh66cYfbqMTNA.jpg",
+   "date": "2026-12-06T16:43:33+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "To hardt skadd etter utforkjøring i Telemark",
+   "title": "Meiner nordmenn bør håpe på tap mot England: – Kan vere full krise",
    "source": "NRK",
-   "summary": "To personer fremstår hardt skadd etter en utforkjøring ved Kviteseid i Telemark natt til søndag. Begge er fraktet til Ullevål sykehus med luftambulanse, melder operasjonsleder Roger Aaser i Sør-Øst politidistrikt. Tre andre som var i bilen er lettere skadet og",
-   "img": "",
-   "date": "2026-12-06T03:34:40+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "To personer beskutt i Oslo",
-   "source": "NRK",
-   "summary": "To personer har fått skuddskader etter skyting på Ila i Oslo natt til søndag. – De er ikke livstruende skadet, opplyser operasjonsleder Christer Martinsen i Oslo politidistrikt natt til søndag. Det ble først meldt om at en person var beskutt. – Det skal ikke v",
-   "img": "",
-   "date": "2026-12-06T03:52:02+00:00"
+   "summary": "Snart blir Noreg sin veg til fotball-EM i Storbritannia avgjort. Ekspertar meiner det norske folk bør håpe på tap mot England for å gjere vegen dit lettare.",
+   "img": "https://gfx.nrk.no/79YHHP7xgEwo_XJnGDZWTgrAUYAU2ccMkinQXRl2bj0Q.jpg",
+   "date": "2026-12-06T15:07:55+00:00"
   }
  ]
 }
