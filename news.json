@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:57:57.054066+00:00",
+ "updated": "2026-12-07T00:56:54.212185+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -179,21 +179,11 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
+   "title": "Germany’s CST books MR tanker pair in China",
    "source": "Splash247",
-   "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more th",
-   "img": "https://splash247.com/wp-content/uploads/2022/02/Ministry-of-Defense-Ukraine.jpeg",
-   "date": "2026-12-04T09:25:55+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Germany moves to let developers hand back offshore wind sites",
-   "source": "Splash247",
-   "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy mi",
-   "img": "https://splash247.com/wp-content/uploads/2024/07/RWE-off-wind.jpg",
-   "date": "2026-12-04T09:00:00+00:00"
+   "summary": "German tanker owner and shipmanager Chemikalien Seetransport (CST) has ordered two MR product tankers at China’s Nantong CIMC Sinopacific Offshore & Engineering (CIMC SOE), stepping up its fleet renewal programme following a string of secondhand disposals. The",
+   "img": "https://splash247.com/wp-content/uploads/2023/06/CIMC-SOE.jpg",
+   "date": "2026-12-06T20:40:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -259,11 +249,11 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Chevron Starts Well in Surge of Oil Drilling Offshore Namibia",
-   "source": "Bloomberg.com",
+   "title": "Chevron Starts Drilling in Namibia as Offshore Activity Surges",
+   "source": "Yahoo Finance",
    "summary": "",
    "img": "",
-   "date": "2026-11-30T13:01:30+00:00"
+   "date": "2026-12-01T14:18:00+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -279,11 +269,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Chevron started drilling offshore Namibia as oil majors race to explore",
-   "source": "Quartz",
+   "title": "Sintana Energy confirms Chevron has begun drilling Nabba-1X well offshore Namibia",
+   "source": "Proactive financial news",
    "summary": "",
    "img": "",
-   "date": "2026-11-30T14:23:54+00:00"
+   "date": "2026-12-01T07:07:00+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Varslar opptil 25 centimeter nysnø – kan gi krevjande køyreforhold",
+   "source": "NRK Trøndelag",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-06T20:01:35+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -316,14 +316,34 @@
    "date": "2026-12-05T10:30:02+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Rystet Klæbo – nå er han redd for å trigge skikongen",
-   "source": "NRK Trøndelag",
-   "summary": "Johannes Høsflot Klæbo måtte se seg slått igjen. Nå håper Lars Heggen at han ikke har trigget langrennskongen etter spurtseieren.",
+   "title": "USA: Jagerfly styrtet etter feil fra annet amerikansk fly",
+   "source": "NRK",
+   "summary": "Fredag styrtet et amerikansk F-16 jagerfly nær Hormuzstredet i Midtøsten. Det skal ha krasjet etter at piloten skjøt seg ut. Før det ble pilotens fly ha blitt feilaktig utpekt som mål av et annet amerikansk fly, ifølge USAs sentralkommando. Militæret sier inge",
    "img": "",
-   "date": "2026-12-05T10:04:25+00:00"
+   "date": "2026-12-06T20:51:28+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Hisset seg opp på sidelinjen: – Han er forbanna",
+   "source": "NRK",
+   "summary": "Norge knuste Sveits, men det var ikke alt trenerteamet var fornøyd med i løpet av kampen.",
+   "img": "https://gfx.nrk.no/GphdLmoTshTDuRaPemrShwez_unrMJj_Vu1K5yhENV2A.jpg",
+   "date": "2026-12-06T20:26:09+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Israel: Kan bli regjering uten Netanyahu",
+   "source": "NRK",
+   "summary": "Israels opposisjonsleder Gadi Eisenkot har gitt landets president beskjed om han har nok støtte til å danne en ny regjering. Eisenkot lovet under valgkampen å samle Israel hvis han blir statsminister. Han har også gått til valg på at ultraortodokse jøder må av",
+   "img": "",
+   "date": "2026-12-06T19:19:06+00:00"
   },
   {
    "tag": "Norge",
@@ -334,36 +354,6 @@
    "summary": "En drømmescoring fra Mohammed Kudus så ut til å sørge for at Tottenham skulle vinne 1–0 over Arsenal på hjemmebane, men så dukket Gabriel opp for gjestene. – Man må bare ta av seg hatten for dem – de får ikke panikk, men fortsetter å spille på akkurat samme må",
    "img": "https://gfx.nrk.no/FLr0DpsyMNEFmUBvXnas3gyr4PJfdT8d076n9GE9OUTg.jpg",
    "date": "2026-12-06T18:21:09+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Norge kan få nabo-duell på veien mot EM: – Sportslig er det en drømmetrekning",
-   "source": "NRK",
-   "summary": "Sverige kan bli en av Norges EM-kvalik-motstandere. Men da må de slå England i mars.",
-   "img": "https://gfx.nrk.no/Suh9o1HQYpbxa05ZSc9WTg1buSm3Px0Rv2rJLVIj_liQ.jpg",
-   "date": "2026-12-06T16:41:18+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "KrF: Uaktuelt å hjelpe Støre",
-   "source": "NRK",
-   "summary": "Arbeiderpartiet (Ap) kjemper mot klokka for å få med MDG på statsbudsjettet. Dersom MDG sier nei til budsjettavtalen, kan KrF sikre flertall. Men Ap vil ikke få noen hjelpende hånd derfra: – Det er uaktuelt for KrF å støtte budsjettavtalen som er utarbeidet av",
-   "img": "https://gfx.nrk.no/4G5w_vfKwsr2Oo5gOoT2QgWvAbGbxRzXh66cYfbqMTNA.jpg",
-   "date": "2026-12-06T16:43:33+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Meiner nordmenn bør håpe på tap mot England: – Kan vere full krise",
-   "source": "NRK",
-   "summary": "Snart blir Noreg sin veg til fotball-EM i Storbritannia avgjort. Ekspertar meiner det norske folk bør håpe på tap mot England for å gjere vegen dit lettare.",
-   "img": "https://gfx.nrk.no/79YHHP7xgEwo_XJnGDZWTgrAUYAU2ccMkinQXRl2bj0Q.jpg",
-   "date": "2026-12-06T15:07:55+00:00"
   }
  ]
 }
