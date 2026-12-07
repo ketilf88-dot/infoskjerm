@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-07T00:56:54.212185+00:00",
+ "updated": "2026-12-07T09:21:00.759177+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "NRK Trøndelag",
+  "NRK"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 4,
+   "title": "TGS Announces Ifeatu Multi-Client 3D Survey Offshore Nigeria",
+   "source": "TGS ASA",
+   "summary": "OSLO, Norway (7 December 2026) - TGS, a global provider of energy data and intelligence, announces the Ifeatu Multi-Client 3D (MC3D) survey offshore north- west Nigeria.",
+   "img": "",
+   "date": "2026-12-07T06:00:01.102Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -84,16 +96,6 @@
    "summary": "HENT AS, a subsidiary of Sentia ASA, has signed a design and build contract (phase 2) for the redevelopment and refurbishment of Equinor's new headquarters at Forus Øst in Stavanger, Norway.",
    "img": "",
    "date": "2026-12-02T07:45:03.200Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Akastor ASA: Agreement entered into for the sale of NES Fircroft",
-   "source": "Akastor ASA",
-   "summary": "Akastor ASA (OSE: AKAST) announces that an agreement has been entered into for the sale of NES Fircroft to Airswift Global Security Holdings AS (\"Airswift\"). The acquisition is backed by Gemspring Capital Management, which is the majority owner of Airswift.",
-   "img": "",
-   "date": "2026-12-02T06:10:03.299Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -176,14 +178,14 @@
    "date": "2026-11-10T19:46:23+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Germany’s CST books MR tanker pair in China",
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Petronas joins Equinor and Shell in $10bn Canadian offshore project",
    "source": "Splash247",
-   "summary": "German tanker owner and shipmanager Chemikalien Seetransport (CST) has ordered two MR product tankers at China’s Nantong CIMC Sinopacific Offshore & Engineering (CIMC SOE), stepping up its fleet renewal programme following a string of secondhand disposals. The",
-   "img": "https://splash247.com/wp-content/uploads/2023/06/CIMC-SOE.jpg",
-   "date": "2026-12-06T20:40:00+00:00"
+   "summary": "Malaysian state-owned energy giant Petronas has agreed to acquire a 30% interest in Equinor’s Bay du Nord offshore oil development off Newfoundland and Labrador. The deal, signed through the companies’ Canadian subsidiaries, includes interests in seven signifi",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/Newfoundland-and-Labrador-Equinor.jpg",
+   "date": "2026-12-07T02:40:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -259,101 +261,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Africa's richest man pitched a 'people's IPO.' He made $29 billion; debut-day buyers are underwater",
-   "source": "Fortune",
+   "title": "Telecom Egypt Completes New Subsea Cable Landings at Sharm El Sheikh and Ras Ghareb",
+   "source": "TechAfrica News",
    "summary": "",
    "img": "",
-   "date": "2026-12-05T10:53:00+00:00"
+   "date": "2026-12-07T08:03:45+00:00"
   },
   {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Sintana Energy confirms Chevron has begun drilling Nabba-1X well offshore Namibia",
-   "source": "Proactive financial news",
+   "title": "Africa's richest man pitched a 'people's IPO.' He made $29 billion; debut-day buyers are underwater",
+   "source": "Fortune",
    "summary": "",
    "img": "",
-   "date": "2026-12-01T07:07:00+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Varslar opptil 25 centimeter nysnø – kan gi krevjande køyreforhold",
-   "source": "NRK Trøndelag",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-06T20:01:35+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Oppdaget tusenvis av åpne databaser hos amerikansk selskap",
-   "source": "NRK Trøndelag",
-   "summary": "Ved hjelp av KI fant selskapet et kritisk sikkerhetshull hos en teknologigigant. Nå advarer de norske bedrifter.",
-   "img": "",
-   "date": "2026-12-06T17:54:46+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Strømkrise i alpinbakken: Kan bruke opp mot 120.000 kroner på ett døgn",
-   "source": "NRK Trøndelag",
-   "summary": "Nå etterlyser de mindre alpinsentrene Norgespris på strømmen.",
-   "img": "",
-   "date": "2026-12-05T20:56:24+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Håper på toppår i nord – mot full stopp i sør",
-   "source": "NRK Trøndelag",
-   "summary": "Mens flere elver ved Trondheimsfjorden kan bli stengt for laksefiske neste år, planlegges det for en ny fiskesesong i Namsenvassdraget.",
-   "img": "",
-   "date": "2026-12-05T10:30:02+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "USA: Jagerfly styrtet etter feil fra annet amerikansk fly",
-   "source": "NRK",
-   "summary": "Fredag styrtet et amerikansk F-16 jagerfly nær Hormuzstredet i Midtøsten. Det skal ha krasjet etter at piloten skjøt seg ut. Før det ble pilotens fly ha blitt feilaktig utpekt som mål av et annet amerikansk fly, ifølge USAs sentralkommando. Militæret sier inge",
-   "img": "",
-   "date": "2026-12-06T20:51:28+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Hisset seg opp på sidelinjen: – Han er forbanna",
-   "source": "NRK",
-   "summary": "Norge knuste Sveits, men det var ikke alt trenerteamet var fornøyd med i løpet av kampen.",
-   "img": "https://gfx.nrk.no/GphdLmoTshTDuRaPemrShwez_unrMJj_Vu1K5yhENV2A.jpg",
-   "date": "2026-12-06T20:26:09+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Israel: Kan bli regjering uten Netanyahu",
-   "source": "NRK",
-   "summary": "Israels opposisjonsleder Gadi Eisenkot har gitt landets president beskjed om han har nok støtte til å danne en ny regjering. Eisenkot lovet under valgkampen å samle Israel hvis han blir statsminister. Han har også gått til valg på at ultraortodokse jøder må av",
-   "img": "",
-   "date": "2026-12-06T19:19:06+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Gabriel reddet Arsenal – Kudus med kunstscoring",
-   "source": "NRK",
-   "summary": "En drømmescoring fra Mohammed Kudus så ut til å sørge for at Tottenham skulle vinne 1–0 over Arsenal på hjemmebane, men så dukket Gabriel opp for gjestene. – Man må bare ta av seg hatten for dem – de får ikke panikk, men fortsetter å spille på akkurat samme må",
-   "img": "https://gfx.nrk.no/FLr0DpsyMNEFmUBvXnas3gyr4PJfdT8d076n9GE9OUTg.jpg",
-   "date": "2026-12-06T18:21:09+00:00"
+   "date": "2026-12-05T10:53:00+00:00"
   }
  ]
 }
