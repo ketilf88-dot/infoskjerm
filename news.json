@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-08T08:09:43.833860+00:00",
+ "updated": "2026-12-08T20:21:00.647361+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "DOF Group ASA - New long-term PLSV contracts with Petrobras and backlog update",
+   "source": "DOF Group ASA",
+   "summary": "PLSV contracts with Petrobras in Brazil DOF Group ASA (\"DOF\") is pleased to announce the award of new long-term contracts with Petrobras for the Pipe Laying Support Vessels (PLSVs) Skandi Buzios, Skandi Olinda and Skandi Recife, as part of the latest …",
+   "img": "",
+   "date": "2026-12-08T11:57:15.283Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -84,16 +94,6 @@
    "summary": "Please see attachment on www.newsweb.no",
    "img": "",
    "date": "2026-12-03T07:16:16.177Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Sentia awarded design and build contract for Equinor s new headquarters at Forus",
-   "source": "Sentia ASA",
-   "summary": "HENT AS, a subsidiary of Sentia ASA, has signed a design and build contract (phase 2) for the redevelopment and refurbishment of Equinor's new headquarters at Forus Øst in Stavanger, Norway.",
-   "img": "",
-   "date": "2026-12-02T07:45:03.200Z"
   },
   {
    "tag": "Offshore · Norden",
@@ -179,41 +179,31 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 2,
-   "title": "Vestas hit by second offshore wind turbine blade failure",
+   "title": "DOF seals four-year Petrobras deals for pipelay trio",
    "source": "Splash247",
-   "summary": "Danish wind turbine manufacturer Vestas is investigating another blade failure involving its flagship 15MW offshore wind turbine, this time at the Hollandse Kust West VI wind farm off the Netherlands. The company said a blade broke during operation, with secti",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/Vestas-turbine.jpg",
-   "date": "2026-12-08T02:40:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Perenco readies jackup for North Sea platform removal",
-   "source": "Splash247",
-   "summary": "Offshore decommissioning specialist Petrodec is set to deploy its heavy-lift jackup Obana for another platform removal campaign in the UK sector of the North Sea. An offshore operational notice issued on Monday revealed that the vessel would remove infrastruct",
-   "img": "https://splash247.com/wp-content/uploads/2025/09/Obana.jpg",
-   "date": "2026-12-08T02:30:00+00:00"
+   "summary": "Norwegian offshore vessel owner DOF Group has secured three long-term pipelay vessel contracts with Petrobras, taking its firm backlog to a record $7.9bn. The Oslo-listed company has landed four-year deals for the Skandi Buzios, Skandi Olinda and Skandi Recife",
+   "img": "https://splash247.com/wp-content/uploads/2025/03/Skandi-Buzios-DOF.jpg",
+   "date": "2026-12-08T11:33:00+00:00"
   },
   {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Woodside FPSO heads to Seatrium for repairs and upgrades",
+   "title": "Petrobras deploys giant new FPSO at Búzios",
    "source": "Splash247",
-   "summary": "Australian energy major Woodside’s Pyrenees Venture FPSO is undergoing maintenance and life-extension work in Singapore amid continued regulatory scrutiny of its offshore Western Australia operations. Vessel tracking data places the FPSO at Seatrium’s Tuas Bou",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Pyrenees-Venture.jpg",
-   "date": "2026-12-08T02:20:00+00:00"
+   "summary": "Brazilian state-owned oil and gas giant Petrobras has confirmed the arrival of its latest FPSO vessel, the P-80, at the Búzios field in the Santos Basin. The Seatrium-built FPSO reached the field following a voyage of just over two months from Singapore, where",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/P-80-Petrobras.jpg",
+   "date": "2026-12-08T11:00:00+00:00"
   },
   {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Seagems seals $427m Petrobras pipelay vessel deal",
+   "title": "PowerChina wins work on 700MW offshore wind project",
    "source": "Splash247",
-   "summary": "Paratus Energy Services has confirmed that its Seagems joint venture with Malaysia’s Vantris Energy has signed a four-year contract worth approximately $427m with Petrobras for the pipelay support vessel (PLSV) Jade. The agreement covers subsea engineering, in",
-   "img": "https://splash247.com/wp-content/uploads/2026/09/Sapura-Jade-Seagems.jpg",
-   "date": "2026-12-08T02:10:00+00:00"
+   "summary": "Chinese engineering giant PowerChina has secured a contract covering preparatory development work for a 700MW offshore wind project off China’s eastern Jiangsu province. A procurement notice issued by China Energy Investment Corporation named PowerChina subsid",
+   "img": "https://splash247.com/wp-content/uploads/2022/10/Kongsberg-offshore-wind.jpg",
+   "date": "2026-12-08T10:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -279,11 +269,11 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Chevron Starts Drilling in Namibia as Offshore Activity Surges",
-   "source": "Yahoo Finance",
+   "title": "Telecom Egypt Completes New Subsea Cable Landings at Sharm El Sheikh and Ras Ghareb",
+   "source": "TechAfrica News",
    "summary": "",
    "img": "",
-   "date": "2026-12-01T14:18:00+00:00"
+   "date": "2026-12-07T08:05:52+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -299,91 +289,91 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Telecom Egypt Completes New Subsea Cable Landings at Sharm El Sheikh and Ras Ghareb",
-   "source": "TechAfrica News",
+   "title": "Telecom Egypt Expands Red Sea Subsea Cable Network, Strengthening Africa-Asia-Europe Connectivity",
+   "source": "DNE Africa",
    "summary": "",
    "img": "",
-   "date": "2026-12-07T08:05:52+00:00"
+   "date": "2026-12-08T11:45:29+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Norway's TGS moves ahead with seismic effort offshore Nigeria",
-   "source": "Upstream Online",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Norsk vikingfilm kan bli spilt inn i Latvia",
+   "source": "NRK Trøndelag",
    "summary": "",
    "img": "",
-   "date": "2026-12-07T08:33:03+00:00"
+   "date": "2026-12-08T19:11:33+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Kommentar: God tur til Sveits, Ståle",
+   "title": "Åtvarar før opning av ny E6: – For all del, ikkje snu",
    "source": "NRK Trøndelag",
-   "summary": "Ikke mange virker å bry seg om hvor russiske eller belarusiske idrettsutøvere konkurrerer. Helt til det angår Norges mannlige fotballhelter.",
+   "summary": "Nye Veier ser seg nøydd til å åtvare trønderane før E6 mellom Soknedal og Berkåk opnar om ei veke.",
    "img": "",
-   "date": "2026-12-07T20:20:50+00:00"
+   "date": "2026-12-08T17:35:23+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Vanskelege køyreforhold i Trøndelag: – Det er nok ikkje den siste ulykka i kveld",
+   "title": "Staten innrømmer rasisme, men slipper å betale oppreisning",
    "source": "NRK Trøndelag",
-   "summary": "Politiet oppfordrar bilistar til å senke farta og vurdere om dei faktisk treng å køyre i kveld.",
+   "summary": "For et år siden ble staten dømt til å betale 200.000 kroner i oppreisning etter å ha innrømma rasistisk motivert diskriminering. Nå slipper de likevel å betale.",
    "img": "",
-   "date": "2026-12-07T19:07:40+00:00"
+   "date": "2026-12-08T15:06:32+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Buss måtte bråbremse i Trondheim: – En person har slått seg i hodet",
+   "title": "Bonde har forskansa seg på en gård nord i Trøndelag",
    "source": "NRK Trøndelag",
-   "summary": "Flere passasjerer falt da bussen måtte bråbremse for en fotgjenger.",
+   "summary": "Skal være en konflikt med Mattilsynet.",
    "img": "",
-   "date": "2026-12-07T15:54:04+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Trailer i bergvegg i Oppdal",
-   "source": "NRK Trøndelag",
-   "summary": "Veien er stengt i begge retninger. Lang omkjøringsvei for tyngre kjøretøy.",
-   "img": "",
-   "date": "2026-12-07T14:08:23+00:00"
+   "date": "2026-12-08T13:51:43+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Reagerer på høgdemaske-bilde: – Det er spesielt",
+   "title": "Viking reddet etter VAR-drama: – Sykere avslutning kan det nesten ikke bli",
    "source": "NRK",
-   "summary": "Tyske Vanessa Voigt sin reklame for ein høgdemaske-leverandør skaper reaksjonar blant dei norske landslagsprofilane.",
-   "img": "https://gfx.nrk.no/KaJJB1aoPLaZhtwlYTHR8w4RtSacG_XdkHyAd4zHeeHQ.jpg",
-   "date": "2026-12-08T06:01:23+00:00"
+   "summary": "De straffet Feyenoord flere ganger, men på tampen holdt alt på å rakne for Viking i jakten på Mesterliga-avansement.",
+   "img": "https://gfx.nrk.no/LtlSzQwAwQGz8i3Yg1OwcwG_wBQPnmR8QSV5CbxqhDPQ.jpg",
+   "date": "2026-12-08T18:36:24+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Skam hindrer unge fra å varsle om nakenbilder: – Unge har et ansvar",
+   "title": "Spår at Nusa vil knuse norsk overgangsrekord: – Verdt over éin milliard",
    "source": "NRK",
-   "summary": "Opp mot én av tre jenter har opplevd seksuell utpressing på nett, mens gutter oftere presses for penger. Mange vil ikke si fra.",
-   "img": "https://gfx.nrk.no/bNYSlpjG2QCRu9Q468wzfwiLsvZSslLILF5w-UqCWENQ.jpg",
-   "date": "2026-12-08T05:27:06+00:00"
+   "summary": "Samtidig som Antonio Nusa herjar i tysk fotball, sel agenten hans selskapet sitt til ein internasjonal gigant. NRKs fotballekspert Kristoffer Løkberg trur nordmannen kan bli historisk dyr.",
+   "img": "https://gfx.nrk.no/EIRs3NJBFiPfhewtJOUzgwtz6TRTM9t1Dx8V39Ku_QQg.jpg",
+   "date": "2026-12-08T15:27:50+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Norske kvinner skal få betre og likare abort­tilbod: – Spent på kva som skjer",
+   "title": "Kvinne omkom i ulykke mellom buss og bil",
    "source": "NRK",
-   "summary": "Kvinner i Noreg skal få like abortrettar, og abort bør vere eit tilbod utanfor sjukehus. Det bestemte eit stort fleirtal på Stortinget måndag. Men helseministeren seier det kan ta tid.",
-   "img": "https://gfx.nrk.no/HdPe6W2RC51kW3hT0zDOEgSdBnUGxrQS0vw-L7VgEU9Q.jpg",
-   "date": "2026-12-07T20:20:43+00:00"
+   "summary": "Føreren av en personbil omkom i kollisjon med en buss. Bussen fraktet skoleelever.",
+   "img": "https://gfx.nrk.no/wx3WJoNGPJTXPXPHe43kIASjXG9Jpn0DE62x9cjBzAHA.jpg",
+   "date": "2026-12-08T14:23:37+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Trekker seg som ordførerkandidat",
+   "source": "NRK",
+   "summary": "Steinar Bergstøl Andersen trekker seg som ordførerkandidat i Kristiansand etter uttalelse om «remigrasjon».",
+   "img": "https://gfx.nrk.no/PLf-sKJHVyDS1RDtVgOXdQZYQ5TSHZkrZB0sgOrbqUnw.jpg",
+   "date": "2026-12-08T12:32:47+00:00"
   }
  ]
 }
