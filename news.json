@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:05:49.590722+00:00",
+ "updated": "2026-12-08T08:09:43.833860+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -176,24 +176,44 @@
    "date": "2026-11-17T16:29:00+00:00"
   },
   {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Vestas hit by second offshore wind turbine blade failure",
+   "source": "Splash247",
+   "summary": "Danish wind turbine manufacturer Vestas is investigating another blade failure involving its flagship 15MW offshore wind turbine, this time at the Hollandse Kust West VI wind farm off the Netherlands. The company said a blade broke during operation, with secti",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/Vestas-turbine.jpg",
+   "date": "2026-12-08T02:40:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Perenco readies jackup for North Sea platform removal",
+   "source": "Splash247",
+   "summary": "Offshore decommissioning specialist Petrodec is set to deploy its heavy-lift jackup Obana for another platform removal campaign in the UK sector of the North Sea. An offshore operational notice issued on Monday revealed that the vessel would remove infrastruct",
+   "img": "https://splash247.com/wp-content/uploads/2025/09/Obana.jpg",
+   "date": "2026-12-08T02:30:00+00:00"
+  },
+  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Weatherford expands subsea intervention deal with Petrobras",
+   "title": "Woodside FPSO heads to Seatrium for repairs and upgrades",
    "source": "Splash247",
-   "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi subsea intervention systems to Weatherford’s e",
-   "img": "https://splash247.com/wp-content/uploads/2023/07/Weatherford.jpg",
-   "date": "2026-12-07T12:00:00+00:00"
+   "summary": "Australian energy major Woodside’s Pyrenees Venture FPSO is undergoing maintenance and life-extension work in Singapore amid continued regulatory scrutiny of its offshore Western Australia operations. Vessel tracking data places the FPSO at Seatrium’s Tuas Bou",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Pyrenees-Venture.jpg",
+   "date": "2026-12-08T02:20:00+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 2,
-   "title": "TGS expands West Africa seismic campaign with new Nigeria survey",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Seagems seals $427m Petrobras pipelay vessel deal",
    "source": "Splash247",
-   "summary": "Norwegian seismic specialist TGS has launched a new multi-client 3D survey offshore Nigeria, adding to a string of recent contracts and data acquisition projects across West Africa. The Ifeatu survey will cover approximately 4,426 sq km off north-west Nigeria ",
-   "img": "https://splash247.com/wp-content/uploads/2022/05/Ramform-Atlas.jpg",
-   "date": "2026-12-07T10:00:00+00:00"
+   "summary": "Paratus Energy Services has confirmed that its Seagems joint venture with Malaysia’s Vantris Energy has signed a four-year contract worth approximately $427m with Petrobras for the pipelay support vessel (PLSV) Jade. The agreement covers subsea engineering, in",
+   "img": "https://splash247.com/wp-content/uploads/2026/09/Sapura-Jade-Seagems.jpg",
+   "date": "2026-12-08T02:10:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -269,21 +289,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Telecom Egypt Completes New Subsea Cable Landings at Sharm El Sheikh and Ras Ghareb",
-   "source": "TechAfrica News",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-07T08:05:52+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "TGS Launches Ifeatu 3D Seismic Survey Offshore Northwest Nigeria",
    "source": "Ocean News & Technology",
    "summary": "",
    "img": "",
    "date": "2026-12-07T14:36:13+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Telecom Egypt Completes New Subsea Cable Landings at Sharm El Sheikh and Ras Ghareb",
+   "source": "TechAfrica News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-07T08:05:52+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -339,31 +359,31 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Reagerer på høgdemaske-bilde: – Det er spesielt",
+   "source": "NRK",
+   "summary": "Tyske Vanessa Voigt sin reklame for ein høgdemaske-leverandør skaper reaksjonar blant dei norske landslagsprofilane.",
+   "img": "https://gfx.nrk.no/KaJJB1aoPLaZhtwlYTHR8w4RtSacG_XdkHyAd4zHeeHQ.jpg",
+   "date": "2026-12-08T06:01:23+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Skam hindrer unge fra å varsle om nakenbilder: – Unge har et ansvar",
+   "source": "NRK",
+   "summary": "Opp mot én av tre jenter har opplevd seksuell utpressing på nett, mens gutter oftere presses for penger. Mange vil ikke si fra.",
+   "img": "https://gfx.nrk.no/bNYSlpjG2QCRu9Q468wzfwiLsvZSslLILF5w-UqCWENQ.jpg",
+   "date": "2026-12-08T05:27:06+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Norske kvinner skal få betre og likare abort­tilbod: – Spent på kva som skjer",
    "source": "NRK",
    "summary": "Kvinner i Noreg skal få like abortrettar, og abort bør vere eit tilbod utanfor sjukehus. Det bestemte eit stort fleirtal på Stortinget måndag. Men helseministeren seier det kan ta tid.",
    "img": "https://gfx.nrk.no/HdPe6W2RC51kW3hT0zDOEgSdBnUGxrQS0vw-L7VgEU9Q.jpg",
    "date": "2026-12-07T20:20:43+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Etterlyste kan ha kommet inn i Norge uten kontroll: – Bekymringsfullt og oppsiktsvekkende",
-   "source": "NRK",
-   "summary": "Over 90 skip og et charterfly fra Gibraltar slapp inn i Norge uten grensekontroll. Nå innrømmer politiet at de ikke vet om etterlyste personer kom inn i landet. Politidirektoratet ble heller ikke varslet.",
-   "img": "https://gfx.nrk.no/y3ur5j-uOGw7KH4fABF7TQECiyy9bR4cqHsfsiM9dlmw.jpg",
-   "date": "2026-12-07T16:38:59+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Tordner etter norsk disk: – Helt ubegripelig",
-   "source": "NRK",
-   "summary": "Denne hansken var ulovlig å ha på seg for VM-håp Ingrid Låte (19). Nå reagerer hun sterkt etter å ha blitt disket.",
-   "img": "https://gfx.nrk.no/_nONtHXHtc-4W11BqVxv7QWG627DVr3G1FI7v7X_pHHQ.jpg",
-   "date": "2026-12-07T16:14:38+00:00"
   }
  ]
 }
