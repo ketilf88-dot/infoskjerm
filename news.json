@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:21:00.647361+00:00",
+ "updated": "2026-12-09T04:55:48.598924+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -233,7 +233,7 @@
    "source": "EnergyNow.com",
    "summary": "",
    "img": "",
-   "date": "2026-12-05T10:27:51+00:00"
+   "date": "2026-12-08T23:33:54+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -339,41 +339,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Viking reddet etter VAR-drama: – Sykere avslutning kan det nesten ikke bli",
+   "title": "AFP: Skyskraper i Riyadh truffet av prosjektil",
    "source": "NRK",
-   "summary": "De straffet Feyenoord flere ganger, men på tampen holdt alt på å rakne for Viking i jakten på Mesterliga-avansement.",
-   "img": "https://gfx.nrk.no/LtlSzQwAwQGz8i3Yg1OwcwG_wBQPnmR8QSV5CbxqhDPQ.jpg",
+   "summary": "Et prosjektil har truffet skyskraperen Kingdom Tower i Saudi-Arabias hovedstad Riyadh, melder en journalist fra AFP. Houthi-militsen har truet med at de vil angripe bygningen, skriver nyhetsbyrået. Det er den nedre delen av skyskraperen som skal ha blitt truff",
+   "img": "",
+   "date": "2026-12-08T22:48:35+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Haaland-mål til ingen nytte da City tapte 1–2 i Barcelona",
+   "source": "NRK",
+   "summary": "Erling Braut Haaland scoret til ingen nytte da Manchester City tapte 1–2 borte mot Barcelona i den sjette runden av Mesterligaen. Ti minutter før hvilen tok hjemmelaget ledelsen. Anthony Gordon fant panna til Fermín López, som stanget Barcelona i ledelsen. Ett",
+   "img": "https://gfx.nrk.no/LJ6juTTkRcy-fyYqvxXhsgQYrQidXBMVB7dnt_02Ws-A.jpg",
+   "date": "2026-12-08T21:51:16+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Norge med ny storseier – sparte superstjernen for å bevare «hemmeligheten»",
+   "source": "NRK",
+   "summary": "Håndballjentene banket Nord-Makedonia med 36–19 – men holdt sin «Reistad-hemmelighet» tett til brystet.",
+   "img": "https://gfx.nrk.no/VQAT-AO15gU4PnGoYCtKKAhnmVwo9c47P0Dv4jcOFbIw.jpg",
+   "date": "2026-12-08T20:27:53+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Stjernetrener oppgitt av Viking-spørsmål: – Slutt å snakk om at det er et lite lag",
+   "source": "NRK",
+   "summary": "Det ble en ellevill avslutning med VAR-drama i fokus da Viking tok sin andre seier i Mesterligaen. Men Feyenoords trenerprofil går ikke med på at Viking er «et lite norsk lag».",
+   "img": "https://gfx.nrk.no/n8VLnj-uEqG1BuvIN0trxwZsnjWP3nqKaV99VsAWuoWQ.jpg",
    "date": "2026-12-08T18:36:24+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Spår at Nusa vil knuse norsk overgangsrekord: – Verdt over éin milliard",
-   "source": "NRK",
-   "summary": "Samtidig som Antonio Nusa herjar i tysk fotball, sel agenten hans selskapet sitt til ein internasjonal gigant. NRKs fotballekspert Kristoffer Løkberg trur nordmannen kan bli historisk dyr.",
-   "img": "https://gfx.nrk.no/EIRs3NJBFiPfhewtJOUzgwtz6TRTM9t1Dx8V39Ku_QQg.jpg",
-   "date": "2026-12-08T15:27:50+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Kvinne omkom i ulykke mellom buss og bil",
-   "source": "NRK",
-   "summary": "Føreren av en personbil omkom i kollisjon med en buss. Bussen fraktet skoleelever.",
-   "img": "https://gfx.nrk.no/wx3WJoNGPJTXPXPHe43kIASjXG9Jpn0DE62x9cjBzAHA.jpg",
-   "date": "2026-12-08T14:23:37+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Trekker seg som ordførerkandidat",
-   "source": "NRK",
-   "summary": "Steinar Bergstøl Andersen trekker seg som ordførerkandidat i Kristiansand etter uttalelse om «remigrasjon».",
-   "img": "https://gfx.nrk.no/PLf-sKJHVyDS1RDtVgOXdQZYQ5TSHZkrZB0sgOrbqUnw.jpg",
-   "date": "2026-12-08T12:32:47+00:00"
   }
  ]
 }
