@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:55:48.598924+00:00",
+ "updated": "2026-12-09T18:36:28.338920+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -179,31 +179,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 2,
-   "title": "DOF seals four-year Petrobras deals for pipelay trio",
+   "title": "EnQuest and Ithaca under fire over North Sea well decom failures",
    "source": "Splash247",
-   "summary": "Norwegian offshore vessel owner DOF Group has secured three long-term pipelay vessel contracts with Petrobras, taking its firm backlog to a record $7.9bn. The Oslo-listed company has landed four-year deals for the Skandi Buzios, Skandi Olinda and Skandi Recife",
-   "img": "https://splash247.com/wp-content/uploads/2025/03/Skandi-Buzios-DOF.jpg",
-   "date": "2026-12-08T11:33:00+00:00"
+   "summary": "The UK’s North Sea Transition Authority (NSTA) has singled out EnQuest and Ithaca Energy for deteriorating compliance with offshore well decommissioning requirements, with more than 100 wells across the UK sector missing regulatory deadlines. In its latest ope",
+   "img": "https://splash247.com/wp-content/uploads/2026/07/Decommissioning-James-Fisher.jpg",
+   "date": "2026-12-09T13:00:00+00:00"
   },
   {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Petrobras deploys giant new FPSO at Búzios",
+   "title": "Crown Estate hands financing boost to UK offshore wind supply chain",
    "source": "Splash247",
-   "summary": "Brazilian state-owned oil and gas giant Petrobras has confirmed the arrival of its latest FPSO vessel, the P-80, at the Búzios field in the Santos Basin. The Seatrium-built FPSO reached the field following a voyage of just over two months from Singapore, where",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/P-80-Petrobras.jpg",
-   "date": "2026-12-08T11:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "PowerChina wins work on 700MW offshore wind project",
-   "source": "Splash247",
-   "summary": "Chinese engineering giant PowerChina has secured a contract covering preparatory development work for a 700MW offshore wind project off China’s eastern Jiangsu province. A procurement notice issued by China Energy Investment Corporation named PowerChina subsid",
-   "img": "https://splash247.com/wp-content/uploads/2022/10/Kongsberg-offshore-wind.jpg",
-   "date": "2026-12-08T10:00:00+00:00"
+   "summary": "The Crown Estate has selected nine offshore wind supply chain projects across England and Wales for more than £9m ($11.7m) in development funding under the third round of its Supply Chain Accelerator programme. The funding will support projects covering offsho",
+   "img": "https://splash247.com/wp-content/uploads/2025/06/Gwynt-Y-Mor-offshore-wind-The-Crown-Estate.jpg",
+   "date": "2026-12-09T11:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -219,16 +209,6 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "OKEA starts up North Sea Bestla-Brage subsea tieback",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-03T23:38:28+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
    "source": "EnergyNow.com",
    "summary": "",
@@ -239,21 +219,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Equinor farms down 30% Bay du Nord stake to Petronas",
-   "source": "Oil & Gas Journal",
+   "title": "PETRONAS joins Equinor, Shell in Bay du Nord project",
+   "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-04T13:43:13+00:00"
+   "date": "2026-12-04T23:21:49+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Petronas joins Equinor and Shell in $10 billion oil project offshore Canada",
-   "source": "Offshore Energy",
+   "title": "Equinor farms down 30% Bay du Nord stake to Petronas",
+   "source": "Oil & Gas Journal",
    "summary": "",
    "img": "",
-   "date": "2026-12-04T12:07:32+00:00"
+   "date": "2026-12-04T13:43:13+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -279,21 +259,41 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "TGS Launches Ifeatu 3D Seismic Survey Offshore Northwest Nigeria",
-   "source": "Ocean News & Technology",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-07T14:36:13+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Telecom Egypt Expands Red Sea Subsea Cable Network, Strengthening Africa-Asia-Europe Connectivity",
    "source": "DNE Africa",
    "summary": "",
    "img": "",
    "date": "2026-12-08T11:45:29+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "10 år etter kommunekampen: Agnes (93) er glad for at de står på egne ben",
+   "source": "NRK Trøndelag",
+   "summary": "Øykommunen holdt på å bli tvangssammenslått. Nå vil et utvalg at små kommuner skal bli større. Agnes mener de har det best alene.",
+   "img": "",
+   "date": "2026-12-09T15:09:20+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Trøndelag fylkeskommune utsatt for IT-angrep",
+   "source": "NRK Trøndelag",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-09T13:38:26+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Politiet advarer etter overdoser blant mindreårige",
+   "source": "NRK Trøndelag",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-09T11:56:55+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -306,74 +306,44 @@
    "date": "2026-12-08T19:11:33+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Åtvarar før opning av ny E6: – For all del, ikkje snu",
-   "source": "NRK Trøndelag",
-   "summary": "Nye Veier ser seg nøydd til å åtvare trønderane før E6 mellom Soknedal og Berkåk opnar om ei veke.",
+   "title": "Minst åtte drept og 78 såret i et ukrainsk angrep i Russland, ifølge russiske myndigheter",
+   "source": "NRK",
+   "summary": "Minst åtte personer skal være drept i et ukrainsk missilangrep mot den sørrussiske byen Taganrog onsdag ettermidddag. 78 personer skal være såret etter angrepet. Det skriver guvernør Jurij Sljusar i Rostov på Telegram. – Jeg kondolerer til ofrenes familier og ",
    "img": "",
-   "date": "2026-12-08T17:35:23+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Staten innrømmer rasisme, men slipper å betale oppreisning",
-   "source": "NRK Trøndelag",
-   "summary": "For et år siden ble staten dømt til å betale 200.000 kroner i oppreisning etter å ha innrømma rasistisk motivert diskriminering. Nå slipper de likevel å betale.",
-   "img": "",
-   "date": "2026-12-08T15:06:32+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Bonde har forskansa seg på en gård nord i Trøndelag",
-   "source": "NRK Trøndelag",
-   "summary": "Skal være en konflikt med Mattilsynet.",
-   "img": "",
-   "date": "2026-12-08T13:51:43+00:00"
+   "date": "2026-12-09T17:18:12+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "AFP: Skyskraper i Riyadh truffet av prosjektil",
+   "title": "Prinsesse Dianas «hevnkjole» solgt for 57 millioner kroner, melder Sky News",
    "source": "NRK",
-   "summary": "Et prosjektil har truffet skyskraperen Kingdom Tower i Saudi-Arabias hovedstad Riyadh, melder en journalist fra AFP. Houthi-militsen har truet med at de vil angripe bygningen, skriver nyhetsbyrået. Det er den nedre delen av skyskraperen som skal ha blitt truff",
-   "img": "",
-   "date": "2026-12-08T22:48:35+00:00"
+   "summary": "Avdøde prinsesse Dianas ikoniske hevnkjole fra 1994 er solgt på auksjon for 57 millioner kroner. Deler av inntektene fra salget går til skotsk helsevesen. Sotheby’s i New York auksjonerte onsdag bort den svarte kjolen. Auksjonshuset hadde på forhånd anslått at",
+   "img": "https://gfx.nrk.no/YwMWx76VyCcXL4oZFvrF0Q8LPTEMM0xptaWhtFd4DudQ.jpg",
+   "date": "2026-12-09T16:38:04+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Haaland-mål til ingen nytte da City tapte 1–2 i Barcelona",
+   "title": "Måper av grepa til landslagsprofilen: – Det står det stor respekt av",
    "source": "NRK",
-   "summary": "Erling Braut Haaland scoret til ingen nytte da Manchester City tapte 1–2 borte mot Barcelona i den sjette runden av Mesterligaen. Ti minutter før hvilen tok hjemmelaget ledelsen. Anthony Gordon fant panna til Fermín López, som stanget Barcelona i ledelsen. Ett",
-   "img": "https://gfx.nrk.no/LJ6juTTkRcy-fyYqvxXhsgQYrQidXBMVB7dnt_02Ws-A.jpg",
-   "date": "2026-12-08T21:51:16+00:00"
+   "summary": "Patrick Berg er tilbake i Lens for første gong etter det mislykka utanlandsopphaldet. Han gjorde eit varig inntrykk på franskmennene.",
+   "img": "https://gfx.nrk.no/nP3y15u2WdffJSNQf3VEuQTMLTTTdSsHkK559dMlDrdg.jpg",
+   "date": "2026-12-09T16:03:05+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Norge med ny storseier – sparte superstjernen for å bevare «hemmeligheten»",
+   "title": "Ble syk etter bragden: – Mer nedbrutt enn jeg trodde",
    "source": "NRK",
-   "summary": "Håndballjentene banket Nord-Makedonia med 36–19 – men holdt sin «Reistad-hemmelighet» tett til brystet.",
-   "img": "https://gfx.nrk.no/VQAT-AO15gU4PnGoYCtKKAhnmVwo9c47P0Dv4jcOFbIw.jpg",
-   "date": "2026-12-08T20:27:53+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Stjernetrener oppgitt av Viking-spørsmål: – Slutt å snakk om at det er et lite lag",
-   "source": "NRK",
-   "summary": "Det ble en ellevill avslutning med VAR-drama i fokus da Viking tok sin andre seier i Mesterligaen. Men Feyenoords trenerprofil går ikke med på at Viking er «et lite norsk lag».",
-   "img": "https://gfx.nrk.no/n8VLnj-uEqG1BuvIN0trxwZsnjWP3nqKaV99VsAWuoWQ.jpg",
-   "date": "2026-12-08T18:36:24+00:00"
+   "summary": "Einar Hedegart (25) ble isolert fra resten av laget med forkjølelse to dager etter sprintseieren. Skiskytterkometen tror all oppmerksomheten kostet mer enn han trodde.",
+   "img": "https://gfx.nrk.no/_mVIOIL_y9lrED31VH9sjQNw5fi9bwXVFWCmCMQCPX7w.jpg",
+   "date": "2026-12-09T14:58:09+00:00"
   }
  ]
 }
