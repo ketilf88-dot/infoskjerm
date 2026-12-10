@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-09T18:36:28.338920+00:00",
+ "updated": "2026-12-10T07:54:39.286724+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 4,
+   "title": "TGS Announces the Walvis Basin Multi-Client 3D Survey Offshore Namibia",
+   "source": "TGS ASA",
+   "summary": "OSLO, Norway (10 December 2026) - TGS, a global provider of energy data and intelligence, in partnership with the National Petroleum Corporation of Namibia (NAMCOR), announces the new Namibia Walvis Basin Multi-Client 3D seismic survey in the Walvis Basin …",
+   "img": "",
+   "date": "2026-12-10T06:00:02.569Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -14,16 +24,6 @@
    "summary": "PLSV contracts with Petrobras in Brazil DOF Group ASA (\"DOF\") is pleased to announce the award of new long-term contracts with Petrobras for the Pipe Laying Support Vessels (PLSVs) Skandi Buzios, Skandi Olinda and Skandi Recife, as part of the latest …",
    "img": "",
    "date": "2026-12-08T11:57:15.283Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 4,
-   "title": "TGS Announces Ifeatu Multi-Client 3D Survey Offshore Nigeria",
-   "source": "TGS ASA",
-   "summary": "OSLO, Norway (7 December 2026) - TGS, a global provider of energy data and intelligence, announces the Ifeatu Multi-Client 3D (MC3D) survey offshore north- west Nigeria.",
-   "img": "",
-   "date": "2026-12-07T06:00:01.102Z"
   },
   {
    "tag": "Oslo Børs",
@@ -176,6 +176,46 @@
    "date": "2026-11-17T16:29:00+00:00"
   },
   {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Constellation and Foresea combine to form drilling powerhouse",
+   "source": "Splash247",
+   "summary": "Offshore drilling contractor Constellation Oil Services has agreed to merge with Foresea in an all-share transaction that will create what the companies describe as the world’s third-largest floating offshore drilling contractor. Under the definitive agreement",
+   "img": "https://splash247.com/wp-content/uploads/2024/12/MarineTraffic-Fabio-Roque-Amaralina-Star-Constellation.jpg",
+   "date": "2026-12-10T02:40:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Noble drillship lands two Gulf of Mexico contracts",
+   "source": "Splash247",
+   "summary": "US offshore drilling contractor Noble Corporation has secured two new Gulf of Mexico contracts for one of its drillships. The first deal, awarded to the Noble BlackHawk by an undisclosed operator, covers a single-well drilling campaign expected to last around ",
+   "img": "https://splash247.com/wp-content/uploads/2024/05/Ocean-Blackhawk-Diamond-Offshore.jpg",
+   "date": "2026-12-10T02:30:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Apache North Sea workers end strikes after improved pay deal",
+   "source": "Splash247",
+   "summary": "More than 170 offshore workers employed by US oil and gas producer Apache have accepted an improved pay offer, ending months of industrial action across the company’s UK North Sea installations. UK trade union Unite said the agreement included an increase of n",
+   "img": "https://splash247.com/wp-content/uploads/2026/07/Forties-Bravo-Apache.jpg",
+   "date": "2026-12-10T02:20:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Denmark scraps offshore wind tender and nearly quadruples subsidy ceiling",
+   "source": "Splash247",
+   "summary": "The Danish Energy Agency has cancelled the tender for the 1GW Nordsøen Syd offshore wind farm after the government reached a new political agreement to overhaul the project’s commercial framework. Under the revised agreement, the maximum net subsidy available ",
+   "img": "https://splash247.com/wp-content/uploads/2021/05/Denmark-wind-farm-European-Energy.jpg",
+   "date": "2026-12-10T02:10:00+00:00"
+  },
+  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 2,
@@ -184,16 +224,6 @@
    "summary": "The UK’s North Sea Transition Authority (NSTA) has singled out EnQuest and Ithaca Energy for deteriorating compliance with offshore well decommissioning requirements, with more than 100 wells across the UK sector missing regulatory deadlines. In its latest ope",
    "img": "https://splash247.com/wp-content/uploads/2026/07/Decommissioning-James-Fisher.jpg",
    "date": "2026-12-09T13:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Crown Estate hands financing boost to UK offshore wind supply chain",
-   "source": "Splash247",
-   "summary": "The Crown Estate has selected nine offshore wind supply chain projects across England and Wales for more than £9m ($11.7m) in development funding under the third round of its Supply Chain Accelerator programme. The funding will support projects covering offsho",
-   "img": "https://splash247.com/wp-content/uploads/2025/06/Gwynt-Y-Mor-offshore-wind-The-Crown-Estate.jpg",
-   "date": "2026-12-09T11:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -219,11 +249,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "PETRONAS joins Equinor, Shell in Bay du Nord project",
+   "title": "OKEA starts up North Sea Bestla-Brage subsea tieback",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-04T23:21:49+00:00"
+   "date": "2026-12-03T23:38:28+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -234,6 +264,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-04T13:43:13+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Petronas joins Equinor and Shell in $10 billion oil project offshore Canada",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-04T12:07:32+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -259,11 +299,41 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
+   "title": "TGS Launches Ifeatu 3D Seismic Survey Offshore Northwest Nigeria",
+   "source": "Ocean News & Technology",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-07T14:36:13+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Mauritius signs deal for new Google-linked subsea cable",
+   "source": "ITWeb Africa",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-09T10:38:20+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
    "title": "Telecom Egypt Expands Red Sea Subsea Cable Network, Strengthening Africa-Asia-Europe Connectivity",
    "source": "DNE Africa",
    "summary": "",
    "img": "",
    "date": "2026-12-08T11:45:29+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Snudde i tunnel i 110-sone: Kvinne mista lappen",
+   "source": "NRK Trøndelag",
+   "summary": "Tingretten meiner kvinna utsette seg sjølv og andre for fare.",
+   "img": "",
+   "date": "2026-12-09T21:01:08+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -296,54 +366,44 @@
    "date": "2026-12-09T11:56:55+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Norsk vikingfilm kan bli spilt inn i Latvia",
-   "source": "NRK Trøndelag",
-   "summary": "",
+   "title": "Glimt-stjernene i villrede over skrekktall: – Det er veldig merkelig",
+   "source": "NRK",
+   "summary": "Igjen raknet Glimt i sømmene på bortebane i Mesterligaen. Hverken treneren eller spillerne forstår hvorfor.",
+   "img": "https://gfx.nrk.no/O3y8XQRS_dsLoDwr9pW0IwOq0O07xlVZn7c_oUHo1y1w.jpg",
+   "date": "2026-12-10T05:16:07+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Lønn veg tyngst når unge vel utdanning: – Eit trist utgangspunkt",
+   "source": "NRK",
+   "summary": "Karakterpress, frykt for å velje feil, og bekymring for om dei vil få råd til bustad og det livet dei ønsker seg pregar unges utdanningsval.",
+   "img": "https://gfx.nrk.no/rzgDiENyXZ-eJAXt_ebsJQ7K6iUQbyheoXoXnz5dSrCw.jpg",
+   "date": "2026-12-10T04:39:21+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Politiet: Mann skadet av innbruddstyv i Oslo",
+   "source": "NRK",
+   "summary": "En mann er sendt til sykehus med ambulanse etter et innbrudd på Vestli i Oslo. Det opplyser Oslo politidistrikt i politiloggen. Mannen kan ha blitt alvorlig skadet, ifølge politiet. Han skal ha fått kastet en gjenstand på seg da han tok kontakt med en person s",
    "img": "",
-   "date": "2026-12-08T19:11:33+00:00"
+   "date": "2026-12-09T23:50:18+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Minst åtte drept og 78 såret i et ukrainsk angrep i Russland, ifølge russiske myndigheter",
+   "title": "Ødegaard-mål i Mbappé-show: – Det er bare latterlig",
    "source": "NRK",
-   "summary": "Minst åtte personer skal være drept i et ukrainsk missilangrep mot den sørrussiske byen Taganrog onsdag ettermidddag. 78 personer skal være såret etter angrepet. Det skriver guvernør Jurij Sljusar i Rostov på Telegram. – Jeg kondolerer til ofrenes familier og ",
-   "img": "",
-   "date": "2026-12-09T17:18:12+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Prinsesse Dianas «hevnkjole» solgt for 57 millioner kroner, melder Sky News",
-   "source": "NRK",
-   "summary": "Avdøde prinsesse Dianas ikoniske hevnkjole fra 1994 er solgt på auksjon for 57 millioner kroner. Deler av inntektene fra salget går til skotsk helsevesen. Sotheby’s i New York auksjonerte onsdag bort den svarte kjolen. Auksjonshuset hadde på forhånd anslått at",
-   "img": "https://gfx.nrk.no/YwMWx76VyCcXL4oZFvrF0Q8LPTEMM0xptaWhtFd4DudQ.jpg",
-   "date": "2026-12-09T16:38:04+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Måper av grepa til landslagsprofilen: – Det står det stor respekt av",
-   "source": "NRK",
-   "summary": "Patrick Berg er tilbake i Lens for første gong etter det mislykka utanlandsopphaldet. Han gjorde eit varig inntrykk på franskmennene.",
-   "img": "https://gfx.nrk.no/nP3y15u2WdffJSNQf3VEuQTMLTTTdSsHkK559dMlDrdg.jpg",
-   "date": "2026-12-09T16:03:05+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ble syk etter bragden: – Mer nedbrutt enn jeg trodde",
-   "source": "NRK",
-   "summary": "Einar Hedegart (25) ble isolert fra resten av laget med forkjølelse to dager etter sprintseieren. Skiskytterkometen tror all oppmerksomheten kostet mer enn han trodde.",
-   "img": "https://gfx.nrk.no/_mVIOIL_y9lrED31VH9sjQNw5fi9bwXVFWCmCMQCPX7w.jpg",
-   "date": "2026-12-09T14:58:09+00:00"
+   "summary": "Martin Ødegaard (27) scoret, men fikk en nedtur mot gamleklubben Real Madrid. Kylian Mbappé (27) valset rundt med Arsenal.",
+   "img": "https://gfx.nrk.no/iVmYd4zxUkQ5s7wIRsAvAgDcNzXOVW7HOg89w64ovjjQ.jpg",
+   "date": "2026-12-09T21:55:01+00:00"
   }
  ]
 }
