@@ -1,10 +1,50 @@
 {
- "updated": "2026-12-11T00:51:53.504174+00:00",
+ "updated": "2026-12-11T15:57:13.929772+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Aker Solutions signs brownfield services contract in Brunei",
+   "source": "Aker Solutions ASA",
+   "summary": "11 December 2026 - Aker Solutions, through PTAS Aker Solutions Sdn Bhd, has signed a five-year contract with Brunei Shell Petroleum Company Sdn Bhd (BSP) for the provision of maintenance, turnaround and construction services.",
+   "img": "",
+   "date": "2026-12-11T07:01:21.588Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Northern Ocean Ltd.: Commencement of Subsequent Offering",
+   "source": "Northern Ocean Ltd.",
+   "summary": "THIS ANNOUNCEMENT IS NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, DIRECTLY OR INDIRECTLY, IN CANADA, JAPAN, HONG KONG, SOUTH AFRICA, AUSTRALIA, NEW ZEALAND, THE UNITED STATES, OR ANY OTHER JURISDICTION IN WHICH SUCH RELEASE, PUBLICATION OR DISTRIBUTION WOULD …",
+   "img": "",
+   "date": "2026-12-11T07:00:00.000Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "TGS Awarded Offshore Wind Site Characterization Contract in Europe ",
+   "source": "TGS ASA",
+   "summary": "OSLO, Norway (11 December 2026) - TGS, a leading provider of energy data and intelligence, is pleased to announce the award of an offshore wind site characterization contract in Europe.",
+   "img": "",
+   "date": "2026-12-11T06:00:01.262Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Borr Drilling Limited - Notification of PDMR Transactions",
+   "source": "Borr Drilling Limited",
+   "summary": "Hamilton, Bermuda, December 11, 2026 - Borr Drilling Limited (NYSE and OSE: BORR) (the \"Company\") has received notification of transactions in its securities related to Mr.",
+   "img": "",
+   "date": "2026-12-11T05:44:21.250Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -28,16 +68,6 @@
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
-   "weight": 3,
-   "title": "Northern Ocean Ltd.: Approval of prospectus and launch of subsequent repair offering",
-   "source": "Northern Ocean Ltd.",
-   "summary": "THIS ANNOUNCEMENT IS NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, DIRECTLY OR INDIRECTLY, IN CANADA, JAPAN, HONG KONG, SOUTH AFRICA, AUSTRALIA, NEW ZEALAND, THE UNITED STATES, OR ANY OTHER JURISDICTION IN WHICH SUCH RELEASE, PUBLICATION OR DISTRIBUTION WOULD …",
-   "img": "",
-   "date": "2026-12-10T09:41:38.695Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
    "weight": 4,
    "title": "TGS Announces the Walvis Basin Multi-Client 3D Survey Offshore Namibia",
    "source": "TGS ASA",
@@ -54,16 +84,6 @@
    "summary": "PLSV contracts with Petrobras in Brazil DOF Group ASA (\"DOF\") is pleased to announce the award of new long-term contracts with Petrobras for the Pipe Laying Support Vessels (PLSVs) Skandi Buzios, Skandi Olinda and Skandi Recife, as part of the latest …",
    "img": "",
    "date": "2026-12-08T11:57:15.283Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 4,
-   "title": "TGS Awarded Streamer Contract in West Africa ",
-   "source": "TGS ASA",
-   "summary": "OSLO, Norway (4 December 2026) - TGS, a leading provider of energy data and intelligence, is pleased to announce the award of a 3D streamer acquisition contract in the West Africa region.",
-   "img": "",
-   "date": "2026-12-04T06:00:01.260Z"
   },
   {
    "tag": "Offshore · Norden",
@@ -146,44 +166,14 @@
    "date": "2026-11-17T16:29:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "BGP seismic vessel back at work offshore Uruguay",
-   "source": "Splash247",
-   "summary": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience specialist Viridien using the BGP Prospector",
-   "img": "https://splash247.com/wp-content/uploads/2026/03/MarineTraffic-Barend-J-V-Rensburg-BGP-Prospector.jpg",
-   "date": "2026-12-10T13:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Hunter Group kicks off move to Oslo main board",
-   "source": "Splash247",
-   "summary": "Norwegian maritime investment company Hunter Group has kicked off the process of moving to Oslo’s main stock market following a bumper year in the VLCC sector and its recent expansion into offshore accommodation. The Morten Astrup-backed company said its board",
-   "img": "https://splash247.com/wp-content/uploads/2026/04/Hunter-Group.jpg",
-   "date": "2026-12-10T12:22:00+00:00"
-  },
-  {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 2,
-   "title": "TGS expands Namibia exploration push with new seismic campaign",
+   "title": "Viridien strikes seismic data deal with Ghana",
    "source": "Splash247",
-   "summary": "Norwegian seismic specialist TGS has launched a new multi-client 3D seismic survey offshore Namibia in partnership with the country’s national oil company NAMCOR, targeting approximately 10,500 sq km in the Walvis Basin. The survey is being carried out by the ",
-   "img": "https://splash247.com/wp-content/uploads/2022/11/Ramform-Hyperion.jpg",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "German offshore wind developers warn over rescue infrastructure costs",
-   "source": "Splash247",
-   "summary": "Germany’s offshore wind industry association BWO has called for removing controversial provisions covering the financing of offshore rescue infrastructure from the country’s proposed offshore wind legislation. A legal assessment commissioned by the association",
-   "img": "https://splash247.com/wp-content/uploads/2022/02/germany-offshore-wind.jpg",
-   "date": "2026-12-10T11:00:00+00:00"
+   "summary": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana’s Petroleum Commission to expand subsurface data coverage and support exploration across the country’s four sedimentary basins. The agreement establishes a frame",
+   "img": "https://splash247.com/wp-content/uploads/2026/08/Viridien.jpg",
+   "date": "2026-12-11T09:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -199,31 +189,31 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Petronas joins Equinor and Shell in $10 billion oil project offshore Canada",
-   "source": "Offshore Energy",
+   "title": "PETRONAS joins Equinor, Shell in Bay du Nord project",
+   "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-04T12:07:32+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "PETRONAS joins the Bay du Nord partnership",
-   "source": "Equinor",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-04T13:15:08+00:00"
+   "date": "2026-12-04T23:21:49+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Petronas to acquire 30% interest in Equinor's Bay du Nord project",
+   "title": "Eight miles south of Norway's aging Brage platform, two subsea wells began pumping oil this month, ending a 33 year wait for the rig's first satellite tie back",
+   "source": "Energies Media",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-09T18:50:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "The future NCS needs more than new wells",
    "source": "World Oil",
    "summary": "",
    "img": "",
-   "date": "2026-12-04T08:00:00+00:00"
+   "date": "2026-12-10T08:23:02+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -234,16 +224,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-09T21:23:44+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Telecom Egypt Completes New Subsea Cable Landings at Sharm El Sheikh and Ras Ghareb",
-   "source": "TechAfrica News",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-07T08:05:52+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -269,71 +249,71 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Brannvesenet: – Vi har mer kontroll",
+   "title": "Skal ha mishandla kona i 52 år: Ber om fire år og tre måneder i fengsel",
    "source": "NRK Trøndelag",
-   "summary": "Rundt 40 prosent av Trondheim Spektrum er ødelagt av brannen, anslår brannvesenet.",
+   "summary": "Påtalemakta mener kvinna levde under et mishandlingsregime siden 70-tallet.",
    "img": "",
-   "date": "2026-12-10T19:11:00+00:00"
+   "date": "2026-12-11T13:19:48+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Kaos i Trondheim før budsjettdebatt: – Ikke bra for blodtrykket",
+   "title": "Lene var inne i bygget da brannen startet: – Mange som sto her og gråt",
    "source": "NRK Trøndelag",
-   "summary": "Vara til vara avgjorde byrådets skjebne. Med knappest mulig flertall sikra Høyre og samarbeidspartiene flertall for sitt budsjett.",
+   "summary": "Det var både treninger og kulturarrangement i Trondheim Spektrum da den store brannen brøt ut torsdag kveld.",
    "img": "",
-   "date": "2026-12-10T10:47:49+00:00"
+   "date": "2026-12-11T12:34:48+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "To til sykehus etter frontkollisjon – person fastklemt i lengre tid",
+   "title": "Klubber står uten treningsbaner: – Mange følelser knytta til hallen",
    "source": "NRK Trøndelag",
-   "summary": "En person var fastklemt etter en frontkollisjon mellom en lastebil og en personbil.",
+   "summary": "Byåsen håndball står uten et sted å trene bare dager før de skal spille cupfinale i romjula. Flere klubber og arrangement jobber nå for å finne ut hva de skal gjøre etter storbrannen i Trondheim Spektrum.",
    "img": "",
-   "date": "2026-12-10T07:52:39+00:00"
+   "date": "2026-12-11T09:06:44+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Snudde i tunnel i 110-sone: Kvinne mista lappen",
+   "title": "Kontroll på brann i Trondheim Spektrum",
    "source": "NRK Trøndelag",
-   "summary": "Tingretten meiner kvinna utsette seg sjølv og andre for fare.",
+   "summary": "Rundt 40 prosent av bygget ble ødelagt i den store brannen torsdag kveld, anslår brannvesenet.",
    "img": "",
-   "date": "2026-12-09T21:01:08+00:00"
+   "date": "2026-12-11T08:03:36+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Fotballtullball for fall",
+   "title": "Reiselivet jublar over Viking-eventyret: – Verd hundrevis av millionar",
    "source": "NRK",
-   "summary": "FIFAs fredspris fikk bitende kritikk for bare å være dårlig skjult smisking. Alt stemte.",
-   "img": "https://gfx.nrk.no/zNFc2SWqjIvq6rS2xNZ9CwA9n4ZTHzZkMrukx75oJluA.jpg",
-   "date": "2026-12-10T21:07:29+00:00"
+   "summary": "Viking sitt fotballeventyr i Europa er tidenes pasning til reiselivet i Stavanger-regionen, ifølge reiselivssjef. Nå blir det jobba for fleire flyruter.",
+   "img": "https://gfx.nrk.no/ASQSx4eDFEyWgfvZPfDVdwXvYZ1d0dfx8lN-jodkrixA.jpg",
+   "date": "2026-12-11T10:51:19+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Sametingsråd fratas internasjonale oppdrag i et halvt år",
+   "title": "Frp vil betale syrere raust for å dra",
    "source": "NRK",
-   "summary": "Nye e-poster viser at Jon-Christer Mudenia og en sametingsansatt allerede hadde reist fra Tyrkia da ambassadøren ble varslet om hotellhendelsen. Nå får saken følger for arbeidsoppgavene hans.",
-   "img": "https://gfx.nrk.no/OHCAIoHTXVJSn299yASHCA8bq-nR40jG3Xsmb5C_y8Kw.jpg",
-   "date": "2026-12-10T16:31:17+00:00"
+   "summary": "To år etter det brutale Assad-regimets fall i Syria har knapt noen syrere i Norge reist tilbake. Nå foreslår Frp å betale de med norsk pass en større pengesum for å dra.",
+   "img": "https://gfx.nrk.no/T488SYKkr7XzqNNw-fLdrQT92HxKOGHA4yMKKu9ghNmA.jpg",
+   "date": "2026-12-11T06:24:32+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Helse Sør-Øst skal betale private for å sikre gravide i Oslo tidlig ultralyd",
+   "title": "Strakstiltak: Kutter i flere togstrekninger",
    "source": "NRK",
-   "summary": "Ullevål sykehus har den siste tiden ikke hatt kapasitet til å tilby alle gravide i Oslo tidlig ultralyd, slik de har rett på. Nå tar helseforetaket grep. Oslo universitetssykehus (OUS) har den siste tiden avvist rundt 50 gravide i uken til tidlig ultralyd. Hel",
-   "img": "",
-   "date": "2026-12-10T15:36:33+00:00"
+   "summary": "For å løse togproblemene på Østlandet, kuttes trafikken på hele eller deler av flere toglinjer helt fram til sommeren 2027, og kanskje lenger. Det betyr buss for tog i månedsvis for mange reisende.",
+   "img": "https://gfx.nrk.no/UzRdEfxfJ9J2Ts2SRWiK1ATVYVSXHLULs74bP1l_-WkA.jpg",
+   "date": "2026-12-11T06:00:00+00:00"
   }
  ]
 }
