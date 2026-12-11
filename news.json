@@ -1,10 +1,40 @@
 {
- "updated": "2026-12-10T07:54:39.286724+00:00",
+ "updated": "2026-12-11T00:51:53.504174+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "NOTIFICATION OF MAJOR HOLDINGS",
+   "source": "Borr Drilling Limited",
+   "summary": "Please see attachment on www.newsweb.no",
+   "img": "",
+   "date": "2026-12-10T16:16:18.746Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Moreld ASA: Moreld Apply awarded Front-End Studies contract with A/S Norske Shell",
+   "source": "Moreld ASA",
+   "summary": "Stavanger, December 10 2026: Moreld Apply, a wholly owned subsidiary of Moreld ASA, has been awarded a Front-End Studies contract by A/S Norske Shell for Nyhamna Gas Processing plant in Norway, where A/S Norske Shell is the Technical Service Provider and …",
+   "img": "",
+   "date": "2026-12-10T14:00:05.710Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Northern Ocean Ltd.: Approval of prospectus and launch of subsequent repair offering",
+   "source": "Northern Ocean Ltd.",
+   "summary": "THIS ANNOUNCEMENT IS NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, DIRECTLY OR INDIRECTLY, IN CANADA, JAPAN, HONG KONG, SOUTH AFRICA, AUSTRALIA, NEW ZEALAND, THE UNITED STATES, OR ANY OTHER JURISDICTION IN WHICH SUCH RELEASE, PUBLICATION OR DISTRIBUTION WOULD …",
+   "img": "",
+   "date": "2026-12-10T09:41:38.695Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -34,66 +64,6 @@
    "summary": "OSLO, Norway (4 December 2026) - TGS, a leading provider of energy data and intelligence, is pleased to announce the award of a 3D streamer acquisition contract in the West Africa region.",
    "img": "",
    "date": "2026-12-04T06:00:01.260Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Vår Energi receives credit rating upgrade from Moody's",
-   "source": "Vår Energi ASA",
-   "summary": "Sandnes, Norway, 3 December 2026: Vår Energi ASA (OSE: VAR, \"Vår Energi\", \"the Company\") has been upgraded by Moody's Ratings (\"Moody's\") to a long-term issuer credit rating of Baa2 from Baa3, with a stable outlook.",
-   "img": "",
-   "date": "2026-12-03T17:19:51.577Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "OKEA ASA increases ownership in the Brage hub",
-   "source": "OKEA ASA",
-   "summary": "Trondheim, 3 December 2026 - OKEA ASA (OSE: OKEA) has entered into a sale and purchase agreement with Lime Petroleum AS (\"LIME\") to acquire its 33.8434% working interest (\"WI\") in the Brage field and 17% WI in the Bestla field for a cash consideration of USD …",
-   "img": "",
-   "date": "2026-12-03T16:00:05.540Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Subsea 7 S.A. Notification of major holding",
-   "source": "Subsea 7 S.A.",
-   "summary": "Subsea 7 S.A. has received notification of transactions in its shares by a major shareholder. Please see the attachment for details.",
-   "img": "",
-   "date": "2026-12-03T11:32:14.646Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "OKEA ASA - Production from Bestla ahead of schedule",
-   "source": "OKEA ASA",
-   "summary": "(Trondheim, 3 December 2026) OKEA ASA (OSE: OKEA) has started production from the Bestla field. The project was completed ahead of schedule and below budget.",
-   "img": "",
-   "date": "2026-12-03T11:00:05.323Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "DNO Announces First Oil from Bestla Field",
-   "source": "DNO ASA",
-   "summary": "Oslo, 3 December 2026 - DNO ASA, the Norwegian oil and gas operator, today announced that production has started from the Bestla oil and gas field in the northern North Sea, ahead of schedule and below budget.",
-   "img": "",
-   "date": "2026-12-03T11:00:00.946Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "The Goldman Sachs Group, Inc. Disclosure in BORR DRILLING LIMITED",
-   "source": "Borr Drilling Limited",
-   "summary": "Please see attachment on www.newsweb.no",
-   "img": "",
-   "date": "2026-12-03T07:16:16.177Z"
   },
   {
    "tag": "Offshore · Norden",
@@ -179,61 +149,41 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Constellation and Foresea combine to form drilling powerhouse",
+   "title": "BGP seismic vessel back at work offshore Uruguay",
    "source": "Splash247",
-   "summary": "Offshore drilling contractor Constellation Oil Services has agreed to merge with Foresea in an all-share transaction that will create what the companies describe as the world’s third-largest floating offshore drilling contractor. Under the definitive agreement",
-   "img": "https://splash247.com/wp-content/uploads/2024/12/MarineTraffic-Fabio-Roque-Amaralina-Star-Constellation.jpg",
-   "date": "2026-12-10T02:40:00+00:00"
+   "summary": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience specialist Viridien using the BGP Prospector",
+   "img": "https://splash247.com/wp-content/uploads/2026/03/MarineTraffic-Barend-J-V-Rensburg-BGP-Prospector.jpg",
+   "date": "2026-12-10T13:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Hunter Group kicks off move to Oslo main board",
+   "source": "Splash247",
+   "summary": "Norwegian maritime investment company Hunter Group has kicked off the process of moving to Oslo’s main stock market following a bumper year in the VLCC sector and its recent expansion into offshore accommodation. The Morten Astrup-backed company said its board",
+   "img": "https://splash247.com/wp-content/uploads/2026/04/Hunter-Group.jpg",
+   "date": "2026-12-10T12:22:00+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 2,
+   "title": "TGS expands Namibia exploration push with new seismic campaign",
+   "source": "Splash247",
+   "summary": "Norwegian seismic specialist TGS has launched a new multi-client 3D seismic survey offshore Namibia in partnership with the country’s national oil company NAMCOR, targeting approximately 10,500 sq km in the Walvis Basin. The survey is being carried out by the ",
+   "img": "https://splash247.com/wp-content/uploads/2022/11/Ramform-Hyperion.jpg",
+   "date": "2026-12-10T12:00:00+00:00"
   },
   {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Noble drillship lands two Gulf of Mexico contracts",
+   "title": "German offshore wind developers warn over rescue infrastructure costs",
    "source": "Splash247",
-   "summary": "US offshore drilling contractor Noble Corporation has secured two new Gulf of Mexico contracts for one of its drillships. The first deal, awarded to the Noble BlackHawk by an undisclosed operator, covers a single-well drilling campaign expected to last around ",
-   "img": "https://splash247.com/wp-content/uploads/2024/05/Ocean-Blackhawk-Diamond-Offshore.jpg",
-   "date": "2026-12-10T02:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Apache North Sea workers end strikes after improved pay deal",
-   "source": "Splash247",
-   "summary": "More than 170 offshore workers employed by US oil and gas producer Apache have accepted an improved pay offer, ending months of industrial action across the company’s UK North Sea installations. UK trade union Unite said the agreement included an increase of n",
-   "img": "https://splash247.com/wp-content/uploads/2026/07/Forties-Bravo-Apache.jpg",
-   "date": "2026-12-10T02:20:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Denmark scraps offshore wind tender and nearly quadruples subsidy ceiling",
-   "source": "Splash247",
-   "summary": "The Danish Energy Agency has cancelled the tender for the 1GW Nordsøen Syd offshore wind farm after the government reached a new political agreement to overhaul the project’s commercial framework. Under the revised agreement, the maximum net subsidy available ",
-   "img": "https://splash247.com/wp-content/uploads/2021/05/Denmark-wind-farm-European-Energy.jpg",
-   "date": "2026-12-10T02:10:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "EnQuest and Ithaca under fire over North Sea well decom failures",
-   "source": "Splash247",
-   "summary": "The UK’s North Sea Transition Authority (NSTA) has singled out EnQuest and Ithaca Energy for deteriorating compliance with offshore well decommissioning requirements, with more than 100 wells across the UK sector missing regulatory deadlines. In its latest ope",
-   "img": "https://splash247.com/wp-content/uploads/2026/07/Decommissioning-James-Fisher.jpg",
-   "date": "2026-12-09T13:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "EXCLUSIVE: Saipem, Subsea7 deal on track for EU approval if Norway issues can be resolved, sources say",
-   "source": "Reuters",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-03T08:00:00+00:00"
+   "summary": "Germany’s offshore wind industry association BWO has called for removing controversial provisions covering the financing of offshore rescue infrastructure from the country’s proposed offshore wind legislation. A legal assessment commissioned by the association",
+   "img": "https://splash247.com/wp-content/uploads/2022/02/germany-offshore-wind.jpg",
+   "date": "2026-12-10T11:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -249,26 +199,6 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "OKEA starts up North Sea Bestla-Brage subsea tieback",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-03T23:38:28+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Equinor farms down 30% Bay du Nord stake to Petronas",
-   "source": "Oil & Gas Journal",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-04T13:43:13+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Petronas joins Equinor and Shell in $10 billion oil project offshore Canada",
    "source": "Offshore Energy",
    "summary": "",
@@ -276,14 +206,34 @@
    "date": "2026-12-04T12:07:32+00:00"
   },
   {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "PETRONAS joins the Bay du Nord partnership",
+   "source": "Equinor",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-04T13:15:08+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Petronas to acquire 30% interest in Equinor's Bay du Nord project",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-04T08:00:00+00:00"
+  },
+  {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Offshore West Africa Regional Report 2026",
+   "title": "Noble secures US Gulf drillship contracts, completes Ghana deepwater well",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-04T00:21:29+00:00"
+   "date": "2026-12-09T21:23:44+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -299,11 +249,11 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "TGS Launches Ifeatu 3D Seismic Survey Offshore Northwest Nigeria",
-   "source": "Ocean News & Technology",
+   "title": "bp, Eco Atlantic start 6,000-sq-km 3D seismic survey offshore Namibia",
+   "source": "World Oil",
    "summary": "",
    "img": "",
-   "date": "2026-12-07T14:36:13+00:00"
+   "date": "2026-12-10T15:32:24+00:00"
   },
   {
    "tag": "Offshore · Globalt",
@@ -316,14 +266,34 @@
    "date": "2026-12-09T10:38:20+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Telecom Egypt Expands Red Sea Subsea Cable Network, Strengthening Africa-Asia-Europe Connectivity",
-   "source": "DNE Africa",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Brannvesenet: – Vi har mer kontroll",
+   "source": "NRK Trøndelag",
+   "summary": "Rundt 40 prosent av Trondheim Spektrum er ødelagt av brannen, anslår brannvesenet.",
    "img": "",
-   "date": "2026-12-08T11:45:29+00:00"
+   "date": "2026-12-10T19:11:00+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Kaos i Trondheim før budsjettdebatt: – Ikke bra for blodtrykket",
+   "source": "NRK Trøndelag",
+   "summary": "Vara til vara avgjorde byrådets skjebne. Med knappest mulig flertall sikra Høyre og samarbeidspartiene flertall for sitt budsjett.",
+   "img": "",
+   "date": "2026-12-10T10:47:49+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "To til sykehus etter frontkollisjon – person fastklemt i lengre tid",
+   "source": "NRK Trøndelag",
+   "summary": "En person var fastklemt etter en frontkollisjon mellom en lastebil og en personbil.",
+   "img": "",
+   "date": "2026-12-10T07:52:39+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -336,74 +306,34 @@
    "date": "2026-12-09T21:01:08+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "10 år etter kommunekampen: Agnes (93) er glad for at de står på egne ben",
-   "source": "NRK Trøndelag",
-   "summary": "Øykommunen holdt på å bli tvangssammenslått. Nå vil et utvalg at små kommuner skal bli større. Agnes mener de har det best alene.",
-   "img": "",
-   "date": "2026-12-09T15:09:20+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Trøndelag fylkeskommune utsatt for IT-angrep",
-   "source": "NRK Trøndelag",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-09T13:38:26+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Politiet advarer etter overdoser blant mindreårige",
-   "source": "NRK Trøndelag",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-09T11:56:55+00:00"
+   "title": "Fotballtullball for fall",
+   "source": "NRK",
+   "summary": "FIFAs fredspris fikk bitende kritikk for bare å være dårlig skjult smisking. Alt stemte.",
+   "img": "https://gfx.nrk.no/zNFc2SWqjIvq6rS2xNZ9CwA9n4ZTHzZkMrukx75oJluA.jpg",
+   "date": "2026-12-10T21:07:29+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Glimt-stjernene i villrede over skrekktall: – Det er veldig merkelig",
+   "title": "Sametingsråd fratas internasjonale oppdrag i et halvt år",
    "source": "NRK",
-   "summary": "Igjen raknet Glimt i sømmene på bortebane i Mesterligaen. Hverken treneren eller spillerne forstår hvorfor.",
-   "img": "https://gfx.nrk.no/O3y8XQRS_dsLoDwr9pW0IwOq0O07xlVZn7c_oUHo1y1w.jpg",
-   "date": "2026-12-10T05:16:07+00:00"
+   "summary": "Nye e-poster viser at Jon-Christer Mudenia og en sametingsansatt allerede hadde reist fra Tyrkia da ambassadøren ble varslet om hotellhendelsen. Nå får saken følger for arbeidsoppgavene hans.",
+   "img": "https://gfx.nrk.no/OHCAIoHTXVJSn299yASHCA8bq-nR40jG3Xsmb5C_y8Kw.jpg",
+   "date": "2026-12-10T16:31:17+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Lønn veg tyngst når unge vel utdanning: – Eit trist utgangspunkt",
+   "title": "Helse Sør-Øst skal betale private for å sikre gravide i Oslo tidlig ultralyd",
    "source": "NRK",
-   "summary": "Karakterpress, frykt for å velje feil, og bekymring for om dei vil få råd til bustad og det livet dei ønsker seg pregar unges utdanningsval.",
-   "img": "https://gfx.nrk.no/rzgDiENyXZ-eJAXt_ebsJQ7K6iUQbyheoXoXnz5dSrCw.jpg",
-   "date": "2026-12-10T04:39:21+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Politiet: Mann skadet av innbruddstyv i Oslo",
-   "source": "NRK",
-   "summary": "En mann er sendt til sykehus med ambulanse etter et innbrudd på Vestli i Oslo. Det opplyser Oslo politidistrikt i politiloggen. Mannen kan ha blitt alvorlig skadet, ifølge politiet. Han skal ha fått kastet en gjenstand på seg da han tok kontakt med en person s",
+   "summary": "Ullevål sykehus har den siste tiden ikke hatt kapasitet til å tilby alle gravide i Oslo tidlig ultralyd, slik de har rett på. Nå tar helseforetaket grep. Oslo universitetssykehus (OUS) har den siste tiden avvist rundt 50 gravide i uken til tidlig ultralyd. Hel",
    "img": "",
-   "date": "2026-12-09T23:50:18+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ødegaard-mål i Mbappé-show: – Det er bare latterlig",
-   "source": "NRK",
-   "summary": "Martin Ødegaard (27) scoret, men fikk en nedtur mot gamleklubben Real Madrid. Kylian Mbappé (27) valset rundt med Arsenal.",
-   "img": "https://gfx.nrk.no/iVmYd4zxUkQ5s7wIRsAvAgDcNzXOVW7HOg89w64ovjjQ.jpg",
-   "date": "2026-12-09T21:55:01+00:00"
+   "date": "2026-12-10T15:36:33+00:00"
   }
  ]
 }
