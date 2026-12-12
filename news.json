@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-12T07:59:34.839643+00:00",
+ "updated": "2026-12-12T23:46:58.318926+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -166,16 +167,6 @@
    "date": "2026-11-18T18:42:39+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 2,
-   "title": "Viridien strikes seismic data deal with Ghana",
-   "source": "Splash247",
-   "summary": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana’s Petroleum Commission to expand subsurface data coverage and support exploration across the country’s four sedimentary basins. The agreement establishes a frame",
-   "img": "https://splash247.com/wp-content/uploads/2026/08/Viridien.jpg",
-   "date": "2026-12-11T09:00:00+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -183,7 +174,17 @@
    "source": "EnergyNow.com",
    "summary": "",
    "img": "",
-   "date": "2026-12-08T23:33:54+00:00"
+   "date": "2026-12-11T22:55:57+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Equinor gets clearance for North Sea exploration drilling ops",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-10T14:21:11+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -206,16 +207,6 @@
    "date": "2026-12-10T08:23:02+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Aberdeen and the North Sea remain ‘hugely important’ at Subsea Expo",
-   "source": "Energy Voice",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-11T08:16:28+00:00"
-  },
-  {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
@@ -236,14 +227,24 @@
    "date": "2026-12-10T15:32:24+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "Mauritius signs deal for new Google-linked subsea cable",
-   "source": "ITWeb Africa",
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Seismic acquisition underway to evaluate exploration potential offshore Namibia",
+   "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-12-09T10:38:20+00:00"
+   "date": "2026-12-10T09:16:23+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Studenter skal ha sett gnister og røyk timer før brannen brøt ut",
+   "source": "NRK Trøndelag",
+   "summary": "Studenter som hadde eksamen i lokalet skal ha sett gnister fra en stikkontakt noen timer før storbrannen i Trondheim brøt ut.",
+   "img": "",
+   "date": "2026-12-12T15:08:34+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -276,54 +277,44 @@
    "date": "2026-12-11T09:06:44+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Kontroll på brann i Trondheim Spektrum",
-   "source": "NRK Trøndelag",
-   "summary": "Rundt 40 prosent av bygget ble ødelagt i den store brannen torsdag kveld, anslår brannvesenet.",
+   "title": "Hylles av danskene etter maktdemonstrasjon: – Uhyggelig god",
+   "source": "NRK",
+   "summary": "Norges stjernespiller Henny Reistad storspilte da Norge møtte Danmark i EM.",
+   "img": "https://gfx.nrk.no/XyacXPHIYG-n9FMFO-N_tQG0I8SWB2EwgTXLJGuQPqog.jpg",
+   "date": "2026-12-12T20:29:10+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Sønderknust etter nytt fall – måtte trøstes av Bjørgen",
+   "source": "NRK",
+   "summary": "Milla Grosberghaugen Andreassen gikk i bakken for andre renn på rad under kvinnenes sprintkvartfinale i Davos.",
+   "img": "https://gfx.nrk.no/wy2egf2w1bw7SPcB91rTxAYRfUFqRgFC-YvrQyipg6JA.jpg",
+   "date": "2026-12-12T16:49:13+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Jurydrama for hjemmehåp – Lægreid suveren i jaktsarten",
+   "source": "NRK",
+   "summary": "Sturla Holm Lægreid viste muskler mot verdenseliten etter et blytungt nederlag for Sverige på fredagens sprint i Le Gran-Bornand. 29-åringen skjøt 20 av 20 treff for åttende gang på en jaktstart – noe som holt helt til seier. Men etter målgang var det noe helt",
+   "img": "https://gfx.nrk.no/dsyFbCjZtnRLKmnnbxKikArpU__8rSRzF4tzJLZUfiTQ.jpg",
+   "date": "2026-12-12T14:15:04+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Tog strømløst på Bergensbanen – 50 passasjerer venter om bord",
+   "source": "NRK",
+   "summary": "Et tog har blitt strømløst på Bergensbanen mellom Hol og Geilo, opplyser Sør-Øst politidistrikt. 50 passasjerer har ventet om bord i nesten fire timer. – Det involverte jernbaneselskapet jobber med å fremskaffe alternativ transport til cirka 50 passasjerer som",
    "img": "",
-   "date": "2026-12-11T08:03:36+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Verdens antatt eldste er død",
-   "source": "NRK",
-   "summary": "Verdens antatt eldste person, Ethel Caterham, er død. Det melder The Guardian. Hun ble utpekt som verdens eldste menneske av Guinness rekordbok i 2025. Caterham døde på et sykehjem i Surrey torsdag, 117 år og 111 dager gammel. Briten ble født 21. august 1909, ",
-   "img": "https://gfx.nrk.no/0PtcqjtDk-4c5okktXGnIw3yc-ialvPnR6V7GCaPkraw.jpg",
-   "date": "2026-12-11T22:18:34+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Norges VM-gruppe er klar: – Sykt skuffet",
-   "source": "NRK",
-   "summary": "NRKs fotballekspert Carl-Erik Torp sier Norge hadde en fin trekning, men landslagets keeper skulle helst ha møtt et annet lag.",
-   "img": "https://gfx.nrk.no/A7jQE0X7_ST2ZHBG5i1s1wVjQpiFlldBcK4yUpT-hFYQ.jpg",
-   "date": "2026-12-11T16:09:32+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Klæbo suveren i Davos – norsk komet forbannet etter fall",
-   "source": "NRK",
-   "summary": "Det meste gikk galt for de norske kvinnene i lagsprinten fredag. Samtidig kunne Lars Heggen og Johannes Høstflot Klæbo juble for seier.",
-   "img": "https://gfx.nrk.no/xxmjxIE2cl8x9Tiov6cPCQIXoNlpmHjUUjyQ8yMYOVqw.jpg",
-   "date": "2026-12-11T17:20:07+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Trump hevder Putin har gått med på våpenhvile etter nyttår",
-   "source": "NRK",
-   "summary": "Donald Trump har i ettermiddag hatt en samtale med Russlands president Vladimir Putin. I denne samtalen skal Putin ha gått med på to korte våpenhviler på nyåret, hevder Trump. Ifølge Trump skal våpenhvilen vare fra 31. desember til 2. januar og under den ortod",
-   "img": "",
-   "date": "2026-12-11T17:09:20+00:00"
+   "date": "2026-12-12T10:45:48+00:00"
   }
  ]
 }
