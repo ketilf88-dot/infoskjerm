@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:57:13.929772+00:00",
+ "updated": "2026-12-12T07:59:34.839643+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -89,6 +89,16 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
+   "title": "Norway Maps Huge Seabed Copper Resources, But Mining Questions Remain",
+   "source": "gCaptain Offshore",
+   "summary": "Norway’s continental shelf could hold an estimated 141.5 million metric tons of copper in seabed sulfide deposits, according to a new government assessment that strengthens the geological case for deep-sea...",
+   "img": "",
+   "date": "2026-12-11T17:11:38+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
    "title": "Norway’s Government Limits Future Arctic Oil Drilling to Secure Backing for Budget",
    "source": "gCaptain Offshore",
    "summary": "Norway will further restrict where oil companies can explore in the Arctic in future, under a fiscal budget deal the minority Labour government concluded on Monday with its partners to avoid a government collapse.",
@@ -156,16 +166,6 @@
    "date": "2026-11-18T18:42:39+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Norway Backs Nuclear-Powered Offshore Vessel Project",
-   "source": "gCaptain Offshore",
-   "summary": "Norway is moving a step closer to testing nuclear propulsion for commercial ships, with a consortium including shipbuilder VARD and offshore vessel operator Island Offshore securing NOK 20 million ($2...",
-   "img": "",
-   "date": "2026-11-17T16:29:00+00:00"
-  },
-  {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 2,
@@ -189,16 +189,6 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "PETRONAS joins Equinor, Shell in Bay du Nord project",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-04T23:21:49+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Eight miles south of Norway's aging Brage platform, two subsea wells began pumping oil this month, ending a 33 year wait for the rig's first satellite tie back",
    "source": "Energies Media",
    "summary": "",
@@ -214,6 +204,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-10T08:23:02+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Aberdeen and the North Sea remain ‘hugely important’ at Subsea Expo",
+   "source": "Energy Voice",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-11T08:16:28+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -289,31 +289,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Reiselivet jublar over Viking-eventyret: – Verd hundrevis av millionar",
+   "title": "Verdens antatt eldste er død",
    "source": "NRK",
-   "summary": "Viking sitt fotballeventyr i Europa er tidenes pasning til reiselivet i Stavanger-regionen, ifølge reiselivssjef. Nå blir det jobba for fleire flyruter.",
-   "img": "https://gfx.nrk.no/ASQSx4eDFEyWgfvZPfDVdwXvYZ1d0dfx8lN-jodkrixA.jpg",
-   "date": "2026-12-11T10:51:19+00:00"
+   "summary": "Verdens antatt eldste person, Ethel Caterham, er død. Det melder The Guardian. Hun ble utpekt som verdens eldste menneske av Guinness rekordbok i 2025. Caterham døde på et sykehjem i Surrey torsdag, 117 år og 111 dager gammel. Briten ble født 21. august 1909, ",
+   "img": "https://gfx.nrk.no/0PtcqjtDk-4c5okktXGnIw3yc-ialvPnR6V7GCaPkraw.jpg",
+   "date": "2026-12-11T22:18:34+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Frp vil betale syrere raust for å dra",
+   "title": "Norges VM-gruppe er klar: – Sykt skuffet",
    "source": "NRK",
-   "summary": "To år etter det brutale Assad-regimets fall i Syria har knapt noen syrere i Norge reist tilbake. Nå foreslår Frp å betale de med norsk pass en større pengesum for å dra.",
-   "img": "https://gfx.nrk.no/T488SYKkr7XzqNNw-fLdrQT92HxKOGHA4yMKKu9ghNmA.jpg",
-   "date": "2026-12-11T06:24:32+00:00"
+   "summary": "NRKs fotballekspert Carl-Erik Torp sier Norge hadde en fin trekning, men landslagets keeper skulle helst ha møtt et annet lag.",
+   "img": "https://gfx.nrk.no/A7jQE0X7_ST2ZHBG5i1s1wVjQpiFlldBcK4yUpT-hFYQ.jpg",
+   "date": "2026-12-11T16:09:32+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Strakstiltak: Kutter i flere togstrekninger",
+   "title": "Klæbo suveren i Davos – norsk komet forbannet etter fall",
    "source": "NRK",
-   "summary": "For å løse togproblemene på Østlandet, kuttes trafikken på hele eller deler av flere toglinjer helt fram til sommeren 2027, og kanskje lenger. Det betyr buss for tog i månedsvis for mange reisende.",
-   "img": "https://gfx.nrk.no/UzRdEfxfJ9J2Ts2SRWiK1ATVYVSXHLULs74bP1l_-WkA.jpg",
-   "date": "2026-12-11T06:00:00+00:00"
+   "summary": "Det meste gikk galt for de norske kvinnene i lagsprinten fredag. Samtidig kunne Lars Heggen og Johannes Høstflot Klæbo juble for seier.",
+   "img": "https://gfx.nrk.no/xxmjxIE2cl8x9Tiov6cPCQIXoNlpmHjUUjyQ8yMYOVqw.jpg",
+   "date": "2026-12-11T17:20:07+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Trump hevder Putin har gått med på våpenhvile etter nyttår",
+   "source": "NRK",
+   "summary": "Donald Trump har i ettermiddag hatt en samtale med Russlands president Vladimir Putin. I denne samtalen skal Putin ha gått med på to korte våpenhviler på nyåret, hevder Trump. Ifølge Trump skal våpenhvilen vare fra 31. desember til 2. januar og under den ortod",
+   "img": "",
+   "date": "2026-12-11T17:09:20+00:00"
   }
  ]
 }
