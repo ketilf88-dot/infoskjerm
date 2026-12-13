@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-12T23:46:58.318926+00:00",
+ "updated": "2026-12-13T10:47:33.567286+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -167,6 +166,16 @@
    "date": "2026-11-18T18:42:39+00:00"
   },
   {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 2,
+   "title": "Viridien strikes seismic data deal with Ghana",
+   "source": "Splash247",
+   "summary": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana’s Petroleum Commission to expand subsurface data coverage and support exploration across the country’s four sedimentary basins. The agreement establishes a frame",
+   "img": "https://splash247.com/wp-content/uploads/2026/08/Viridien.jpg",
+   "date": "2026-12-11T09:00:00+00:00"
+  },
+  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -175,6 +184,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-11T22:55:57+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Equinor to Sell 30% Bay du Nord Stake to PETRONAS, Retain Control",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-08T14:10:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -195,16 +214,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-09T18:50:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "The future NCS needs more than new wells",
-   "source": "World Oil",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-10T08:23:02+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -240,6 +249,16 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Kan bli Eliteseriens dyreste salg noensinne – fansens gest rører ham",
+   "source": "NRK Trøndelag",
+   "summary": "Fotballekspertene verdsetter Amin Chiakha (20) til opptil 200 millioner kroner. Selv utelukker ikke Rosenborg-spissen en ny sesong i Trondheim.",
+   "img": "",
+   "date": "2026-12-13T10:00:43+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Studenter skal ha sett gnister og røyk timer før brannen brøt ut",
    "source": "NRK Trøndelag",
    "summary": "Studenter som hadde eksamen i lokalet skal ha sett gnister fra en stikkontakt noen timer før storbrannen i Trondheim brøt ut.",
@@ -267,14 +286,14 @@
    "date": "2026-12-11T12:34:48+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Klubber står uten treningsbaner: – Mange følelser knytta til hallen",
-   "source": "NRK Trøndelag",
-   "summary": "Byåsen håndball står uten et sted å trene bare dager før de skal spille cupfinale i romjula. Flere klubber og arrangement jobber nå for å finne ut hva de skal gjøre etter storbrannen i Trondheim Spektrum.",
-   "img": "",
-   "date": "2026-12-11T09:06:44+00:00"
+   "title": "Varsler kraftig hopp i nettleien: – Store investeringer",
+   "source": "NRK",
+   "summary": "Både husholdninger og næringsliv må forberede seg på høyere nettleie. Totalt kan prisene øke med 70 prosent på åtte år.",
+   "img": "https://gfx.nrk.no/gSmrB-W_615BZWx1Y0JqbgyN_iOX21dRKrPK0RI2Au6g.jpg",
+   "date": "2026-12-13T08:59:59+00:00"
   },
   {
    "tag": "Norge",
@@ -305,16 +324,6 @@
    "summary": "Sturla Holm Lægreid viste muskler mot verdenseliten etter et blytungt nederlag for Sverige på fredagens sprint i Le Gran-Bornand. 29-åringen skjøt 20 av 20 treff for åttende gang på en jaktstart – noe som holt helt til seier. Men etter målgang var det noe helt",
    "img": "https://gfx.nrk.no/dsyFbCjZtnRLKmnnbxKikArpU__8rSRzF4tzJLZUfiTQ.jpg",
    "date": "2026-12-12T14:15:04+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Tog strømløst på Bergensbanen – 50 passasjerer venter om bord",
-   "source": "NRK",
-   "summary": "Et tog har blitt strømløst på Bergensbanen mellom Hol og Geilo, opplyser Sør-Øst politidistrikt. 50 passasjerer har ventet om bord i nesten fire timer. – Det involverte jernbaneselskapet jobber med å fremskaffe alternativ transport til cirka 50 passasjerer som",
-   "img": "",
-   "date": "2026-12-12T10:45:48+00:00"
   }
  ]
 }
