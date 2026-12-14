@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-13T10:47:33.567286+00:00",
+ "updated": "2026-12-14T02:15:41.502527+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -166,16 +167,6 @@
    "date": "2026-11-18T18:42:39+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 2,
-   "title": "Viridien strikes seismic data deal with Ghana",
-   "source": "Splash247",
-   "summary": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana’s Petroleum Commission to expand subsurface data coverage and support exploration across the country’s four sedimentary basins. The agreement establishes a frame",
-   "img": "https://splash247.com/wp-content/uploads/2026/08/Viridien.jpg",
-   "date": "2026-12-11T09:00:00+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -246,12 +237,42 @@
    "date": "2026-12-10T09:16:23+00:00"
   },
   {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Viridien, Ghana Strike Deal to Advance Offshore Oil and Gas Exploration",
+   "source": "Offshore Engineer Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-10T11:33:13+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Knusende seier til Rosenborg over KFUM: – Det føles utrolig deilig",
+   "source": "NRK Trøndelag",
+   "summary": "Tredjeplassen i Eliteserien et faktum og Rosenborg kan ha en mulighet til å gå videre til Europakvalifisering.",
+   "img": "",
+   "date": "2026-12-13T19:05:40+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Med brannen i «Trondheims storstue» er store arrangement i trøbbel",
+   "source": "NRK Trøndelag",
+   "summary": "DumDum Boys spilte i spektrum forrige helg, Sissel Kyrkjebø er booka til neste desember, og verdens største messe for havbruksteknologi skulle holdes i august.",
+   "img": "",
+   "date": "2026-12-13T14:43:02+00:00"
+  },
+  {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
    "title": "Kan bli Eliteseriens dyreste salg noensinne – fansens gest rører ham",
    "source": "NRK Trøndelag",
-   "summary": "Fotballekspertene verdsetter Amin Chiakha (20) til opptil 200 millioner kroner. Selv utelukker ikke Rosenborg-spissen en ny sesong i Trondheim.",
+   "summary": "Amin Chiakha (20) ble Eliteseriens toppscorer med 23 mål og verdsettes av fotballekspertene til opptil 200 millioner kroner. Selv utelukker han ikke en ny sesong i Rosenborg.",
    "img": "",
    "date": "2026-12-13T10:00:43+00:00"
   },
@@ -259,71 +280,51 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Studenter skal ha sett gnister og røyk timer før brannen brøt ut",
-   "source": "NRK Trøndelag",
-   "summary": "Studenter som hadde eksamen i lokalet skal ha sett gnister fra en stikkontakt noen timer før storbrannen i Trondheim brøt ut.",
-   "img": "",
-   "date": "2026-12-12T15:08:34+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Skal ha mishandla kona i 52 år: Ber om fire år og tre måneder i fengsel",
-   "source": "NRK Trøndelag",
-   "summary": "Påtalemakta mener kvinna levde under et mishandlingsregime siden 70-tallet.",
-   "img": "",
-   "date": "2026-12-11T13:19:48+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Lene var inne i bygget da brannen startet: – Mange som sto her og gråt",
-   "source": "NRK Trøndelag",
-   "summary": "Det var både treninger og kulturarrangement i Trondheim Spektrum da den store brannen brøt ut torsdag kveld.",
-   "img": "",
-   "date": "2026-12-11T12:34:48+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
    "title": "Varsler kraftig hopp i nettleien: – Store investeringer",
-   "source": "NRK",
+   "source": "NRK Trøndelag",
    "summary": "Både husholdninger og næringsliv må forberede seg på høyere nettleie. Totalt kan prisene øke med 70 prosent på åtte år.",
-   "img": "https://gfx.nrk.no/gSmrB-W_615BZWx1Y0JqbgyN_iOX21dRKrPK0RI2Au6g.jpg",
+   "img": "",
    "date": "2026-12-13T08:59:59+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Hylles av danskene etter maktdemonstrasjon: – Uhyggelig god",
+   "title": "Unggutt med marerittkamp for United: – Fryktelig å se på",
    "source": "NRK",
-   "summary": "Norges stjernespiller Henny Reistad storspilte da Norge møtte Danmark i EM.",
-   "img": "https://gfx.nrk.no/XyacXPHIYG-n9FMFO-N_tQG0I8SWB2EwgTXLJGuQPqog.jpg",
-   "date": "2026-12-12T20:29:10+00:00"
+   "summary": "Manchester United gikk på sitt åttende tap for sesongen mot Crystal Palace. Manchester United-spiller Ayden Heaven var en av spillerne som fikk krass kritikk.",
+   "img": "https://gfx.nrk.no/xsdyojemBAmmNGdjRkwszQ7Wsq5vpYzmZCQbxcm8Pz-Q.jpg",
+   "date": "2026-12-13T20:53:24+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Sønderknust etter nytt fall – måtte trøstes av Bjørgen",
+   "title": "Bodø/Glimt seriemestre igjen: – Tidenes sesong",
    "source": "NRK",
-   "summary": "Milla Grosberghaugen Andreassen gikk i bakken for andre renn på rad under kvinnenes sprintkvartfinale i Davos.",
-   "img": "https://gfx.nrk.no/wy2egf2w1bw7SPcB91rTxAYRfUFqRgFC-YvrQyipg6JA.jpg",
-   "date": "2026-12-12T16:49:13+00:00"
+   "summary": "Viking presset Bodø/Glimt til døra, men Glimt gjorde til slutt jobben og sikret seg sitt femte seriegull.",
+   "img": "https://gfx.nrk.no/aKoBFLC5HW0Ekkvn2jO-5AhgmT2SnBK5bVpF0_EVynQw.jpg",
+   "date": "2026-12-13T17:55:39+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Jurydrama for hjemmehåp – Lægreid suveren i jaktsarten",
+   "title": "Norsk VM-sensasjon – skrev historie",
    "source": "NRK",
-   "summary": "Sturla Holm Lægreid viste muskler mot verdenseliten etter et blytungt nederlag for Sverige på fredagens sprint i Le Gran-Bornand. 29-åringen skjøt 20 av 20 treff for åttende gang på en jaktstart – noe som holt helt til seier. Men etter målgang var det noe helt",
-   "img": "https://gfx.nrk.no/dsyFbCjZtnRLKmnnbxKikArpU__8rSRzF4tzJLZUfiTQ.jpg",
-   "date": "2026-12-12T14:15:04+00:00"
+   "summary": "Søndag kveld ble norske Cor Dekker historisk da han tok den første norske seieren i dart-VM. Det kom som i en sjokk-seier mot 16. seedede Chris Dobey. – Dekker begynner å kaste som en ren drøm, som igjen er et mareritt for Dobey, kom det fra Sky Sports-komment",
+   "img": "https://gfx.nrk.no/aXeSjCAohykSqOzBJrQIoAXELvWX8tYvm6sijhylSU1g.jpg",
+   "date": "2026-12-13T16:35:47+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Ødegaard-show i viktig Arsenal-seier: – Helt sykt at han er norsk",
+   "source": "NRK",
+   "summary": "Martin Ødegaard scoret to mål da Arsenal tok sin første seier på syv kamper. NRK-ekspert mener nordmannen er den beste spilleren i Premier League akkurat nå.",
+   "img": "https://gfx.nrk.no/UHPqyK6mf1hMFEvbk4pmBA1YPldHJq3H2R-x_ZjcKA-g.jpg",
+   "date": "2026-12-13T15:52:51+00:00"
   }
  ]
 }
