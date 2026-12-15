@@ -1,12 +1,50 @@
 {
- "updated": "2026-12-14T17:46:37.796252+00:00",
+ "updated": "2026-12-15T13:34:06.363206+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Subsea Norden",
-  "Subsea Afrika"
+  "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "EIOF - Contract award for Viking Wind Power",
+   "source": "Eidesvik Offshore ASA",
+   "summary": "Eidesvik Offshore ASA (\"Eidesvik\") has been awarded a contract with Aker BP for the vessel Viking Wind Power. The contract has an expected duration of minimum 30 months with options for extension and is expected to commence in Q2 2027.",
+   "img": "",
+   "date": "2026-12-15T10:23:18.222Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Disclosure in REACH SUBSEA ASA",
+   "source": "Reach Subsea ASA",
+   "summary": "Please see attachment on www.newsweb.no",
+   "img": "",
+   "date": "2026-12-15T07:37:49.198Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Equinor ASA: Buy-back of shares to share programme for employees",
+   "source": "Equinor ASA",
+   "summary": "Please see below information about transactions made under the buy-back programme for Equinor ASA (OSE:EQNR, NYSE:EQNR) for shares to be used in the share-based incentive programmes for employees and management.",
+   "img": "",
+   "date": "2026-12-15T07:00:09.957Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Equinor ASA: Kjøp av aksjer til aksjeprogram for ansatte",
+   "source": "Equinor ASA",
+   "summary": "Nedenfor følger informasjon om transaksjoner knyttet til tilbakekjøpsprogrammet for Equinor ASA (OSE:EQNR, NYSE:EQNR) til bruk i aksjebaserte insentivprogrammer for ansatte og ledelse. Dato for annonsering av tilbakekjøpsprogrammet: 4. februar 2026.",
+   "img": "",
+   "date": "2026-12-15T07:00:09.894Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -58,34 +96,34 @@
    "date": "2026-12-11T07:00:00.000Z"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "TGS Awarded Offshore Wind Site Characterization Contract in Europe ",
-   "source": "TGS ASA",
-   "summary": "OSLO, Norway (11 December 2026) - TGS, a leading provider of energy data and intelligence, is pleased to announce the award of an offshore wind site characterization contract in Europe.",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+   "source": "gCaptain Offshore",
+   "summary": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
    "img": "",
-   "date": "2026-12-11T06:00:01.262Z"
+   "date": "2026-12-14T21:31:22+00:00"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Borr Drilling Limited - Notification of PDMR Transactions",
-   "source": "Borr Drilling Limited",
-   "summary": "Hamilton, Bermuda, December 11, 2026 - Borr Drilling Limited (NYSE and OSE: BORR) (the \"Company\") has received notification of transactions in its securities related to Mr.",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Eight States Challenge Trump’s $1.1 Billion Deal to Cancel New York Offshore Wind Project",
+   "source": "gCaptain Offshore",
+   "summary": "New York and seven other states sued the Trump administration Monday over a $1.1 billion agreement to cancel RWE’s Community Offshore Wind lease, expanding the legal challenge to Washington’s strategy...",
    "img": "",
-   "date": "2026-12-11T05:44:21.250Z"
+   "date": "2026-12-14T20:27:04+00:00"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
    "weight": 3,
-   "title": "Moreld ASA: Moreld Apply awarded Front-End Studies contract with A/S Norske Shell",
-   "source": "Moreld ASA",
-   "summary": "Stavanger, December 10 2026: Moreld Apply, a wholly owned subsidiary of Moreld ASA, has been awarded a Front-End Studies contract by A/S Norske Shell for Nyhamna Gas Processing plant in Norway, where A/S Norske Shell is the Technical Service Provider and …",
+   "title": "BP Strikes North Sea Sale After Six Decades in the Basin",
+   "source": "gCaptain Offshore",
+   "summary": "BP has agreed to sell its North Sea business to Serica Energy for up to $3.6 billion, transferring major offshore production assets as the company redirects investment elsewhere. The deal...",
    "img": "",
-   "date": "2026-12-10T14:00:05.710Z"
+   "date": "2026-12-14T16:41:53+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -138,64 +176,164 @@
    "date": "2026-12-03T17:17:12+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
    "weight": 2,
-   "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
-   "source": "gCaptain Offshore",
-   "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
-   "img": "",
-   "date": "2026-12-01T21:54:52+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "Argentina’s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
-   "source": "gCaptain Offshore",
-   "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) – Argentina’s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback...",
-   "img": "",
-   "date": "2026-11-28T14:58:06+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "U.S. Holds Historic Deep-Sea Mining Lease Sale",
-   "source": "gCaptain Offshore",
-   "summary": "The Trump administration on Thursday completed the first-ever U.S. offshore critical minerals lease auction, drawing $6 million in high bids for more than 31.5 million acres of seabed off American...",
-   "img": "",
-   "date": "2026-11-19T20:24:21+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "BOMESC bags $418m FPSO deal from SBM Offshore",
+   "title": "Eidesvik lands triple vessel deal with Aker BP",
    "source": "Splash247",
-   "summary": "Chinese offshore engineering contractor BOMESC has landed its third major FPSO topsides contract from Dutch floater specialist SBM Offshore in less than three months. The Shanghai-listed company disclosed a deal worth between RMB2.2bn and RMB2.8bn ($328m and $",
-   "img": "https://splash247.com/wp-content/uploads/2016/11/bomesc.jpg",
-   "date": "2026-12-14T13:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "TGS lands European offshore wind survey deal",
-   "source": "Splash247",
-   "summary": "Oslo-listed seismic data specialist TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard. The vessel is scheduled to begin operations in the second quarter of 2027, with the campaign expected to last",
-   "img": "https://splash247.com/wp-content/uploads/2021/05/ramform-vanguard.jpg",
-   "date": "2026-12-14T09:25:00+00:00"
+   "summary": "Norwegian offshore vessel owner Eidesvik Offshore has strengthened its contract backlog with a trio of deals with compatriot oil and gas player Aker BP, covering two platform supply vessels (PSVs) and a vessel currently operating in the offshore wind sector. T",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/Viking-Wind-Power-Eidesvik.jpg",
+   "date": "2026-12-15T10:30:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 2,
-   "title": "Aker Solutions seals long-term offshore deal in Brunei",
+   "title": "Shearwater sends seismic vessel back to Pelotas Basin",
    "source": "Splash247",
-   "summary": "Norwegian offshore engineering and services firm Aker Solutions has signed a five-year contract worth up to NOK4bn ($401.25m) with Brunei Shell Petroleum (BSP) for maintenance, turnaround and construction services. The deal was signed through PTAS Aker Solutio",
-   "img": "https://splash247.com/wp-content/uploads/2026/07/Aker-Solutions-worker.jpg",
-   "date": "2026-12-14T09:19:00+00:00"
+   "summary": "Norwegian offshore seismic player Shearwater GeoServices has launched the fourth season of its multi-client 3D seismic acquisition programme in the Pelotas Basin offshore Brazil. The survey, carried out in partnership with Australian seismic data specialist Se",
+   "img": "https://splash247.com/wp-content/uploads/2023/01/SW-Empress.jpg",
+   "date": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "DeepOcean secures charter for diving support vessel in Asia-Pacific",
+   "source": "Splash247",
+   "summary": "Norwegian subsea services player DeepOcean has secured a multi-year charter for the diving support and construction vessel DSV Challenger, strengthening its Asia-Pacific offshore fleet. The agreement, which includes extension options, was signed with a partner",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/Deep-Orca.jpg",
+   "date": "2026-12-15T09:30:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Ithaca taps Eni veteran for CEO role",
+   "source": "Splash247",
+   "summary": "North Sea oil and gas producer Ithaca Energy has named Eni executive Antonio Baldassarre as its new chief executive, with the appointment expected to take effect in early January 2027. Baldassarre will also join the London-listed company’s board as an executiv",
+   "img": "https://splash247.com/wp-content/uploads/2023/06/Ithaca-FPF-1.jpg",
+   "date": "2026-12-15T09:20:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
+   "source": "EnergyNow.com",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-11T22:55:57+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Equinor gets clearance for North Sea exploration drilling ops",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-10T14:21:11+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Tenaz starts up stimulated North Sea K17-FA sidetrack well",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-14T17:25:13+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "The future NCS needs more than new wells",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-10T08:23:02+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Eight miles south of Norway's aging Brage platform, two subsea wells began pumping oil this month, ending a 33 year wait for the rig's first satellite tie back",
+   "source": "Energies Media",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-09T18:50:00+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Noble secures US Gulf drillship contracts, completes Ghana deepwater well",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-09T21:23:44+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Can Africa secure its growing offshore energy economy?",
+   "source": "ISS Africa",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-14T11:50:41+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "bp, Eco Atlantic start 6,000-sq-km 3D seismic survey offshore Namibia",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-10T15:32:24+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Bezeq and Sparkle Partner to Build Gulf–Mediterranean–Europe (GME) Sub",
+   "source": "Submarine Networks",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-15T04:07:05+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Brøytebil har kjørt inn i personbil og rekkverk",
+   "source": "NRK Trøndelag",
+   "summary": "To personer er uskadd etter at en brøytebil traff en personbil i Trondheim.",
+   "img": "",
+   "date": "2026-12-15T12:46:04+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Krogstad etter drapet på Løkken: – Folk i bygda som vil ta livet av meg",
+   "source": "NRK Trøndelag",
+   "summary": "Frostating lagmannsrett skal ta stilling til hvilken straff Jørn Andersen skal få for drapet på Marita Løfshus Haugen.",
+   "img": "",
+   "date": "2026-12-15T10:22:22+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Da alt så mørkt ut, holdt han løftet sitt",
+   "source": "NRK Trøndelag",
+   "summary": "Paal William Craig Botnvik (31) kjente på at han ikke ville leve mer. Nå hjelper han selv andre som har det vanskelig.",
+   "img": "",
+   "date": "2026-12-15T06:28:37+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -208,34 +346,14 @@
    "date": "2026-12-14T16:03:28+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Vet hvor brannen starta",
-   "source": "NRK Trøndelag",
-   "summary": "Politiet undersøker mandag delene av Trondheim Spektrum som brant sist uke.",
-   "img": "",
-   "date": "2026-12-14T09:32:34+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "I snart 40 år har Marthe og Truls skapt skiglede i Bymarka",
-   "source": "NRK Trøndelag",
-   "summary": "Med hjemmesnekrede hytter, løyper og utlån av skiutstyr har ekteparet gjort Gråkallen til et sted der tusenvis av barn får leke på ski.",
-   "img": "",
-   "date": "2026-12-14T04:20:55+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Knusende seier til Rosenborg over KFUM: – Det føles utrolig deilig",
-   "source": "NRK Trøndelag",
-   "summary": "Tredjeplassen i Eliteserien et faktum og Rosenborg kan ha en mulighet til å gå videre til Europakvalifisering.",
-   "img": "",
-   "date": "2026-12-13T19:05:40+00:00"
+   "title": "Slik skal ME behandles",
+   "source": "NRK",
+   "summary": "Bjørnar har stort sett levd på åtte kvadratmeter og mest i mørket de siste 25 årene. Enda lenger har leger kranglet om hvordan ME skal behandles. Nå har svaret kommet.",
+   "img": "https://gfx.nrk.no/lS-fIadzupqpkJN2SzUzEQXqhFp1_ecS9AqXiGK_wt_A.jpg",
+   "date": "2026-12-15T06:00:00+00:00"
   },
   {
    "tag": "Norge",
@@ -266,16 +384,6 @@
    "summary": "Det er mye foreldre kan bidra med for å snu trenden, ifølge forskerne: – Trenger ikke å være komplisert.",
    "img": "https://gfx.nrk.no/KrpdOD_Ov01fXBoZexXBUAqt7oLk9b9FDSpnCWA9thTQ.jpg",
    "date": "2026-12-14T04:25:01+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Dødstallene stiger etter jordskjelv i Kina",
-   "source": "NRK",
-   "summary": "Minst 61 mennesker har omkommet etter et jordskjelv nordvest i Kina. Det melder statlige medier, skriver nyhetsbyrået AFP. Skjelvet rammet Gansu-provinsen og regionen Ningxia klokken 5.13 mandag morgen lokal tid. Det hadde en styrke på 5,4 og en dybde på ti ki",
-   "img": "",
-   "date": "2026-12-14T02:52:15+00:00"
   }
  ]
 }
