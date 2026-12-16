@@ -1,10 +1,51 @@
 {
- "updated": "2026-12-15T13:34:06.363206+00:00",
+ "updated": "2026-12-16T06:46:53.436003+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "TGS Awarded 4D Streamer Acquisition Contract in the North Sea ",
+   "source": "TGS ASA",
+   "summary": "OSLO, Norway (16 December, 2026) - TGS, a leading provider of energy data and intelligence, is pleased to announce the award of a 4D streamer acquisition contract for the 2027 Northern Europe summer season.",
+   "img": "",
+   "date": "2026-12-16T06:00:01.769Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Borr Drilling Limited - Appoints Rafael Andrade Chief Financial Officer",
+   "source": "Borr Drilling Limited",
+   "summary": "Hamilton, Bermuda, December 15, 2026 - Borr Drilling Limited (NYSE and OSE: BORR) (\"Borr\", \"Borr Drilling\" or the \"Company\") today announced that its Board of Directors has appointed Rafael Andrade as Chief Financial Officer, effective January 1, 2027. Mr.",
+   "img": "",
+   "date": "2026-12-15T21:06:02.277Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Vår Energi ASA's share saving plan allocates shares",
+   "source": "Vår Energi ASA",
+   "summary": "Sandnes, Norway, 15 December 2026: A total of 162 990 shares were purchased on behalf of employees in Vår Energi ASA (OSE: VAR) participating in the company's employee share saving programme. The average purchase price was NOK 42.3578 per share.",
+   "img": "",
+   "date": "2026-12-15T16:35:37.208Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Kistefos AS - rullering av terminer i Solstad Offshore ASA",
+   "source": "Solstad Offshore ASA",
+   "summary": "Kistefos AS har, den 15.12.26, forlenget (rullert) terminavtalen i Solstad Offshore ASA (\"Selskapet\") på til sammen 1 333 351 aksjer. Terminavtalen forfaller 15.06.27. Kistefos AS eier totalt 25,1 % av aksjene i Selskapet, eierandelen er uendret.",
+   "img": "",
+   "date": "2026-12-15T15:46:53.631Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -56,44 +97,14 @@
    "date": "2026-12-14T16:53:00.430Z"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Major Holding Notification form MORELD ASA - Trade Date 2026-12-11",
-   "source": "Moreld ASA",
-   "summary": "Please see attachment on www.newsweb.no",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
+   "source": "gCaptain Offshore",
+   "summary": "The Metals Company said Tuesday that NOAA has certified its application to explore and commercially recover mineral-rich nodules from the Pacific seabed, moving the project into environmental review. The decision...",
    "img": "",
-   "date": "2026-12-14T16:40:21.206Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Ny rente",
-   "source": "Odfjell Technology Ltd",
-   "summary": "Se vedlegg på www.newsweb.no",
-   "img": "",
-   "date": "2026-12-14T12:56:48.425Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Aker Solutions signs brownfield services contract in Brunei",
-   "source": "Aker Solutions ASA",
-   "summary": "11 December 2026 - Aker Solutions, through PTAS Aker Solutions Sdn Bhd, has signed a five-year contract with Brunei Shell Petroleum Company Sdn Bhd (BSP) for the provision of maintenance, turnaround and construction services.",
-   "img": "",
-   "date": "2026-12-11T07:01:21.588Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Northern Ocean Ltd.: Commencement of Subsequent Offering",
-   "source": "Northern Ocean Ltd.",
-   "summary": "THIS ANNOUNCEMENT IS NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, DIRECTLY OR INDIRECTLY, IN CANADA, JAPAN, HONG KONG, SOUTH AFRICA, AUSTRALIA, NEW ZEALAND, THE UNITED STATES, OR ANY OTHER JURISDICTION IN WHICH SUCH RELEASE, PUBLICATION OR DISTRIBUTION WOULD …",
-   "img": "",
-   "date": "2026-12-11T07:00:00.000Z"
+   "date": "2026-12-15T22:04:35+00:00"
   },
   {
    "tag": "Offshore · Globalt",
@@ -166,56 +177,6 @@
    "date": "2026-12-04T20:46:33+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
-   "source": "gCaptain Offshore",
-   "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
-   "img": "",
-   "date": "2026-12-03T17:17:12+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Eidesvik lands triple vessel deal with Aker BP",
-   "source": "Splash247",
-   "summary": "Norwegian offshore vessel owner Eidesvik Offshore has strengthened its contract backlog with a trio of deals with compatriot oil and gas player Aker BP, covering two platform supply vessels (PSVs) and a vessel currently operating in the offshore wind sector. T",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/Viking-Wind-Power-Eidesvik.jpg",
-   "date": "2026-12-15T10:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Shearwater sends seismic vessel back to Pelotas Basin",
-   "source": "Splash247",
-   "summary": "Norwegian offshore seismic player Shearwater GeoServices has launched the fourth season of its multi-client 3D seismic acquisition programme in the Pelotas Basin offshore Brazil. The survey, carried out in partnership with Australian seismic data specialist Se",
-   "img": "https://splash247.com/wp-content/uploads/2023/01/SW-Empress.jpg",
-   "date": "2026-12-15T10:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "DeepOcean secures charter for diving support vessel in Asia-Pacific",
-   "source": "Splash247",
-   "summary": "Norwegian subsea services player DeepOcean has secured a multi-year charter for the diving support and construction vessel DSV Challenger, strengthening its Asia-Pacific offshore fleet. The agreement, which includes extension options, was signed with a partner",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/Deep-Orca.jpg",
-   "date": "2026-12-15T09:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Ithaca taps Eni veteran for CEO role",
-   "source": "Splash247",
-   "summary": "North Sea oil and gas producer Ithaca Energy has named Eni executive Antonio Baldassarre as its new chief executive, with the appointment expected to take effect in early January 2027. Baldassarre will also join the London-listed company’s board as an executiv",
-   "img": "https://splash247.com/wp-content/uploads/2023/06/Ithaca-FPF-1.jpg",
-   "date": "2026-12-15T09:20:00+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -246,6 +207,16 @@
    "date": "2026-12-14T17:25:13+00:00"
   },
   {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Eight miles south of Norway's aging Brage platform, two subsea wells began pumping oil this month, ending a 33 year wait for the rig's first satellite tie back",
+   "source": "Energies Media",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-09T18:50:00+00:00"
+  },
+  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -256,14 +227,14 @@
    "date": "2026-12-10T08:23:02+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
    "weight": 3,
-   "title": "Eight miles south of Norway's aging Brage platform, two subsea wells began pumping oil this month, ending a 33 year wait for the rig's first satellite tie back",
-   "source": "Energies Media",
+   "title": "25 students complete Subsea Engineering Program in Namibia",
+   "source": "TechnipFMC plc",
    "summary": "",
    "img": "",
-   "date": "2026-12-09T18:50:00+00:00"
+   "date": "2026-12-15T15:28:36+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -286,16 +257,6 @@
    "date": "2026-12-14T11:50:41+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "bp, Eco Atlantic start 6,000-sq-km 3D seismic survey offshore Namibia",
-   "source": "World Oil",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-10T15:32:24+00:00"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -304,6 +265,26 @@
    "summary": "",
    "img": "",
    "date": "2026-12-15T04:07:05+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "TGS And NAMCOR Launch 3D Seismic Survey In Walvis Basin Offshore Namibia",
+   "source": "Ocean News & Technology",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-10T14:12:23+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Infiltrerte det mørke nettet – avslørte valdtektstiltalt barnefar",
+   "source": "NRK Trøndelag",
+   "summary": "Kripos gav seg ut for å ha same interesse og fekk mannen i 40-åra til å fortru seg med detaljar om valdtekt av sitt eige barn.",
+   "img": "",
+   "date": "2026-12-15T14:26:01+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -334,16 +315,6 @@
    "summary": "Paal William Craig Botnvik (31) kjente på at han ikke ville leve mer. Nå hjelper han selv andre som har det vanskelig.",
    "img": "",
    "date": "2026-12-15T06:28:37+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "– Eg prøvde å utføre eit overgrep, men klarte ikkje å gjere det",
-   "source": "NRK Trøndelag",
-   "summary": "Ein mann i 40-åra er tiltalt for å ha valdtatt sitt eige barn, samt å ha og produsert overgrepsmateriale av barn og dyr.",
-   "img": "",
-   "date": "2026-12-14T16:03:28+00:00"
   },
   {
    "tag": "Norge",
