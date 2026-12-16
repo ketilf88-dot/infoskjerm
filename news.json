@@ -1,11 +1,20 @@
 {
- "updated": "2026-12-16T06:46:53.436003+00:00",
+ "updated": "2026-12-16T17:40:35.376830+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247"
+  "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "NOTIFICATION OF MAJOR HOLDINGS",
+   "source": "Borr Drilling Limited",
+   "summary": "Please see attachment on www.newsweb.no",
+   "img": "",
+   "date": "2026-12-16T07:09:16.660Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -87,16 +96,6 @@
    "date": "2026-12-15T07:00:09.894Z"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "OTL - Upper Tribunal Ruling ",
-   "source": "Odfjell Technology Ltd",
-   "summary": "We refer to note 14 of our Report for the 3rd Quarter of 2026 which details a challenge by HMRC in the UK, on the historical application of National Insurance Contributions for offshore workers in our subsidiary Odfjell Technology (UK) Limited (OT UK).",
-   "img": "",
-   "date": "2026-12-14T16:53:00.430Z"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -175,6 +174,56 @@
    "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
    "img": "",
    "date": "2026-12-04T20:46:33+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Paratus taps former Edda Wind executive for top job",
+   "source": "Splash247",
+   "summary": "Offshore investment holding company Paratus Energy Services has appointed former Edda Wind executive Marius Rønnevik as interim chief executive amid a strategic review that could lead to the sale of its Brazilian subsea business. Rønnevik takes over immediatel",
+   "img": "https://splash247.com/wp-content/uploads/2024/05/Sapura-Diamante.jpg",
+   "date": "2026-12-16T12:30:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "North Sea platform faces nearly 12 weeks offline after fire",
+   "source": "Splash247",
+   "summary": "Norwegian energy major Equinor has pushed back the expected restart of its Visund oil and gas platform in the North Sea by 25 days as repairs following a November fire take longer than planned. According to Reuters, Equinor now expects production to resume on ",
+   "img": "https://splash247.com/wp-content/uploads/2026/11/Visund-Norsk-Petroleum-Equinor.jpg",
+   "date": "2026-12-16T12:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Bourbon expands offshore fleet with four PSV acquisitions",
+   "source": "Splash247",
+   "summary": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, C",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Eduardo-Rodrigues-Lima-CBO-Wiser.jpg",
+   "date": "2026-12-16T11:30:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "TGS lands North Sea seismic contract for 2027 season",
+   "source": "Splash247",
+   "summary": "Norwegian seismic specialist TGS has secured a new 4D streamer acquisition contract in the North Sea, adding to its offshore survey backlog for the 2027 summer season. The campaign is scheduled to begin in May 2027 and is expected to last approximately 35 days",
+   "img": "https://splash247.com/wp-content/uploads/2026/05/TGS-Ramform-Atlas.jpg",
+   "date": "2026-12-16T11:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Denmark extends life of one of its earliest offshore wind farms",
+   "source": "Splash247",
+   "summary": "Ørsted and its partners have opted to keep Denmark’s Nysted offshore wind farm running for up to another decade beyond its original 25-year lifespan. The Danish developer said Nysted was the world’s first large-scale offshore wind farm to secure such an extens",
+   "img": "https://splash247.com/wp-content/uploads/2021/10/Orsted-offshore-wind.jpg",
+   "date": "2026-12-16T10:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -270,61 +319,61 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "TGS And NAMCOR Launch 3D Seismic Survey In Walvis Basin Offshore Namibia",
-   "source": "Ocean News & Technology",
+   "title": "Seismic acquisition underway to evaluate exploration potential offshore Namibia",
+   "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-12-10T14:12:23+00:00"
+   "date": "2026-12-10T09:16:23+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Infiltrerte det mørke nettet – avslørte valdtektstiltalt barnefar",
+   "title": "– Uten Ragnhild vet jeg ikke hvordan livet mitt hadde vært",
    "source": "NRK Trøndelag",
-   "summary": "Kripos gav seg ut for å ha same interesse og fekk mannen i 40-åra til å fortru seg med detaljar om valdtekt av sitt eige barn.",
+   "summary": "Hun er et forbilde for mange. Nå kan «teatermamma» bli Trøndelags neste hverdagshelt.",
    "img": "",
-   "date": "2026-12-15T14:26:01+00:00"
+   "date": "2026-12-16T12:13:16+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Brøytebil har kjørt inn i personbil og rekkverk",
+   "title": "Ber om fem år fengsel for valdtektstiltalt barnefar: – Han er inspirert av det mørke nettet",
    "source": "NRK Trøndelag",
-   "summary": "To personer er uskadd etter at en brøytebil traff en personbil i Trondheim.",
+   "summary": "Statsadvokaten meiner mannen i 40-åra var inspirert av det mørke nettet då han prøvde å valdta sitt eige barn.",
    "img": "",
-   "date": "2026-12-15T12:46:04+00:00"
+   "date": "2026-12-16T11:19:16+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Krogstad etter drapet på Løkken: – Folk i bygda som vil ta livet av meg",
+   "title": "Vil ha tilfluktsrom ved St. Olavs hospital",
    "source": "NRK Trøndelag",
-   "summary": "Frostating lagmannsrett skal ta stilling til hvilken straff Jørn Andersen skal få for drapet på Marita Løfshus Haugen.",
+   "summary": "Styret i Helse Midt-Norge RHF går inn for å etablere tilfluktsrom og dekningsrom i forbindelse med byggingen av det nye Senter for psykisk helse ved St. Olavs hospital.",
    "img": "",
-   "date": "2026-12-15T10:22:22+00:00"
+   "date": "2026-12-16T10:30:12+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Da alt så mørkt ut, holdt han løftet sitt",
+   "title": "Bil havna i fruktavdeling",
    "source": "NRK Trøndelag",
-   "summary": "Paal William Craig Botnvik (31) kjente på at han ikke ville leve mer. Nå hjelper han selv andre som har det vanskelig.",
+   "summary": "Plutselig sto bilen langt inne i Rema 1000-butikken.",
    "img": "",
-   "date": "2026-12-15T06:28:37+00:00"
+   "date": "2026-12-16T09:35:53+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Slik skal ME behandles",
+   "title": "Skal du ta fillers? Slik finn du ein trygg klinikk",
    "source": "NRK",
-   "summary": "Bjørnar har stort sett levd på åtte kvadratmeter og mest i mørket de siste 25 årene. Enda lenger har leger kranglet om hvordan ME skal behandles. Nå har svaret kommet.",
-   "img": "https://gfx.nrk.no/lS-fIadzupqpkJN2SzUzEQXqhFp1_ecS9AqXiGK_wt_A.jpg",
-   "date": "2026-12-15T06:00:00+00:00"
+   "summary": "Det kan vere vanskeleg å vite korleis du kan finne seriøse klinikkar. Her er nokre råd som kan hjelpe deg med å velje rett.",
+   "img": "https://gfx.nrk.no/LBKLuqGDxy4QHK9_Aa1y8Qs26V_OhG8rBL061_9_7DzQ.jpg",
+   "date": "2026-12-16T11:59:56+00:00"
   },
   {
    "tag": "Norge",
@@ -345,16 +394,6 @@
    "summary": "Det kommer fram av konjunkturtendensene som Statistisk sentralbyrå (SSB) la fram tirsdag morgen. – Med utsikter til lavere prisvekst er rentetoppen trolig nådd. Vi venter likevel ikke det første rentekuttet før høsten 2027, når prisveksten har avtatt en god de",
    "img": "",
    "date": "2026-12-14T07:01:29+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Norske elever leser dårligere: – Det starter i hjemmet",
-   "source": "NRK",
-   "summary": "Det er mye foreldre kan bidra med for å snu trenden, ifølge forskerne: – Trenger ikke å være komplisert.",
-   "img": "https://gfx.nrk.no/KrpdOD_Ov01fXBoZexXBUAqt7oLk9b9FDSpnCWA9thTQ.jpg",
-   "date": "2026-12-14T04:25:01+00:00"
   }
  ]
 }
