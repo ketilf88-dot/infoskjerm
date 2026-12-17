@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-17T16:55:42.747049+00:00",
+ "updated": "2026-12-17T20:52:37.524325+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Subsea7 awarded contract in the UK North Sea",
+   "source": "Subsea 7 S.A.",
+   "summary": "Luxembourg - 17 December 2026 - Subsea 7 S.A. (Oslo Børs: SUBC, ADR: SUBCY) today announced the award of a sizeable1 contract by Ithaca Energy for the Fotla subsea tie?back development in the UK Central North Sea, located approximately 180 kilometres east of …",
+   "img": "",
+   "date": "2026-12-17T19:14:22.545Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -34,16 +44,6 @@
    "summary": "Please see attachment on www.newsweb.no",
    "img": "",
    "date": "2026-12-16T07:09:16.660Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "TGS Awarded 4D Streamer Acquisition Contract in the North Sea ",
-   "source": "TGS ASA",
-   "summary": "OSLO, Norway (16 December, 2026) - TGS, a leading provider of energy data and intelligence, is pleased to announce the award of a 4D streamer acquisition contract for the 2027 Northern Europe summer season.",
-   "img": "",
-   "date": "2026-12-16T06:00:01.769Z"
   },
   {
    "tag": "Oslo Børs",
@@ -84,16 +84,6 @@
    "summary": "Eidesvik Offshore ASA (\"Eidesvik\") has been awarded a contract with Aker BP for the vessel Viking Wind Power. The contract has an expected duration of minimum 30 months with options for extension and is expected to commence in Q2 2027.",
    "img": "",
    "date": "2026-12-15T10:23:18.222Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Disclosure in REACH SUBSEA ASA",
-   "source": "Reach Subsea ASA",
-   "summary": "Please see attachment on www.newsweb.no",
-   "img": "",
-   "date": "2026-12-15T07:37:49.198Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -206,16 +196,6 @@
    "date": "2026-12-17T11:00:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "TP ICAP swoops for IFCHOR Galbraiths in major shipbroking takeover",
-   "source": "Splash247",
-   "summary": "London-listed financial markets group TP ICAP has agreed to acquire global shipbroker IFCHOR Galbraiths, marking another major consolidation move in the international shipbroking sector. The Swiss-headquartered brokerage operates from 26 offices worldwide, cov",
-   "img": "https://splash247.com/wp-content/uploads/2026/04/IFCHOR-Galbraiths.jpg",
-   "date": "2026-12-17T08:10:46+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -246,24 +226,24 @@
    "date": "2026-12-14T17:25:13+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "SLB OneSubsea Awarded Sixth Consecutive Umbilical Contract by ExxonMobil Guyana Limited",
-   "source": "Yahoo Finance",
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "North Sea Ministers Move to Align Offshore Wind Plans Amid Delivery Concerns",
+   "source": "Offshore Engineer Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-15T13:08:00+00:00"
+   "date": "2026-12-11T13:32:35+00:00"
   },
   {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
-   "title": "DeepOcean charters DSV Deep Orca for Asia-Pacific subsea work",
-   "source": "World Oil",
+   "title": "PxGeo Completes Four Sabertooth AUV Projects In 2026 With Expanding Pipeline",
+   "source": "Ocean News & Technology",
    "summary": "",
    "img": "",
-   "date": "2026-12-15T16:20:59+00:00"
+   "date": "2026-12-17T14:46:33+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -321,7 +301,7 @@
    "weight": 1,
    "title": "Voldshendelse i Stjørdal – person skadet med kniv",
    "source": "NRK Trøndelag",
-   "summary": "Bevæpnet politi rykket ut med flere enheter og har fått kontroll på den mistenkte personen.",
+   "summary": "Bevæpnet politi rykket ut med flere enheter etter melding om knivstikking.",
    "img": "",
    "date": "2026-12-17T14:53:35+00:00"
   },
@@ -344,6 +324,16 @@
    "summary": "Politiet har funne bilen, men ikkje føraren.",
    "img": "",
    "date": "2026-12-17T05:39:03+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Vestre-kritikk: – Tal han har snikra saman sjølv",
+   "source": "NRK",
+   "summary": "Helseministeren la fram at det ville koste 10–15 milliardar å skrote den omstridde Helseplattforma. – Tal tatt frå lause lufta, hevdar MDG og FRP.",
+   "img": "https://gfx.nrk.no/WO3rtD5k8vbK0WejVbeLegL4L9pWw0c3UKSqhq3bJuHA.jpg",
+   "date": "2026-12-17T18:17:48+00:00"
   },
   {
    "tag": "Norge",
@@ -374,16 +364,6 @@
    "summary": "Etter å ha ete store mengder feit mat vakna Gøran Karlsen med kraftige brystsmerter og blei lagd inn på sjukehus.",
    "img": "https://gfx.nrk.no/dMtwubJVtkAgINB5o1rAmgDkZJrwAd6CHJFle3Qc-yqA.jpg",
    "date": "2026-12-17T12:14:26+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "TikTok ilagt milliardbot av EU",
-   "source": "NRK",
-   "summary": "EU-kommisjonen ilegger TikTok en bot på 1,91 milliarder euro, om lag 20 milliarder kroner, for brudd på forordningen om digitale tjenester (Digital Services Act – DSA). TikTok får boten fordi EU mener selskapet ikke har tatt hensyn til de skadelige virkningene",
-   "img": "",
-   "date": "2026-12-17T11:01:00+00:00"
   }
  ]
 }
