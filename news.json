@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-16T23:34:35.436621+00:00",
+ "updated": "2026-12-17T03:31:55.160269+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy",
-  "Splash247",
-  "Subsea Norden",
   "Subsea Afrika"
  ],
  "items": [
@@ -177,6 +175,106 @@
    "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
    "img": "",
    "date": "2026-12-04T20:46:33+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Paratus taps former Edda Wind executive for top job",
+   "source": "Splash247",
+   "summary": "Offshore investment holding company Paratus Energy Services has appointed former Edda Wind executive Marius Rønnevik as interim chief executive amid a strategic review that could lead to the sale of its Brazilian subsea business. Rønnevik takes over immediatel",
+   "img": "https://splash247.com/wp-content/uploads/2024/05/Sapura-Diamante.jpg",
+   "date": "2026-12-16T12:30:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "North Sea platform faces nearly 12 weeks offline after fire",
+   "source": "Splash247",
+   "summary": "Norwegian energy major Equinor has pushed back the expected restart of its Visund oil and gas platform in the North Sea by 25 days as repairs following a November fire take longer than planned. According to Reuters, Equinor now expects production to resume on ",
+   "img": "https://splash247.com/wp-content/uploads/2026/11/Visund-Norsk-Petroleum-Equinor.jpg",
+   "date": "2026-12-16T12:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Bourbon expands offshore fleet with four PSV acquisitions",
+   "source": "Splash247",
+   "summary": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, C",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Eduardo-Rodrigues-Lima-CBO-Wiser.jpg",
+   "date": "2026-12-16T11:30:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "TGS lands North Sea seismic contract for 2027 season",
+   "source": "Splash247",
+   "summary": "Norwegian seismic specialist TGS has secured a new 4D streamer acquisition contract in the North Sea, adding to its offshore survey backlog for the 2027 summer season. The campaign is scheduled to begin in May 2027 and is expected to last approximately 35 days",
+   "img": "https://splash247.com/wp-content/uploads/2026/05/TGS-Ramform-Atlas.jpg",
+   "date": "2026-12-16T11:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Denmark extends life of one of its earliest offshore wind farms",
+   "source": "Splash247",
+   "summary": "Ørsted and its partners have opted to keep Denmark’s Nysted offshore wind farm running for up to another decade beyond its original 25-year lifespan. The Danish developer said Nysted was the world’s first large-scale offshore wind farm to secure such an extens",
+   "img": "https://splash247.com/wp-content/uploads/2021/10/Orsted-offshore-wind.jpg",
+   "date": "2026-12-16T10:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
+   "source": "EnergyNow.com",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-11T22:55:57+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Equinor gets clearance for North Sea exploration drilling ops",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-10T14:21:11+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Tenaz starts up stimulated North Sea K17-FA sidetrack well",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-14T17:25:13+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "SLB OneSubsea Awarded Sixth Consecutive Umbilical Contract by ExxonMobil Guyana Limited",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-15T13:08:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "The future NCS needs more than new wells",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-10T08:23:02+00:00"
   },
   {
    "tag": "Trøndelag",
