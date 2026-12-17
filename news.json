@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-17T03:31:55.160269+00:00",
+ "updated": "2026-12-17T10:31:13.908581+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Subsea Afrika"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -180,51 +179,11 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Paratus taps former Edda Wind executive for top job",
+   "title": "TP ICAP swoops for IFCHOR Galbraiths in major shipbroking takeover",
    "source": "Splash247",
-   "summary": "Offshore investment holding company Paratus Energy Services has appointed former Edda Wind executive Marius Rønnevik as interim chief executive amid a strategic review that could lead to the sale of its Brazilian subsea business. Rønnevik takes over immediatel",
-   "img": "https://splash247.com/wp-content/uploads/2024/05/Sapura-Diamante.jpg",
-   "date": "2026-12-16T12:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "North Sea platform faces nearly 12 weeks offline after fire",
-   "source": "Splash247",
-   "summary": "Norwegian energy major Equinor has pushed back the expected restart of its Visund oil and gas platform in the North Sea by 25 days as repairs following a November fire take longer than planned. According to Reuters, Equinor now expects production to resume on ",
-   "img": "https://splash247.com/wp-content/uploads/2026/11/Visund-Norsk-Petroleum-Equinor.jpg",
-   "date": "2026-12-16T12:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Bourbon expands offshore fleet with four PSV acquisitions",
-   "source": "Splash247",
-   "summary": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, C",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Eduardo-Rodrigues-Lima-CBO-Wiser.jpg",
-   "date": "2026-12-16T11:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "TGS lands North Sea seismic contract for 2027 season",
-   "source": "Splash247",
-   "summary": "Norwegian seismic specialist TGS has secured a new 4D streamer acquisition contract in the North Sea, adding to its offshore survey backlog for the 2027 summer season. The campaign is scheduled to begin in May 2027 and is expected to last approximately 35 days",
-   "img": "https://splash247.com/wp-content/uploads/2026/05/TGS-Ramform-Atlas.jpg",
-   "date": "2026-12-16T11:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Denmark extends life of one of its earliest offshore wind farms",
-   "source": "Splash247",
-   "summary": "Ørsted and its partners have opted to keep Denmark’s Nysted offshore wind farm running for up to another decade beyond its original 25-year lifespan. The Danish developer said Nysted was the world’s first large-scale offshore wind farm to secure such an extens",
-   "img": "https://splash247.com/wp-content/uploads/2021/10/Orsted-offshore-wind.jpg",
-   "date": "2026-12-16T10:00:00+00:00"
+   "summary": "London-listed financial markets group TP ICAP has agreed to acquire global shipbroker IFCHOR Galbraiths, marking another major consolidation move in the international shipbroking sector. The Swiss-headquartered brokerage operates from 26 offices worldwide, cov",
+   "img": "https://splash247.com/wp-content/uploads/2026/04/IFCHOR-Galbraiths.jpg",
+   "date": "2026-12-17T08:10:46+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -257,6 +216,16 @@
    "date": "2026-12-14T17:25:13+00:00"
   },
   {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "North Sea Ministers Move to Align Offshore Wind Plans Amid Delivery Concerns",
+   "source": "Offshore Engineer Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-11T13:32:35+00:00"
+  },
+  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -267,14 +236,74 @@
    "date": "2026-12-15T13:08:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "The future NCS needs more than new wells",
-   "source": "World Oil",
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "25 students complete Subsea Engineering Program in Namibia",
+   "source": "TechnipFMC plc",
    "summary": "",
    "img": "",
-   "date": "2026-12-10T08:23:02+00:00"
+   "date": "2026-12-15T15:28:36+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Can Africa secure its growing offshore energy economy?",
+   "source": "ISS Africa",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-14T11:50:41+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
+   "source": "Submarine Networks",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T05:43:48+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "TotalEnergies advances Mopane drilling as exploration expands offshore Namibia",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-16T21:16:58+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Mauritius Telecom and Emtel team up on Google-linked Africa-Asia subsea cable",
+   "source": "W.Media",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-14T12:09:00+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Han er en propell som hjelper Ukraina og fattige i Norge",
+   "source": "NRK Trøndelag",
+   "summary": "Finnes det et hjelpetiltak, er det ganske sannsynlig at Stein Rune Hals har vært involvert i det.",
+   "img": "",
+   "date": "2026-12-17T07:06:08+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Stakk frå trafikkontroll i Trondheim: – Blei ei kort forfølging",
+   "source": "NRK Trøndelag",
+   "summary": "Politiet har funne bilen, men ikkje føraren.",
+   "img": "",
+   "date": "2026-12-17T05:39:03+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -295,26 +324,6 @@
    "summary": "Hun er et forbilde for mange. Nå kan «teatermamma» bli Trøndelags neste hverdagshelt.",
    "img": "",
    "date": "2026-12-16T12:13:16+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Ber om fem år fengsel for valdtektstiltalt barnefar: – Han er inspirert av det mørke nettet",
-   "source": "NRK Trøndelag",
-   "summary": "Statsadvokaten meiner mannen i 40-åra var inspirert av det mørke nettet då han prøvde å valdta sitt eige barn.",
-   "img": "",
-   "date": "2026-12-16T11:19:16+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Vil ha tilfluktsrom ved St. Olavs hospital",
-   "source": "NRK Trøndelag",
-   "summary": "Styret i Helse Midt-Norge RHF går inn for å etablere tilfluktsrom og dekningsrom i forbindelse med byggingen av det nye Senter for psykisk helse ved St. Olavs hospital.",
-   "img": "",
-   "date": "2026-12-16T10:30:12+00:00"
   },
   {
    "tag": "Norge",
