@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-18T16:51:41.702322+00:00",
+ "updated": "2026-12-18T20:54:15.715802+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247",
+  "Subsea Norden",
+  "Subsea Afrika",
+  "NRK Trøndelag",
+  "NRK"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "NOL: Final result of the Subsequent Offering",
+   "source": "Northern Ocean Ltd.",
+   "summary": "THIS ANNOUNCEMENT IS NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, DIRECTLY OR INDIRECTLY, IN CANADA, JAPAN, HONG KONG, SOUTH AFRICA, AUSTRALIA, NEW ZEALAND, THE UNITED STATES, OR ANY OTHER JURISDICTION IN WHICH SUCH RELEASE, PUBLICATION OR DISTRIBUTION WOULD …",
+   "img": "",
+   "date": "2026-12-18T18:14:16.620Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -86,16 +101,6 @@
    "date": "2026-12-15T15:46:53.631Z"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "EIOF - Contract award for Viking Wind Power",
-   "source": "Eidesvik Offshore ASA",
-   "summary": "Eidesvik Offshore ASA (\"Eidesvik\") has been awarded a contract with Aker BP for the vessel Viking Wind Power. The contract has an expected duration of minimum 30 months with options for extension and is expected to commence in Q2 2027.",
-   "img": "",
-   "date": "2026-12-15T10:23:18.222Z"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -174,246 +179,6 @@
    "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
    "img": "",
    "date": "2026-12-04T20:46:33+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Avenir LNG returns to China for bunker newbuild brace",
-   "source": "Splash247",
-   "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong",
-   "img": "https://splash247.com/wp-content/uploads/2023/09/Avenir-Aspiration-and-Avenir-Ascension-Avenir-LNG.jpg",
-   "date": "2026-12-18T09:54:16+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
-   "source": "Splash247",
-   "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to dev",
-   "img": "https://splash247.com/wp-content/uploads/2021/07/Bay-state-wind-Orsted.jpg",
-   "date": "2026-12-18T09:40:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "PTTEP targets 2028 start for first of five Malaysian gas fields",
-   "source": "Splash247",
-   "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, wi",
-   "img": "https://splash247.com/wp-content/uploads/2021/08/PTTEP.jpg",
-   "date": "2026-12-18T09:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Vår Energi keeps COSL semisub busy into 2028",
-   "source": "Splash247",
-   "summary": "Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator’s third option extends the rig’s firm employment into the second quarter of 2028. Three furt",
-   "img": "https://splash247.com/wp-content/uploads/2021/09/cosl-prospector.jpg",
-   "date": "2026-12-18T09:25:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "DOF adds subsea installation job to 2027 backlog",
-   "source": "Splash247",
-   "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Kjell-Randa-Skandi-Installer-DOF.jpg",
-   "date": "2026-12-18T09:20:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Chinese railway engineering giant lands four-ship offshore order",
-   "source": "Splash247",
-   "summary": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in ",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/MPSV-sunset.jpg",
-   "date": "2026-12-18T09:15:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
-   "source": "EnergyNow.com",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-11T22:55:57+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T03:52:12+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T14:36:11+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "All systems go for Equinor’s drilling ops in North Sea",
-   "source": "Offshore Energy",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-15T11:01:18+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea 7 lines up 2028 campaign for North Sea oil and gas project",
-   "source": "Splash247",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T07:21:17+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Orange Boosts Pan-West African Djoliba Network Sixfold to 2.4 Tbit/s for Subsea Cable Resilience",
-   "source": "Submarine Networks",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T04:56:41+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Can Africa secure its growing offshore energy economy?",
-   "source": "ISS Africa",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-14T11:50:41+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "TotalEnergies extends Shearwater's stay in Angola",
-   "source": "Offshore Energy",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T10:02:19+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "TotalEnergies advances Mopane drilling as exploration expands offshore Namibia",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-16T21:16:58+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Mauritius Telecom and Emtel team up on Google-linked Africa-Asia subsea cable",
-   "source": "W.Media",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-14T12:09:00+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Barnehagestreiken fortsetter: – Det er utfordrende",
-   "source": "NRK Trøndelag",
-   "summary": "Den pågående barnehagestreiken er langt fra over. Nå risikerer småbarnsforeldre å komme til stengte dører etter nyttår.",
-   "img": "",
-   "date": "2026-12-18T16:19:59+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Har sendt ut permitteringsvarsel til alle tilsette ved travbane",
-   "source": "NRK Trøndelag",
-   "summary": "Alle tilsette ved Varig Orkla arena har fått varsel om at dei blir permittert på grunn av ei usemje mellom Midt-Norge travforbund og Det Norske Travselskap.",
-   "img": "",
-   "date": "2026-12-18T14:32:00+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Dømt til fengsel for å ha kjørt i 218 km/t på Dovrefjell",
-   "source": "NRK Trøndelag",
-   "summary": "Motorsyklisten møtte ikke i retten, men er nå dømt for uaktsom kjøring. Mannen vil anke dommen.",
-   "img": "",
-   "date": "2026-12-18T12:36:12+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Politiet etter brannen i Trondheim Spektrum: Fleire hypotesar er svekka",
-   "source": "NRK Trøndelag",
-   "summary": "Politiet kan framleis ikkje slå fast kva årsaka til brannen er.",
-   "img": "",
-   "date": "2026-12-18T09:23:59+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Drapssiktet lagde bråk i moské: – Folk ble redde og ville komme seg ut",
-   "source": "NRK",
-   "summary": "Dager før Leif Tore Haukås ble meldt savnet, skal den drapssiktede ha oppført seg truende i en moské i Haugesund.",
-   "img": "",
-   "date": "2026-12-18T15:39:36+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Mette-Marit krevde innhold i vaktjournaler slettet",
-   "source": "NRK",
-   "summary": "Oslo-politiet mente at det ikke var grunn til å slette registreringer av kongefamiliens bevegelser. Da kalte Slottet inn til et nytt møte med politimesteren.",
-   "img": "",
-   "date": "2026-12-18T14:56:55+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "NRK fjernar første sesong av «Familien Nerdrum»",
-   "source": "NRK",
-   "summary": "Sesong ein av reality-serien om familien Nerdrum er fjerna frå NRK TV. Den andre sesongen av serien er utsett.",
-   "img": "",
-   "date": "2026-12-18T14:16:01+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ber om fem års fengsel for nordmann i Russland: – Gufs fra en annen tid",
-   "source": "NRK",
-   "summary": "Mannen ble pågrepet med ulovlig ammunisjon. Nå risikerer forretningsmannen fra Øst-Finnmark mange år i russisk fengsel.",
-   "img": "",
-   "date": "2026-12-18T13:30:52+00:00"
   }
  ]
 }
