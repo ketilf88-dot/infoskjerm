@@ -1,13 +1,8 @@
 {
- "updated": "2026-12-18T20:54:15.715802+00:00",
+ "updated": "2026-12-18T23:59:58.309868+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247",
-  "Subsea Norden",
-  "Subsea Afrika",
-  "NRK Trøndelag",
-  "NRK"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -179,6 +174,246 @@
    "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
    "img": "",
    "date": "2026-12-04T20:46:33+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Avenir LNG returns to China for bunker newbuild brace",
+   "source": "Splash247",
+   "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong",
+   "img": "https://splash247.com/wp-content/uploads/2023/09/Avenir-Aspiration-and-Avenir-Ascension-Avenir-LNG.jpg",
+   "date": "2026-12-18T09:54:16+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
+   "source": "Splash247",
+   "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to dev",
+   "img": "https://splash247.com/wp-content/uploads/2021/07/Bay-state-wind-Orsted.jpg",
+   "date": "2026-12-18T09:40:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "PTTEP targets 2028 start for first of five Malaysian gas fields",
+   "source": "Splash247",
+   "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, wi",
+   "img": "https://splash247.com/wp-content/uploads/2021/08/PTTEP.jpg",
+   "date": "2026-12-18T09:30:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Vår Energi keeps COSL semisub busy into 2028",
+   "source": "Splash247",
+   "summary": "Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator’s third option extends the rig’s firm employment into the second quarter of 2028. Three furt",
+   "img": "https://splash247.com/wp-content/uploads/2021/09/cosl-prospector.jpg",
+   "date": "2026-12-18T09:25:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "DOF adds subsea installation job to 2027 backlog",
+   "source": "Splash247",
+   "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Kjell-Randa-Skandi-Installer-DOF.jpg",
+   "date": "2026-12-18T09:20:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Chinese railway engineering giant lands four-ship offshore order",
+   "source": "Splash247",
+   "summary": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in ",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/MPSV-sunset.jpg",
+   "date": "2026-12-18T09:15:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T03:52:12+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "source": "AP News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T14:09:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Subsea 7 lines up 2028 campaign for North Sea oil and gas project",
+   "source": "Splash247",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T07:21:17+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "All systems go for Equinor’s drilling ops in North Sea",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-15T11:01:18+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Six in a Row for OneSubsea in ExxonMobil's Guyana Offshore Developments",
+   "source": "Marine Technology News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-15T14:25:57+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "25 students complete Subsea Engineering Program in Namibia",
+   "source": "TechnipFMC plc",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-15T15:28:36+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
+   "source": "Submarine Networks",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T05:43:48+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Can Africa secure its growing offshore energy economy?",
+   "source": "ISS Africa",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-14T11:50:41+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "TGS launches major 3D seismic survey offshore Namibia as Atlantic exploration advances",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-12T00:05:51+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater wins additional 4D seismic work for TotalEnergies offshore Angola",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T22:46:04+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Nå kan du stemme fram Årets trønder 2026",
+   "source": "NRK Trøndelag",
+   "summary": "En rockeveteran, en kunstner, to Frosta-varslere, en dirigent og en olympisk mester. Dette er kandidatene til tittelen Årets trønder 2026.",
+   "img": "",
+   "date": "2026-12-18T18:35:05+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Brann i bustadhus i Oppdal: Har funne død hund i huset",
+   "source": "NRK Trøndelag",
+   "summary": "Brannvesenet melder fredag kveld at dei begynner å få kontroll på brannen i eit bustadhus i Oppdal. Hunden i huset er funnen død.",
+   "img": "",
+   "date": "2026-12-18T18:01:30+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Flere har snudd i 110-sonen – nå settes det inn ekstra tiltak",
+   "source": "NRK Trøndelag",
+   "summary": "14 har kjørt i feil kjøreretning på ny E6-strekning. I natt blir det satt inn tiltak.",
+   "img": "",
+   "date": "2026-12-18T17:10:17+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Barnehagestreiken fortsetter: – Det er utfordrende",
+   "source": "NRK Trøndelag",
+   "summary": "Den pågående barnehagestreiken er langt fra over. Nå risikerer småbarnsforeldre å komme til stengte dører etter nyttår.",
+   "img": "",
+   "date": "2026-12-18T16:19:59+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Luigi Mangione dømt til over 35 års fengsel",
+   "source": "NRK",
+   "summary": "Mangione er dømt for personforfølgelse av en toppleder i helseforsikringsbransjen i New York i 2024.",
+   "img": "",
+   "date": "2026-12-18T22:17:25+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Filmet da lastebil med 300 griser veltet: – Det kom noen stygge ord",
+   "source": "NRK",
+   "summary": "– Her kommer det til å skje noe, tenkte lastebilsjåføren, og tok opp telefonen. Sekunder senere veltet lastebilen med 300 slaktede griser rett foran øynene hans.",
+   "img": "",
+   "date": "2026-12-18T17:26:41+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Nora Mørk med klar melding etter semifinaledramaet: – Vi er ikke maskiner",
+   "source": "NRK",
+   "summary": "Nora Mørk synes det er enormt tungt å ikke innfri forventningene i EM, men minner om at Norge ikke bare kan spasere til gull.",
+   "img": "",
+   "date": "2026-12-18T21:23:58+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Alvorleg trafikkulykke i Ålesund - knuste bildelar ligg strødd i vegen",
+   "source": "NRK",
+   "summary": "Politiet kallar ut teknikarar og ulykkesgruppa i Vegvesenet etter ei alvorleg bilulykke. E39 blir stengd i fleire timar.",
+   "img": "",
+   "date": "2026-12-18T20:24:10+00:00"
   }
  ]
 }
