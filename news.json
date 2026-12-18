@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:15:38.139869+00:00",
+ "updated": "2026-12-18T16:51:41.702322+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -259,6 +259,16 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T14:36:11+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
    "title": "All systems go for Equinor’s drilling ops in North Sea",
    "source": "Offshore Energy",
    "summary": "",
@@ -276,24 +286,14 @@
    "date": "2026-12-18T07:21:17+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "PxGeo Completes Four Sabertooth AUV Projects In 2026 With Expanding Pipeline",
-   "source": "Ocean News & Technology",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T14:46:33+00:00"
-  },
-  {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
+   "title": "Orange Boosts Pan-West African Djoliba Network Sixfold to 2.4 Tbit/s for Subsea Cable Resilience",
    "source": "Submarine Networks",
    "summary": "",
    "img": "",
-   "date": "2026-12-17T05:43:48+00:00"
+   "date": "2026-12-17T04:56:41+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -339,71 +339,81 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Politiet etter brannen i Trondheim Spektrum: Fleire teoriar er svekka",
+   "title": "Barnehagestreiken fortsetter: – Det er utfordrende",
+   "source": "NRK Trøndelag",
+   "summary": "Den pågående barnehagestreiken er langt fra over. Nå risikerer småbarnsforeldre å komme til stengte dører etter nyttår.",
+   "img": "",
+   "date": "2026-12-18T16:19:59+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Har sendt ut permitteringsvarsel til alle tilsette ved travbane",
+   "source": "NRK Trøndelag",
+   "summary": "Alle tilsette ved Varig Orkla arena har fått varsel om at dei blir permittert på grunn av ei usemje mellom Midt-Norge travforbund og Det Norske Travselskap.",
+   "img": "",
+   "date": "2026-12-18T14:32:00+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Dømt til fengsel for å ha kjørt i 218 km/t på Dovrefjell",
+   "source": "NRK Trøndelag",
+   "summary": "Motorsyklisten møtte ikke i retten, men er nå dømt for uaktsom kjøring. Mannen vil anke dommen.",
+   "img": "",
+   "date": "2026-12-18T12:36:12+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Politiet etter brannen i Trondheim Spektrum: Fleire hypotesar er svekka",
    "source": "NRK Trøndelag",
    "summary": "Politiet kan framleis ikkje slå fast kva årsaka til brannen er.",
    "img": "",
    "date": "2026-12-18T09:23:59+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "– Min åpenhet skal alltid være gratis",
-   "source": "NRK Trøndelag",
-   "summary": "Lotte Hoel (40) har gjort sine egne vonde erfaringer til en stemme for tusenvis.",
+   "title": "Drapssiktet lagde bråk i moské: – Folk ble redde og ville komme seg ut",
+   "source": "NRK",
+   "summary": "Dager før Leif Tore Haukås ble meldt savnet, skal den drapssiktede ha oppført seg truende i en moské i Haugesund.",
    "img": "",
-   "date": "2026-12-18T06:58:45+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Historisk dom: Sjukepleiar får erstatning etter covid-vaksine",
-   "source": "NRK Trøndelag",
-   "summary": "Borgarting lagmannsrett slår fast at staten er erstatningspliktig etter at ei kvinna i 20-åra fekk ME.",
-   "img": "",
-   "date": "2026-12-17T16:45:12+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Voldshendelse i Stjørdal – person skadet med kniv",
-   "source": "NRK Trøndelag",
-   "summary": "Bevæpnet politi rykket ut med flere enheter etter melding om knivstikking.",
-   "img": "",
-   "date": "2026-12-17T14:53:35+00:00"
+   "date": "2026-12-18T15:39:36+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kriminelt nettverk avslørt i Oslo: – 14 personer tiltalt under «mafiaparagrafen»",
+   "title": "Mette-Marit krevde innhold i vaktjournaler slettet",
    "source": "NRK",
-   "summary": "Nettverket har drevet med narkotikakriminalitet, med tilhørende økonomisk kriminalitet og vold, mener politiet.",
+   "summary": "Oslo-politiet mente at det ikke var grunn til å slette registreringer av kongefamiliens bevegelser. Da kalte Slottet inn til et nytt møte med politimesteren.",
    "img": "",
-   "date": "2026-12-18T10:34:16+00:00"
+   "date": "2026-12-18T14:56:55+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Cassandra ville bli fin til 30-årsdagen",
+   "title": "NRK fjernar første sesong av «Familien Nerdrum»",
    "source": "NRK",
-   "summary": "­",
-   "img": "https://gfx.nrk.no/inNnedNjU9UEmj6IgHcZCwDFaPZl4Fgg7MVWbPAoJIpw.jpg",
-   "date": "2026-12-18T09:36:00+00:00"
+   "summary": "Sesong ein av reality-serien om familien Nerdrum er fjerna frå NRK TV. Den andre sesongen av serien er utsett.",
+   "img": "",
+   "date": "2026-12-18T14:16:01+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Granskingen klar: Halvparten av sjøfolkene sier de ikke fikk vite om helserisiko",
+   "title": "Ber om fem års fengsel for nordmann i Russland: – Gufs fra en annen tid",
    "source": "NRK",
-   "summary": "En av fem sjøfolk forteller at de manglet vernemasker da de jobbet midt i oljesølet. Det viser Sjøfartsdirektoratets gransking av arbeidsforholdene til norske sjøfolk som bidro under Deepwater Horizon-katastrofen i 2010.",
-   "img": "https://gfx.nrk.no/Ohl3CNAasIJAI26bWiEtRgtA53Dpvi0eC2rRqPrssMfg.jpg",
-   "date": "2026-12-18T09:14:00+00:00"
+   "summary": "Mannen ble pågrepet med ulovlig ammunisjon. Nå risikerer forretningsmannen fra Øst-Finnmark mange år i russisk fengsel.",
+   "img": "",
+   "date": "2026-12-18T13:30:52+00:00"
   }
  ]
 }
