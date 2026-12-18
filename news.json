@@ -1,9 +1,11 @@
 {
- "updated": "2026-12-18T00:00:57.011241+00:00",
+ "updated": "2026-12-18T05:11:57.628971+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy",
-  "Splash247"
+  "Splash247",
+  "NRK Trøndelag",
+  "NRK"
  ],
  "items": [
   {
@@ -180,11 +182,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Subsea 7 S.A. (SUBC) Wins $50M–$150M North Sea Contract",
-   "source": "TradingView",
+   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
+   "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-17T19:14:00+00:00"
+   "date": "2026-12-18T03:53:18+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -197,16 +199,6 @@
    "date": "2026-12-15T11:01:18+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Tenaz starts up stimulated North Sea K17-FA sidetrack well",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-14T17:25:13+00:00"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -215,6 +207,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-17T14:46:33+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "DeepOcean charters DSV Deep Orca for Asia-Pacific subsea work",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-15T16:20:59+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -265,86 +267,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-16T21:16:58+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Historisk dom: Sjukepleiar får erstatning etter covid-vaksine",
-   "source": "NRK Trøndelag",
-   "summary": "Borgarting lagmannsrett slår fast at staten er erstatningspliktig etter at ei kvinna i 20-åra fekk ME.",
-   "img": "",
-   "date": "2026-12-17T16:45:12+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Voldshendelse i Stjørdal – person skadet med kniv",
-   "source": "NRK Trøndelag",
-   "summary": "Bevæpnet politi rykket ut med flere enheter etter melding om knivstikking.",
-   "img": "",
-   "date": "2026-12-17T14:53:35+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Han er en propell som hjelper Ukraina og fattige i Norge",
-   "source": "NRK Trøndelag",
-   "summary": "Finnes det et hjelpetiltak, er det ganske sannsynlig at Stein Rune Hals har vært involvert i det.",
-   "img": "",
-   "date": "2026-12-17T07:06:08+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Stakk frå trafikkontroll i Trondheim: – Blei ei kort forfølging",
-   "source": "NRK Trøndelag",
-   "summary": "Politiet har funne bilen, men ikkje føraren.",
-   "img": "",
-   "date": "2026-12-17T05:39:03+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Vestre-kritikk: – Tal han har snikra saman sjølv",
-   "source": "NRK",
-   "summary": "Helseministeren la fram at det ville koste 10–15 milliardar å skrote den omstridde Helseplattforma. – Tal tatt frå lause lufta, hevdar MDG og FRP.",
-   "img": "https://gfx.nrk.no/WO3rtD5k8vbK0WejVbeLegL4L9pWw0c3UKSqhq3bJuHA.jpg",
-   "date": "2026-12-17T18:17:48+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ber om to års fengsel for forfatter tiltalt for voldtekt",
-   "source": "NRK",
-   "summary": "Aktor ber om at forfatteren dømmes til to års fengsel, der ett år er betinget. Mannen er tiltalt for å ha gjennomført et samleie med sin ekskjæreste til tross for at hun gjorde motstand. Voldtekten skjedde ifølge tiltalen for flere år siden. Kvinnen skal ha ro",
-   "img": "",
-   "date": "2026-12-17T15:27:27+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ni personer involvert i kjedekollisjon på E18",
-   "source": "NRK",
-   "summary": "Totalt ni personer var involvert i en kjedekollisjon på E18 torsdag ettermiddag. To personer er sendt til sykehus.",
-   "img": "https://gfx.nrk.no/Xsqofu-ogvfUDwpZvsusyQ6XvpipA3Cv1uQr_leoj1Fw.jpg",
-   "date": "2026-12-17T13:45:24+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Åt for mykje ribbe – hamna på sjukehus med «feittsjokk»",
-   "source": "NRK",
-   "summary": "Etter å ha ete store mengder feit mat vakna Gøran Karlsen med kraftige brystsmerter og blei lagd inn på sjukehus.",
-   "img": "https://gfx.nrk.no/dMtwubJVtkAgINB5o1rAmgDkZJrwAd6CHJFle3Qc-yqA.jpg",
-   "date": "2026-12-17T12:14:26+00:00"
   }
  ]
 }
