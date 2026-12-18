@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-17T20:52:37.524325+00:00",
+ "updated": "2026-12-18T00:00:57.011241+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -166,36 +167,6 @@
    "date": "2026-12-04T20:46:33+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 2,
-   "title": "Shearwater adds more time to TotalEnergies seismic campaign off Angola",
-   "source": "Splash247",
-   "summary": "Norwegian seismic specialist Shearwater has secured additional work from TotalEnergies offshore Angola, extending its previously announced 4D seismic acquisition campaign by approximately two months. The latest award covers two surveys in Block 32, which the s",
-   "img": "https://splash247.com/wp-content/uploads/2023/05/Amazon-Conqueror.jpg",
-   "date": "2026-12-17T14:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Noble jackup lined up for North Sea CO2 well",
-   "source": "Splash247",
-   "summary": "Noble Corporation’s Noble Intrepid jackup is in line for up to 76 days of drilling and testing at the Northern Endurance Partnership’s carbon storage project in the UK sector of the southern North Sea. An environmental screening decision issued on December 16 ",
-   "img": "https://splash247.com/wp-content/uploads/2023/12/Noble-Intrepid.jpg",
-   "date": "2026-12-17T13:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Shell taps Halliburton for Malaysian deepwater expansion",
-   "source": "Splash247",
-   "summary": "US oilfield services giant Halliburton has landed a multi-year contract from Shell for the third phase of the Malikai deepwater development offshore Malaysia. Sabah Shell Petroleum has picked Halliburton to supply well completion systems and sand control equip",
-   "img": "https://splash247.com/wp-content/uploads/2024/04/Halliburton.jpg",
-   "date": "2026-12-17T11:00:00+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -204,6 +175,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-11T22:55:57+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Subsea 7 S.A. (SUBC) Wins $50M–$150M North Sea Contract",
+   "source": "TradingView",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T19:14:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -224,16 +205,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-14T17:25:13+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "North Sea Ministers Move to Align Offshore Wind Plans Amid Delivery Concerns",
-   "source": "Offshore Engineer Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-11T13:32:35+00:00"
   },
   {
    "tag": "Offshore · Globalt",
@@ -274,6 +245,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-14T11:50:41+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "TotalEnergies extends Shearwater's stay in Angola",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T10:02:19+00:00"
   },
   {
    "tag": "Offshore · Afrika",
