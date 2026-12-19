@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-19T15:28:12.725341+00:00",
+ "updated": "2026-12-19T19:14:09.247597+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -176,66 +177,6 @@
    "date": "2026-12-04T20:46:33+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Avenir LNG returns to China for bunker newbuild brace",
-   "source": "Splash247",
-   "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong",
-   "img": "https://splash247.com/wp-content/uploads/2023/09/Avenir-Aspiration-and-Avenir-Ascension-Avenir-LNG.jpg",
-   "date": "2026-12-18T09:54:16+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
-   "source": "Splash247",
-   "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to dev",
-   "img": "https://splash247.com/wp-content/uploads/2021/07/Bay-state-wind-Orsted.jpg",
-   "date": "2026-12-18T09:40:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "PTTEP targets 2028 start for first of five Malaysian gas fields",
-   "source": "Splash247",
-   "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, wi",
-   "img": "https://splash247.com/wp-content/uploads/2021/08/PTTEP.jpg",
-   "date": "2026-12-18T09:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Vår Energi keeps COSL semisub busy into 2028",
-   "source": "Splash247",
-   "summary": "Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator’s third option extends the rig’s firm employment into the second quarter of 2028. Three furt",
-   "img": "https://splash247.com/wp-content/uploads/2021/09/cosl-prospector.jpg",
-   "date": "2026-12-18T09:25:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "DOF adds subsea installation job to 2027 backlog",
-   "source": "Splash247",
-   "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Kjell-Randa-Skandi-Installer-DOF.jpg",
-   "date": "2026-12-18T09:20:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Chinese railway engineering giant lands four-ship offshore order",
-   "source": "Splash247",
-   "summary": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in ",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/MPSV-sunset.jpg",
-   "date": "2026-12-18T09:15:00+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -379,41 +320,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "– Diplomatisk risikosport",
+   "title": "Gasslekkasje i Larvik - evakuerte beboere",
    "source": "NRK",
-   "summary": "Amatørmessig. Svært uheldig. Det mener en forsker og en diplomat om at USAs president sender ut svigersønnen og golfkameraten sin for å håndtere noen av de store og brennbare konfliktene i verden.",
+   "summary": "Nødetatene har rykket ut etter melding om en propanlekkasje på en privat adresse i Larvik.",
    "img": "",
-   "date": "2026-12-19T13:50:22+00:00"
+   "date": "2026-12-19T18:45:40+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Politiet: – Svært glatt på veiene",
+   "title": "Domfelt har blitt ståande fast i kommunal bustadkø: – Det er jo heilt håplaust",
    "source": "NRK",
-   "summary": "Lørdag formiddag melder politiet om flere utforkjøringer og ulykker på Sør- og Østlandet. Nå ber de folk beregne ekstra tid på julehandelen.",
+   "summary": "Den domfelte mannen har venta på kommunal bustad i fire år, og no meiner advokaten at han har blitt ein kasteball i systemet.",
    "img": "",
-   "date": "2026-12-19T12:11:25+00:00"
+   "date": "2026-12-19T18:40:03+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Håndballjentene slår tilbake: – Arrogant og historieløst",
+   "title": "Kunstner Odd Nerdrum (82) siktet for overgrep",
    "source": "NRK",
-   "summary": "Det ble ingen ny finale på de norske håndballjentene. Flere mener at forventningene har vært for høye.",
+   "summary": "Forsvarer reagerer på at pressen identifiserer Nerdrum. Fornærmede har forklart at hun ble utsatt for hyppige overgrep over en periode på flere år, får NRK opplyst.",
    "img": "",
-   "date": "2026-12-19T11:49:12+00:00"
+   "date": "2026-12-19T17:33:27+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Stor hjelpeaksjon i Sherpatrappa: – Det verste eg har opplevd",
+   "title": "Haaland tangerte legendarisk Shearer-rekord",
    "source": "NRK",
-   "summary": "Fleire personar skada seg ved det populære turmålet, og redningshelikopter måtte hente ned turgåarar. Politiet fryktar det vil bli fleire redningsaksjonar.",
+   "summary": "Erling Braut Haaland tangerte en 30 år gammel Premier League-rekord og scoret to ganger da Manchester City slo Hull.",
    "img": "",
-   "date": "2026-12-19T11:49:09+00:00"
+   "date": "2026-12-19T16:59:10+00:00"
   }
  ]
 }
