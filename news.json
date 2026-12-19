@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:59:58.309868+00:00",
+ "updated": "2026-12-19T04:25:50.217837+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -239,31 +239,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T14:36:11+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
    "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
    "date": "2026-12-18T03:52:12+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "AP News",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T14:09:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea 7 lines up 2028 campaign for North Sea oil and gas project",
-   "source": "Splash247",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T07:21:17+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -276,14 +266,24 @@
    "date": "2026-12-15T11:01:18+00:00"
   },
   {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Subsea 7 lines up 2028 campaign for North Sea oil and gas project",
+   "source": "Splash247",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T07:21:17+00:00"
+  },
+  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
-   "title": "Six in a Row for OneSubsea in ExxonMobil's Guyana Offshore Developments",
-   "source": "Marine Technology News",
+   "title": "Subsea7 Wins Ithaca Energy EPCI Contract for Fotla Tie-Back",
+   "source": "Pipeline and Gas Journal",
    "summary": "",
    "img": "",
-   "date": "2026-12-15T14:25:57+00:00"
+   "date": "2026-12-18T18:13:04+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -319,21 +319,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "TGS launches major 3D seismic survey offshore Namibia as Atlantic exploration advances",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-12T00:05:51+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Shearwater wins additional 4D seismic work for TotalEnergies offshore Angola",
    "source": "World Oil",
    "summary": "",
    "img": "",
    "date": "2026-12-17T22:46:04+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T22:22:11+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -409,9 +409,9 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Alvorleg trafikkulykke i Ålesund - knuste bildelar ligg strødd i vegen",
+   "title": "Alvorleg trafikkulykke i Ålesund",
    "source": "NRK",
-   "summary": "Politiet kallar ut teknikarar og ulykkesgruppa i Vegvesenet etter ei alvorleg bilulykke. E39 blir stengd i fleire timar.",
+   "summary": "E39 er natt til laurdag stengt etter ei alvorleg bilulykke i Ålesund.",
    "img": "",
    "date": "2026-12-18T20:24:10+00:00"
   }
