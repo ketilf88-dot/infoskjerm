@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:14:09.247597+00:00",
+ "updated": "2026-12-19T22:08:56.759318+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy",
@@ -191,10 +191,10 @@
    "cls": "t-norden",
    "weight": 3,
    "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "ABC News - Breaking News, Latest News and Videos",
+   "source": "AP News",
    "summary": "",
    "img": "",
-   "date": "2026-12-18T14:36:11+00:00"
+   "date": "2026-12-18T14:09:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -240,21 +240,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
-   "source": "Submarine Networks",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T05:43:48+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Can Africa secure its growing offshore energy economy?",
    "source": "ISS Africa",
    "summary": "",
    "img": "",
    "date": "2026-12-14T11:50:41+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
+   "source": "Submarine Networks",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T05:43:48+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -320,7 +320,27 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Gasslekkasje i Larvik - evakuerte beboere",
+   "title": "En tredje sjanse for Amina",
+   "source": "NRK",
+   "summary": "Hun flyktet fra krigen i Syria og mistet alt i Drammens-brannen. Men så fikk hun en tredje sjanse.",
+   "img": "https://gfx.nrk.no/oS7IZmpebZzO4iS6-t8ntgFY1PiTQjgUNfK6xLz7iw8g.jpg",
+   "date": "2026-12-19T21:03:52+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Nusa herjet i norsk duell: – Han er ustoppelig",
+   "source": "NRK",
+   "summary": "Ryerson mistet hodet og ble utvist etter to gule kort. På motsatt side herjet Antonio Nusa og serverte målgivende pasning for RB Leipzig.",
+   "img": "",
+   "date": "2026-12-19T19:23:03+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Gasslekkasje i Larvik – evakuerte beboere får dra hjem igjen",
    "source": "NRK",
    "summary": "Nødetatene har rykket ut etter melding om en propanlekkasje på en privat adresse i Larvik.",
    "img": "",
@@ -335,26 +355,6 @@
    "summary": "Den domfelte mannen har venta på kommunal bustad i fire år, og no meiner advokaten at han har blitt ein kasteball i systemet.",
    "img": "",
    "date": "2026-12-19T18:40:03+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Kunstner Odd Nerdrum (82) siktet for overgrep",
-   "source": "NRK",
-   "summary": "Forsvarer reagerer på at pressen identifiserer Nerdrum. Fornærmede har forklart at hun ble utsatt for hyppige overgrep over en periode på flere år, får NRK opplyst.",
-   "img": "",
-   "date": "2026-12-19T17:33:27+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Haaland tangerte legendarisk Shearer-rekord",
-   "source": "NRK",
-   "summary": "Erling Braut Haaland tangerte en 30 år gammel Premier League-rekord og scoret to ganger da Manchester City slo Hull.",
-   "img": "",
-   "date": "2026-12-19T16:59:10+00:00"
   }
  ]
 }
