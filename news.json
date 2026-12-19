@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:25:50.217837+00:00",
+ "updated": "2026-12-19T10:13:11.537396+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -239,6 +239,16 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
+   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
+   "source": "EnergyNow.com",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T23:22:45+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
    "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "summary": "",
@@ -274,16 +284,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-18T07:21:17+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "Subsea7 Wins Ithaca Energy EPCI Contract for Fotla Tie-Back",
-   "source": "Pipeline and Gas Journal",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T18:13:04+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -359,9 +359,9 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Flere har snudd i 110-sonen – nå settes det inn ekstra tiltak",
+   "title": "Flere har snudd i 110-sonen – nå er nye skilt på plass",
    "source": "NRK Trøndelag",
-   "summary": "14 har kjørt i feil kjøreretning på ny E6-strekning. I natt blir det satt inn tiltak.",
+   "summary": "I natt er nye skilt satt opp etter at 14 har snudd og kjørt i feil kjøreretning på ny E6-strekning.",
    "img": "",
    "date": "2026-12-18T17:10:17+00:00"
   },
@@ -379,26 +379,6 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Luigi Mangione dømt til over 35 års fengsel",
-   "source": "NRK",
-   "summary": "Mangione er dømt for personforfølgelse av en toppleder i helseforsikringsbransjen i New York i 2024.",
-   "img": "",
-   "date": "2026-12-18T22:17:25+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Filmet da lastebil med 300 griser veltet: – Det kom noen stygge ord",
-   "source": "NRK",
-   "summary": "– Her kommer det til å skje noe, tenkte lastebilsjåføren, og tok opp telefonen. Sekunder senere veltet lastebilen med 300 slaktede griser rett foran øynene hans.",
-   "img": "",
-   "date": "2026-12-18T17:26:41+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
    "title": "Nora Mørk med klar melding etter semifinaledramaet: – Vi er ikke maskiner",
    "source": "NRK",
    "summary": "Nora Mørk synes det er enormt tungt å ikke innfri forventningene i EM, men minner om at Norge ikke bare kan spasere til gull.",
@@ -409,11 +389,31 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Alvorleg trafikkulykke i Ålesund",
+   "title": "Sakna hjelp då ho vart gravid: – Det er ingen eg kan ringje",
    "source": "NRK",
-   "summary": "E39 er natt til laurdag stengt etter ei alvorleg bilulykke i Ålesund.",
+   "summary": "Karoline Bjerkeli Grøvdal (36) drøymde om å springe EM tre månader etter fødselen. No håpar ho at treningsdagboka hennar kan hjelpe den neste toppløparen som blir mor.",
    "img": "",
-   "date": "2026-12-18T20:24:10+00:00"
+   "date": "2026-12-19T09:39:28+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Eline og Simen skal sikre norsk suverenitet: Men huset deres råtner og drikkevannet er borte",
+   "source": "NRK",
+   "summary": "Staten vil ha norske familier på Svalbard. Men Eline og Simen føler de lever i et samfunn med sosiale forskjeller og store utfordringer.",
+   "img": "https://gfx.nrk.no/aRnK9w1XJN576LJE2OYekQQVmp94ndgrkhBhEqZodYcA.jpg",
+   "date": "2026-12-19T07:25:21+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Luigi Mangione dømt til over 35 års fengsel",
+   "source": "NRK",
+   "summary": "Mangione er dømt for personforfølgelse av en toppleder i helseforsikringsbransjen i New York i 2024.",
+   "img": "",
+   "date": "2026-12-18T22:17:25+00:00"
   }
  ]
 }
