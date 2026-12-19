@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:13:11.537396+00:00",
+ "updated": "2026-12-19T15:28:12.725341+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -259,31 +259,31 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
+   "title": "Equinor advances Wisting FPSO, Barents Sea gas export plans",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-18T03:52:12+00:00"
+   "date": "2026-12-18T18:27:49+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "All systems go for Equinor’s drilling ops in North Sea",
+   "title": "The North Sea’s next generation offshore field",
+   "source": "omterra.com",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T19:55:01+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Barents Sea oil project advances with FID on the agenda for 2027",
    "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-12-15T11:01:18+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea 7 lines up 2028 campaign for North Sea oil and gas project",
-   "source": "Splash247",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T07:21:17+00:00"
+   "date": "2026-12-18T14:03:00+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -339,6 +339,16 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Kontroll på brann i enebolig i Trondheim",
+   "source": "NRK Trøndelag",
+   "summary": "Nødetatene rykket ut etter melding om brann i en enebolig. Brannvesenet melder at de har kontroll, ifølge politiet.",
+   "img": "",
+   "date": "2026-12-19T13:00:23+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Nå kan du stemme fram Årets trønder 2026",
    "source": "NRK Trøndelag",
    "summary": "En rockeveteran, en kunstner, to Frosta-varslere, en dirigent og en olympisk mester. Dette er kandidatene til tittelen Årets trønder 2026.",
@@ -366,54 +376,44 @@
    "date": "2026-12-18T17:10:17+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Barnehagestreiken fortsetter: – Det er utfordrende",
-   "source": "NRK Trøndelag",
-   "summary": "Den pågående barnehagestreiken er langt fra over. Nå risikerer småbarnsforeldre å komme til stengte dører etter nyttår.",
+   "title": "– Diplomatisk risikosport",
+   "source": "NRK",
+   "summary": "Amatørmessig. Svært uheldig. Det mener en forsker og en diplomat om at USAs president sender ut svigersønnen og golfkameraten sin for å håndtere noen av de store og brennbare konfliktene i verden.",
    "img": "",
-   "date": "2026-12-18T16:19:59+00:00"
+   "date": "2026-12-19T13:50:22+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Nora Mørk med klar melding etter semifinaledramaet: – Vi er ikke maskiner",
+   "title": "Politiet: – Svært glatt på veiene",
    "source": "NRK",
-   "summary": "Nora Mørk synes det er enormt tungt å ikke innfri forventningene i EM, men minner om at Norge ikke bare kan spasere til gull.",
+   "summary": "Lørdag formiddag melder politiet om flere utforkjøringer og ulykker på Sør- og Østlandet. Nå ber de folk beregne ekstra tid på julehandelen.",
    "img": "",
-   "date": "2026-12-18T21:23:58+00:00"
+   "date": "2026-12-19T12:11:25+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Sakna hjelp då ho vart gravid: – Det er ingen eg kan ringje",
+   "title": "Håndballjentene slår tilbake: – Arrogant og historieløst",
    "source": "NRK",
-   "summary": "Karoline Bjerkeli Grøvdal (36) drøymde om å springe EM tre månader etter fødselen. No håpar ho at treningsdagboka hennar kan hjelpe den neste toppløparen som blir mor.",
+   "summary": "Det ble ingen ny finale på de norske håndballjentene. Flere mener at forventningene har vært for høye.",
    "img": "",
-   "date": "2026-12-19T09:39:28+00:00"
+   "date": "2026-12-19T11:49:12+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Eline og Simen skal sikre norsk suverenitet: Men huset deres råtner og drikkevannet er borte",
+   "title": "Stor hjelpeaksjon i Sherpatrappa: – Det verste eg har opplevd",
    "source": "NRK",
-   "summary": "Staten vil ha norske familier på Svalbard. Men Eline og Simen føler de lever i et samfunn med sosiale forskjeller og store utfordringer.",
-   "img": "https://gfx.nrk.no/aRnK9w1XJN576LJE2OYekQQVmp94ndgrkhBhEqZodYcA.jpg",
-   "date": "2026-12-19T07:25:21+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Luigi Mangione dømt til over 35 års fengsel",
-   "source": "NRK",
-   "summary": "Mangione er dømt for personforfølgelse av en toppleder i helseforsikringsbransjen i New York i 2024.",
+   "summary": "Fleire personar skada seg ved det populære turmålet, og redningshelikopter måtte hente ned turgåarar. Politiet fryktar det vil bli fleire redningsaksjonar.",
    "img": "",
-   "date": "2026-12-18T22:17:25+00:00"
+   "date": "2026-12-19T11:49:09+00:00"
   }
  ]
 }
