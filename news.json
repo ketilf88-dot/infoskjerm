@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:23:17.497849+00:00",
+ "updated": "2026-12-20T16:15:44.573883+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -279,11 +279,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Barents Sea oil project advances with FID on the agenda for 2027",
+   "title": "All systems go for Equinor’s drilling ops in North Sea",
    "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-12-18T14:03:00+00:00"
+   "date": "2026-12-15T11:01:18+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -339,71 +339,61 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Bekreftet: Tom Cleverley ansatt som ny Rosenborg-trener",
+   "title": "Alltid med Magnus",
    "source": "NRK Trøndelag",
-   "summary": "Rosenborg bekrefter på sine hjemmesider at Tom Cleverley overtar som trener for klubben.",
+   "summary": "Magnus Sivertsvik Forren (12) ville at alle skulle få oppleve det han elsket aller mest. Da han ble alvorlig syk, samlet fotballfamilien seg rundt ham.",
+   "img": "",
+   "date": "2026-12-20T14:23:24+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Person død etter dykkerulykke i Indre Fosen",
+   "source": "NRK Trøndelag",
+   "summary": "De pårørende er varslet og blir ivaretatt av kriseteam.",
+   "img": "",
+   "date": "2026-12-20T12:48:29+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Rykket ut til trusselsituasjon - èn person er pågrepet",
+   "source": "NRK Trøndelag",
+   "summary": "Politiet rykte ut etter melding om en uavklart trusselsituasjon mellom flere personer i Trondheim, men melder nå at de har kontroll.",
+   "img": "",
+   "date": "2026-12-20T12:21:14+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Tom Cleverley ansatt som ny Rosenborg-trener – røper samtaler med Solskjær",
+   "source": "NRK Trøndelag",
+   "summary": "På en pressekonferanse søndag ble Tom Cleverley presentert som ny trener for Rosenborg. 37-åringen mener han har noe å tilføre den norske stor-klubben.",
    "img": "",
    "date": "2026-12-20T11:06:43+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
-   "source": "NRK Trøndelag",
-   "summary": "Over heile landet har politiet hatt hendene fulle siste helga før julaftan. I Vest rakk dei ikkje over alle oppdraga, medan Øst og Agder melder om høgt alkoholinntak og mykje folk på byen.",
+   "title": "Norsk VM-sensasjon i dramatisk avslutning: – Hva er det som skjer?",
+   "source": "NRK",
+   "summary": "Cor Dekker (39) ble historisk da han seiret sist helg. Søndag gjorde han det igjen. – Det var nerver som bare det, sier han til NRK.",
    "img": "",
-   "date": "2026-12-20T07:44:07+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Kontroll på brann i enebolig i Trondheim",
-   "source": "NRK Trøndelag",
-   "summary": "Nødetatene rykket ut etter melding om brann i en enebolig. Brannvesenet melder at de har kontroll, ifølge politiet.",
-   "img": "",
-   "date": "2026-12-19T13:00:23+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Nå kan du stemme fram Årets trønder 2026",
-   "source": "NRK Trøndelag",
-   "summary": "En rockeveteran, en kunstner, to Frosta-varslere, en dirigent og en olympisk mester. Dette er kandidatene til tittelen Årets trønder 2026.",
-   "img": "",
-   "date": "2026-12-18T18:35:05+00:00"
+   "date": "2026-12-20T13:48:26+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Den glatte Sherpatrappa blir kalla livsfarleg – turistinformasjonen vil ha vakter på staden",
+   "title": "Lucas Pinheiro Braathen fortsetter å herje – vant storslalåmen i Alta Badia",
    "source": "NRK",
-   "summary": "Åtvaringsskilt er sett opp for å hindre folk å ta seg opp og ned den glatte trappa. No vil Visit Tromsø ha park-vakter på det populære turmålet.",
+   "summary": "Lucas Pinheiro Braathen suste ned til sin fjerde storslalåmseier for sesongen i Alta Badia i Italia søndag.",
    "img": "",
-   "date": "2026-12-20T11:04:09+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Kommentar: Jul i rød, hvit og blåfjell",
-   "source": "NRK",
-   "summary": "Norge vinner ikke EM. Men det er ikke så farlig. Juletradisjonen står seg. Det er det viktigste.",
-   "img": "",
-   "date": "2026-12-20T09:29:31+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Lite håp om å finne overlevende etter gruveulykke i India",
-   "source": "NRK",
-   "summary": "En uke etter ulykken settes dykkere fra den indiske hæren inn i søket etter seks savnede gruvearbeidere.",
-   "img": "",
-   "date": "2026-12-20T08:55:05+00:00"
+   "date": "2026-12-20T13:48:14+00:00"
   }
  ]
 }
