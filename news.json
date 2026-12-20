@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:15:44.573883+00:00",
+ "updated": "2026-12-20T20:12:41.939557+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -379,21 +379,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Norsk VM-sensasjon i dramatisk avslutning: – Hva er det som skjer?",
+   "title": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
    "source": "NRK",
-   "summary": "Cor Dekker (39) ble historisk da han seiret sist helg. Søndag gjorde han det igjen. – Det var nerver som bare det, sier han til NRK.",
+   "summary": "Den hardt pressede sporten henter inspirasjon fra Formel 1, og lanserer helt nye konkurranser denne vinteren. Nå snus alle steiner for å øke interessen.",
    "img": "",
-   "date": "2026-12-20T13:48:26+00:00"
+   "date": "2026-12-20T19:46:18+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Lucas Pinheiro Braathen fortsetter å herje – vant storslalåmen i Alta Badia",
+   "title": "Julie spilte bort alt på nettkasino: – Som en desperat ekskjæreste",
    "source": "NRK",
-   "summary": "Lucas Pinheiro Braathen suste ned til sin fjerde storslalåmseier for sesongen i Alta Badia i Italia søndag.",
+   "summary": "­",
+   "img": "https://gfx.nrk.no/JooOE3HiNrC86b2kAUyfKwFweY8Qg4DOO1k4HHiDuY3Q.jpg",
+   "date": "2026-12-20T19:11:17+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Haaland reagerte på straffesituasjon i gigantoppgjøret: – I alle dager",
+   "source": "NRK",
+   "summary": "Bruno Fernandes holdt liv i et kriserammet Manchester United mot serieleder Arsenal med en straffesituasjon som engasjerte Erling Braut Haaland fra sofaen.",
    "img": "",
-   "date": "2026-12-20T13:48:14+00:00"
+   "date": "2026-12-20T18:24:16+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Mann ranet medisiner på apotek",
+   "source": "NRK",
+   "summary": "Ansatte ved apoteket skal ha blitt truet med en skarp gjenstand, melder politiet.",
+   "img": "",
+   "date": "2026-12-20T17:17:58+00:00"
   }
  ]
 }
