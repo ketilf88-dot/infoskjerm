@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-20T05:47:44.153892+00:00",
+ "updated": "2026-12-20T11:23:17.497849+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Subsea Norden",
-  "Subsea Afrika"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -238,6 +236,126 @@
    "date": "2026-12-18T09:15:00+00:00"
   },
   {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
+   "source": "EnergyNow.com",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T23:22:45+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T03:52:12+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "source": "AP News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T14:09:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "The North Sea’s next generation offshore field",
+   "source": "omterra.com",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T19:55:01+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Barents Sea oil project advances with FID on the agenda for 2027",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T14:03:00+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "25 students complete Subsea Engineering Program in Namibia",
+   "source": "TechnipFMC plc",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-15T15:28:36+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
+   "source": "Submarine Networks",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T05:43:48+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater wins additional 4D seismic work for TotalEnergies offshore Angola",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T22:46:04+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T22:22:11+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Namibia approaches a defining moment in its offshore oil development",
+   "source": "Oil & Gas 360",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T19:37:39+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Bekreftet: Tom Cleverley ansatt som ny Rosenborg-trener",
+   "source": "NRK Trøndelag",
+   "summary": "Rosenborg bekrefter på sine hjemmesider at Tom Cleverley overtar som trener for klubben.",
+   "img": "",
+   "date": "2026-12-20T11:06:43+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
+   "source": "NRK Trøndelag",
+   "summary": "Over heile landet har politiet hatt hendene fulle siste helga før julaftan. I Vest rakk dei ikkje over alle oppdraga, medan Øst og Agder melder om høgt alkoholinntak og mykje folk på byen.",
+   "img": "",
+   "date": "2026-12-20T07:44:07+00:00"
+  },
+  {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
@@ -258,64 +376,34 @@
    "date": "2026-12-18T18:35:05+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Brann i bustadhus i Oppdal: Har funne død hund i huset",
-   "source": "NRK Trøndelag",
-   "summary": "Brannvesenet melder fredag kveld at dei begynner å få kontroll på brannen i eit bustadhus i Oppdal. Hunden i huset er funnen død.",
+   "title": "Den glatte Sherpatrappa blir kalla livsfarleg – turistinformasjonen vil ha vakter på staden",
+   "source": "NRK",
+   "summary": "Åtvaringsskilt er sett opp for å hindre folk å ta seg opp og ned den glatte trappa. No vil Visit Tromsø ha park-vakter på det populære turmålet.",
    "img": "",
-   "date": "2026-12-18T18:01:30+00:00"
+   "date": "2026-12-20T11:04:09+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Flere har snudd i 110-sonen – nå er nye skilt på plass",
-   "source": "NRK Trøndelag",
-   "summary": "I natt er nye skilt satt opp etter at 14 har snudd og kjørt i feil kjøreretning på ny E6-strekning.",
+   "title": "Kommentar: Jul i rød, hvit og blåfjell",
+   "source": "NRK",
+   "summary": "Norge vinner ikke EM. Men det er ikke så farlig. Juletradisjonen står seg. Det er det viktigste.",
    "img": "",
-   "date": "2026-12-18T17:10:17+00:00"
+   "date": "2026-12-20T09:29:31+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Flere henrettet for kirkeangrep i Jordan",
+   "title": "Lite håp om å finne overlevende etter gruveulykke i India",
    "source": "NRK",
-   "summary": "Jordan har tidlig søndag henrettet gjerningsmennene som sto bak det dødelige kirkeangrepet i landet i oktober. Det melder nyhetsbyrået Reuters, som viser til jordansk statlig fjernsyn. Ni personer ble drept og 34 såret i angrepet, som jordanske myndigheter bes",
-   "img": "https://gfx.nrk.no/vDdaQtUnWWIZfMYnMGdboQFDFH64hnPt-b4BwoEN7c0g.jpg",
-   "date": "2026-12-20T03:09:48+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Vance møtt med buing: – Kom deg opp på scenen",
-   "source": "NRK",
-   "summary": "USAs visepresident J.D. Vance ble møtt med buing da han lørdag talte på Turning Point USAs årlige konferanse i Phoenix. I talen anerkjente han at unge konservative er skuffet. – Og jeg ser at noen av dem står der ute og roper akkurat nå, sa Vance, som på et ti",
-   "img": "https://gfx.nrk.no/Lm7pBWDGcMG1DmPWprBGVw65I-bGdtFBxfem3VGDAp8Q.jpg",
-   "date": "2026-12-20T00:39:51+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Demonstrasjoner i Tel Aviv utviklet seg til opptøyer",
-   "source": "NRK",
-   "summary": "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer. Tidligere statsminister Benjamin Netanyahu oppfordrer til kamp mot regjeringen.",
+   "summary": "En uke etter ulykken settes dykkere fra den indiske hæren inn i søket etter seks savnede gruvearbeidere.",
    "img": "",
-   "date": "2026-12-19T22:24:00+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "En tredje sjanse for Amina",
-   "source": "NRK",
-   "summary": "Hun flyktet fra krigen i Syria og mistet alt i Drammens-brannen. Men så fikk hun en tredje sjanse.",
-   "img": "https://gfx.nrk.no/oS7IZmpebZzO4iS6-t8ntgFY1PiTQjgUNfK6xLz7iw8g.jpg",
-   "date": "2026-12-19T21:03:52+00:00"
+   "date": "2026-12-20T08:55:05+00:00"
   }
  ]
 }
