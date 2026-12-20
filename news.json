@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:08:56.759318+00:00",
+ "updated": "2026-12-20T00:54:07.431755+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy",
@@ -240,21 +240,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Can Africa secure its growing offshore energy economy?",
-   "source": "ISS Africa",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-14T11:50:41+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
    "source": "Submarine Networks",
    "summary": "",
    "img": "",
    "date": "2026-12-17T05:43:48+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Can Africa secure its growing offshore energy economy?",
+   "source": "ISS Africa",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-14T11:50:41+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -320,6 +320,16 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Store demonstrasjoner i Tel Aviv – Netanyahu ber støttespillerne kjempe",
+   "source": "NRK",
+   "summary": "Minst 29 politifolk er såret i sammenstøt mellom politi og demonstranter i Tel Aviv lørdag.",
+   "img": "",
+   "date": "2026-12-19T22:24:00+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "En tredje sjanse for Amina",
    "source": "NRK",
    "summary": "Hun flyktet fra krigen i Syria og mistet alt i Drammens-brannen. Men så fikk hun en tredje sjanse.",
@@ -345,16 +355,6 @@
    "summary": "Nødetatene har rykket ut etter melding om en propanlekkasje på en privat adresse i Larvik.",
    "img": "",
    "date": "2026-12-19T18:45:40+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Domfelt har blitt ståande fast i kommunal bustadkø: – Det er jo heilt håplaust",
-   "source": "NRK",
-   "summary": "Den domfelte mannen har venta på kommunal bustad i fire år, og no meiner advokaten at han har blitt ein kasteball i systemet.",
-   "img": "",
-   "date": "2026-12-19T18:40:03+00:00"
   }
  ]
 }
