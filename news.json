@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-20T00:54:07.431755+00:00",
+ "updated": "2026-12-20T05:47:44.153892+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy",
-  "Splash247"
+  "Subsea Norden",
+  "Subsea Afrika"
  ],
  "items": [
   {
@@ -177,104 +178,64 @@
    "date": "2026-12-04T20:46:33+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
-   "source": "EnergyNow.com",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T23:22:45+00:00"
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Avenir LNG returns to China for bunker newbuild brace",
+   "source": "Splash247",
+   "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong",
+   "img": "https://splash247.com/wp-content/uploads/2023/09/Avenir-Aspiration-and-Avenir-Ascension-Avenir-LNG.jpg",
+   "date": "2026-12-18T09:54:16+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
-   "weight": 3,
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "AP News",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T14:09:00+00:00"
+   "weight": 2,
+   "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
+   "source": "Splash247",
+   "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to dev",
+   "img": "https://splash247.com/wp-content/uploads/2021/07/Bay-state-wind-Orsted.jpg",
+   "date": "2026-12-18T09:40:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "PTTEP targets 2028 start for first of five Malaysian gas fields",
+   "source": "Splash247",
+   "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, wi",
+   "img": "https://splash247.com/wp-content/uploads/2021/08/PTTEP.jpg",
+   "date": "2026-12-18T09:30:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
-   "weight": 3,
-   "title": "Equinor advances Wisting FPSO, Barents Sea gas export plans",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T18:27:49+00:00"
+   "weight": 2,
+   "title": "Vår Energi keeps COSL semisub busy into 2028",
+   "source": "Splash247",
+   "summary": "Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator’s third option extends the rig’s firm employment into the second quarter of 2028. Three furt",
+   "img": "https://splash247.com/wp-content/uploads/2021/09/cosl-prospector.jpg",
+   "date": "2026-12-18T09:25:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
-   "weight": 3,
-   "title": "The North Sea’s next generation offshore field",
-   "source": "omterra.com",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T19:55:01+00:00"
+   "weight": 2,
+   "title": "DOF adds subsea installation job to 2027 backlog",
+   "source": "Splash247",
+   "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Kjell-Randa-Skandi-Installer-DOF.jpg",
+   "date": "2026-12-18T09:20:00+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Barents Sea oil project advances with FID on the agenda for 2027",
-   "source": "Offshore Energy",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T14:03:00+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "25 students complete Subsea Engineering Program in Namibia",
-   "source": "TechnipFMC plc",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-15T15:28:36+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
-   "source": "Submarine Networks",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T05:43:48+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Can Africa secure its growing offshore energy economy?",
-   "source": "ISS Africa",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-14T11:50:41+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Shearwater wins additional 4D seismic work for TotalEnergies offshore Angola",
-   "source": "World Oil",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T22:46:04+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T22:22:11+00:00"
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Chinese railway engineering giant lands four-ship offshore order",
+   "source": "Splash247",
+   "summary": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in ",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/MPSV-sunset.jpg",
+   "date": "2026-12-18T09:15:00+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -320,9 +281,29 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Store demonstrasjoner i Tel Aviv – Netanyahu ber støttespillerne kjempe",
+   "title": "Flere henrettet for kirkeangrep i Jordan",
    "source": "NRK",
-   "summary": "Minst 29 politifolk er såret i sammenstøt mellom politi og demonstranter i Tel Aviv lørdag.",
+   "summary": "Jordan har tidlig søndag henrettet gjerningsmennene som sto bak det dødelige kirkeangrepet i landet i oktober. Det melder nyhetsbyrået Reuters, som viser til jordansk statlig fjernsyn. Ni personer ble drept og 34 såret i angrepet, som jordanske myndigheter bes",
+   "img": "https://gfx.nrk.no/vDdaQtUnWWIZfMYnMGdboQFDFH64hnPt-b4BwoEN7c0g.jpg",
+   "date": "2026-12-20T03:09:48+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Vance møtt med buing: – Kom deg opp på scenen",
+   "source": "NRK",
+   "summary": "USAs visepresident J.D. Vance ble møtt med buing da han lørdag talte på Turning Point USAs årlige konferanse i Phoenix. I talen anerkjente han at unge konservative er skuffet. – Og jeg ser at noen av dem står der ute og roper akkurat nå, sa Vance, som på et ti",
+   "img": "https://gfx.nrk.no/Lm7pBWDGcMG1DmPWprBGVw65I-bGdtFBxfem3VGDAp8Q.jpg",
+   "date": "2026-12-20T00:39:51+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Demonstrasjoner i Tel Aviv utviklet seg til opptøyer",
+   "source": "NRK",
+   "summary": "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer. Tidligere statsminister Benjamin Netanyahu oppfordrer til kamp mot regjeringen.",
    "img": "",
    "date": "2026-12-19T22:24:00+00:00"
   },
@@ -335,26 +316,6 @@
    "summary": "Hun flyktet fra krigen i Syria og mistet alt i Drammens-brannen. Men så fikk hun en tredje sjanse.",
    "img": "https://gfx.nrk.no/oS7IZmpebZzO4iS6-t8ntgFY1PiTQjgUNfK6xLz7iw8g.jpg",
    "date": "2026-12-19T21:03:52+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Nusa herjet i norsk duell: – Han er ustoppelig",
-   "source": "NRK",
-   "summary": "Ryerson mistet hodet og ble utvist etter to gule kort. På motsatt side herjet Antonio Nusa og serverte målgivende pasning for RB Leipzig.",
-   "img": "",
-   "date": "2026-12-19T19:23:03+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Gasslekkasje i Larvik – evakuerte beboere får dra hjem igjen",
-   "source": "NRK",
-   "summary": "Nødetatene har rykket ut etter melding om en propanlekkasje på en privat adresse i Larvik.",
-   "img": "",
-   "date": "2026-12-19T18:45:40+00:00"
   }
  ]
 }
