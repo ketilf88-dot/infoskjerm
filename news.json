@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:12:41.939557+00:00",
+ "updated": "2026-12-20T23:32:43.861055+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -179,61 +179,41 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Avenir LNG returns to China for bunker newbuild brace",
+   "title": "Keppel nets $470m from first leg of rig sell-off",
    "source": "Splash247",
-   "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong",
-   "img": "https://splash247.com/wp-content/uploads/2023/09/Avenir-Aspiration-and-Avenir-Ascension-Avenir-LNG.jpg",
-   "date": "2026-12-18T09:54:16+00:00"
+   "summary": "Singapore’s Keppel has completed the $957m sale of six working jackups to an offshore fund backed by US investment giant Apollo. Keppel subsidiary RigCo received about $940m at closing, with a further payment of up to $16m tied to the charter status of the rig",
+   "img": "https://splash247.com/wp-content/uploads/2021/06/Keppel-yard-rigs.jpg",
+   "date": "2026-12-20T19:50:19+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 2,
-   "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
+   "title": "Equinor pushes ahead with Barents Sea FPSO plans",
    "source": "Splash247",
-   "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to dev",
-   "img": "https://splash247.com/wp-content/uploads/2021/07/Bay-state-wind-Orsted.jpg",
-   "date": "2026-12-18T09:40:00+00:00"
+   "summary": "Norwegian energy giant Equinor and its partners have agreed to move the Wisting oil project forward with an FPSO and a new pipeline that could also enable gas exports from the nearby Johan Castberg field. The line would carry gas from Wisting to Snøhvit via Jo",
+   "img": "https://splash247.com/wp-content/uploads/2026/10/Wisting-FPSO-Aibel.jpg",
+   "date": "2026-12-20T19:49:50+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Skyborn set to replace Ørsted on 1GW Polish offshore wind project",
+   "source": "Splash247",
+   "summary": "Danish offshore wind giant Ørsted has agreed to sell its 50% stake in Poland’s 1,045MW Baltica 3 project to joint venture partner PGE, which has already lined up a buyer for the holding. The Polish utility said it had signed a separate deal to sell the entire ",
+   "img": "https://splash247.com/wp-content/uploads/2023/08/Orsted-logo.jpg",
+   "date": "2026-12-20T19:48:00+00:00"
   },
   {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "PTTEP targets 2028 start for first of five Malaysian gas fields",
+   "title": "Prysmian gets green light for $749m Mallorca cable deal",
    "source": "Splash247",
-   "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, wi",
-   "img": "https://splash247.com/wp-content/uploads/2021/08/PTTEP.jpg",
-   "date": "2026-12-18T09:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Vår Energi keeps COSL semisub busy into 2028",
-   "source": "Splash247",
-   "summary": "Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator’s third option extends the rig’s firm employment into the second quarter of 2028. Three furt",
-   "img": "https://splash247.com/wp-content/uploads/2021/09/cosl-prospector.jpg",
-   "date": "2026-12-18T09:25:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "DOF adds subsea installation job to 2027 backlog",
-   "source": "Splash247",
-   "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Kjell-Randa-Skandi-Installer-DOF.jpg",
-   "date": "2026-12-18T09:20:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Chinese railway engineering giant lands four-ship offshore order",
-   "source": "Splash247",
-   "summary": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in ",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/MPSV-sunset.jpg",
-   "date": "2026-12-18T09:15:00+00:00"
+   "summary": "Italian cable giant Prysmian has secured the go-ahead from Spanish grid operator Red Eléctrica to lay a second subsea power link between mainland Spain and Mallorca. The Milan-listed company said it would add around €700m ($749m) to its orderbook after receivi",
+   "img": "https://splash247.com/wp-content/uploads/2021/03/Prysmian-Leonardo-Da-Vinci.jpg",
+   "date": "2026-12-20T19:47:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -379,41 +359,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "49 millionar kan snart stå utan mat",
+   "source": "NRK",
+   "summary": "Fiji, Malawi og Karibia. På kvar sin kant i verda fryktar småbønder at vêrfenomenet El Niño skal få årets avling til å visne på rot. Det kan i verste fall koste liv.",
+   "img": "",
+   "date": "2026-12-20T22:01:40+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
+   "source": "NRK",
+   "summary": "Politiet søker etter mulige gjerningspersoner.",
+   "img": "",
+   "date": "2026-12-20T20:24:12+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Kampen om ledervervet: – Tar på meg oppgavene partiet ønsker",
+   "source": "NRK",
+   "summary": "Senterpartiet søker ny leder og nestleder. Disse peker fylkeslederne på.",
+   "img": "",
+   "date": "2026-12-20T20:14:51+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
    "source": "NRK",
    "summary": "Den hardt pressede sporten henter inspirasjon fra Formel 1, og lanserer helt nye konkurranser denne vinteren. Nå snus alle steiner for å øke interessen.",
    "img": "",
    "date": "2026-12-20T19:46:18+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Julie spilte bort alt på nettkasino: – Som en desperat ekskjæreste",
-   "source": "NRK",
-   "summary": "­",
-   "img": "https://gfx.nrk.no/JooOE3HiNrC86b2kAUyfKwFweY8Qg4DOO1k4HHiDuY3Q.jpg",
-   "date": "2026-12-20T19:11:17+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Haaland reagerte på straffesituasjon i gigantoppgjøret: – I alle dager",
-   "source": "NRK",
-   "summary": "Bruno Fernandes holdt liv i et kriserammet Manchester United mot serieleder Arsenal med en straffesituasjon som engasjerte Erling Braut Haaland fra sofaen.",
-   "img": "",
-   "date": "2026-12-20T18:24:16+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Mann ranet medisiner på apotek",
-   "source": "NRK",
-   "summary": "Ansatte ved apoteket skal ha blitt truet med en skarp gjenstand, melder politiet.",
-   "img": "",
-   "date": "2026-12-20T17:17:58+00:00"
   }
  ]
 }
