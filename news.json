@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-21T02:38:58.084044+00:00",
+ "updated": "2026-12-21T09:39:16.933086+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "OKEA ASA - Minutes of extraordinary general meeting",
+   "source": "OKEA ASA",
+   "summary": "(Trondheim, 21 December 2026) OKEA ASA (OSE: OKEA) On 21 December 2026 at 09:00 OKEA ASA held an extraordinary general meeting as a digital meeting with online participation.",
+   "img": "",
+   "date": "2026-12-21T09:01:17.213Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -84,16 +94,6 @@
    "summary": "Sandnes, Norway, 15 December 2026: A total of 162 990 shares were purchased on behalf of employees in Vår Energi ASA (OSE: VAR) participating in the company's employee share saving programme. The average purchase price was NOK 42.3578 per share.",
    "img": "",
    "date": "2026-12-15T16:35:37.208Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Kistefos AS - rullering av terminer i Solstad Offshore ASA",
-   "source": "Solstad Offshore ASA",
-   "summary": "Kistefos AS har, den 15.12.26, forlenget (rullert) terminavtalen i Solstad Offshore ASA (\"Selskapet\") på til sammen 1 333 351 aksjer. Terminavtalen forfaller 15.06.27. Kistefos AS eier totalt 25,1 % av aksjene i Selskapet, eierandelen er uendret.",
-   "img": "",
-   "date": "2026-12-15T15:46:53.631Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -249,21 +249,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "The North Sea’s next generation offshore field",
-   "source": "omterra.com",
+   "title": "Subsea 7 S.A. (SUBC) Wins $50M–$150M North Sea Contract",
+   "source": "TradingView",
    "summary": "",
    "img": "",
-   "date": "2026-12-18T19:55:01+00:00"
+   "date": "2026-12-17T19:14:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "All systems go for Equinor’s drilling ops in North Sea",
-   "source": "Offshore Energy",
+   "title": "The North Sea’s next generation offshore field",
+   "source": "omterra.com",
    "summary": "",
    "img": "",
-   "date": "2026-12-15T11:01:18+00:00"
+   "date": "2026-12-18T19:55:01+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -319,6 +319,16 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Jåvlevadtese Saemiedigkeste: Jon Daniel (21) 50.000 kråvnah åådtje",
+   "source": "NRK Trøndelag",
+   "summary": "Tjiehpiedæjja Jon Daniel Jåma jïjtsasse duedtiem lïereme, jïh daelie Saemiedigkien kultuvrestipende åådtje – akte hijven vadtese jåvli åvteli, aktem hoehkes boelhkesne båatsojne jåvli åvtelen.",
+   "img": "",
+   "date": "2026-12-21T06:18:52+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Alltid med Magnus",
    "source": "NRK Trøndelag",
    "summary": "Magnus Sivertsvik Forren (12) ville at alle skulle få oppleve det han elsket aller mest. Da han ble alvorlig syk, samlet fotballfamilien seg rundt ham.",
@@ -346,54 +356,44 @@
    "date": "2026-12-20T12:21:14+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Tom Cleverley ansatt som ny Rosenborg-trener – røper samtaler med Solskjær",
-   "source": "NRK Trøndelag",
-   "summary": "På en pressekonferanse søndag ble Tom Cleverley presentert som ny trener for Rosenborg. 37-åringen mener han har noe å tilføre den norske stor-klubben.",
+   "title": "Bekrefter protest etter VAR-drama: – Vi gratulerer Ungarn med bronsen",
+   "source": "NRK",
+   "summary": "Det ble en dramatisk avslutning for håndballjentene som endte i nytt tap og varsel om protest. Nå har det kommet en oppdatering.",
    "img": "",
-   "date": "2026-12-20T11:06:43+00:00"
+   "date": "2026-12-21T08:52:12+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "49 millionar kan snart stå utan mat",
+   "title": "NRK erfarer: Rune Støstad blir ny landbruksminister",
    "source": "NRK",
-   "summary": "Fiji, Malawi og Karibia. På kvar sin kant i verda fryktar småbønder at vêrfenomenet El Niño skal få årets avling til å visne på rot. Det kan i verste fall koste liv.",
+   "summary": "Regjeringen varsler endringer mandag. NRK erfarer at Rune Støstad erstatter landbruksminister Nils Kristen Sandtrøen.",
    "img": "",
-   "date": "2026-12-20T22:01:40+00:00"
+   "date": "2026-12-21T08:03:26+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Mulig knivstikking i Sandefjord: To personer pågrepet",
+   "title": "Ein per­son kri­tisk skadd et­ter front-mot-front-ulyk­ke på Jær­ve­gen",
    "source": "NRK",
-   "summary": "To personer er pågrepet etter det politiet beskriver som en mulig knivstikking i Sandefjord søndag kveld.",
+   "summary": "Ein per­son er var fast­klemd, og er frak­ta til Stav­an­ger uni­ver­si­tets­sju­ke­hus med luft­am­bu­lan­se.",
    "img": "",
-   "date": "2026-12-20T20:24:12+00:00"
+   "date": "2026-12-21T06:55:27+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kampen om ledervervet: – Tar på meg oppgavene partiet ønsker",
+   "title": "E134 Haukelivegen opna for trafikk igjen etter trafikkulukke",
    "source": "NRK",
-   "summary": "Senterpartiet søker ny leder og nestleder. Disse peker fylkeslederne på.",
+   "summary": "Eit vogntog lasta med lecablokker køyrde delvis utfor vegen ved Austmannalia i Ullensvang natt til måndag. Føraren kom uskadd frå ulukka, men vegen vart ein periode stengd for å gjere plass til eit krevjande bergingsarbeid.",
    "img": "",
-   "date": "2026-12-20T20:14:51+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
-   "source": "NRK",
-   "summary": "Den hardt pressede sporten henter inspirasjon fra Formel 1, og lanserer helt nye konkurranser denne vinteren. Nå snus alle steiner for å øke interessen.",
-   "img": "",
-   "date": "2026-12-20T19:46:18+00:00"
+   "date": "2026-12-21T05:05:38+00:00"
   }
  ]
 }
