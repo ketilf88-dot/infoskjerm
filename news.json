@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-21T09:39:16.933086+00:00",
+ "updated": "2026-12-21T19:26:08.987926+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Subsea Norden"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "DOF Group ASA - Awarded major decommissioning contract by TAQA in the UK North Sea",
+   "source": "DOF Group ASA",
+   "summary": "DOF Group ASA (\"DOF\") is pleased to announce that it has, through its wholly owned subsidiary DOF Subsea UK Limited, been awarded a major contract by TAQA BRATANI LIMITED for its Subsea Infrastructure Removal, Disposal and Remediation Activities (SIR) project …",
+   "img": "",
+   "date": "2026-12-21T14:07:11.180Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Aker Solutions ASA: Reporting of transactions made by persons discharging managerial responsibilities",
+   "source": "Aker Solutions ASA",
+   "summary": "21 December 2026 - Aker Solutions ASA (\"Aker Solutions\") has today allocated shares to primary insiders participating in the company's employee share purchase program for 2026.",
+   "img": "",
+   "date": "2026-12-21T12:17:38.268Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -39,26 +60,6 @@
    "tag": "Oslo Børs",
    "cls": "t-bors",
    "weight": 3,
-   "title": "Subsea7 awarded contract in the UK North Sea",
-   "source": "Subsea 7 S.A.",
-   "summary": "Luxembourg - 17 December 2026 - Subsea 7 S.A. (Oslo Børs: SUBC, ADR: SUBCY) today announced the award of a sizeable1 contract by Ithaca Energy for the Fotla subsea tie?back development in the UK Central North Sea, located approximately 180 kilometres east of …",
-   "img": "",
-   "date": "2026-12-17T19:14:22.545Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "DOF Group ASA - Awarded construction support contract",
-   "source": "DOF Group ASA",
-   "summary": "DOF Group ASA (\"DOF\") is pleased to announce the award of a Substantial* contract for construction support activities to be delivered by the Atlantic subsea region.",
-   "img": "",
-   "date": "2026-12-17T15:16:15.537Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
    "title": "DOF Group ASA - Orders VLS to enhance capabilities for SURF projects",
    "source": "DOF Group ASA",
    "summary": "DOF Group ASA (\"DOF\") is pleased to announce that it has ordered a vertical lay system (\"VLS\") from Huisman Equipment.",
@@ -74,26 +75,6 @@
    "summary": "Please see attachment on www.newsweb.no",
    "img": "",
    "date": "2026-12-16T07:09:16.660Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Borr Drilling Limited - Appoints Rafael Andrade Chief Financial Officer",
-   "source": "Borr Drilling Limited",
-   "summary": "Hamilton, Bermuda, December 15, 2026 - Borr Drilling Limited (NYSE and OSE: BORR) (\"Borr\", \"Borr Drilling\" or the \"Company\") today announced that its Board of Directors has appointed Rafael Andrade as Chief Financial Officer, effective January 1, 2027. Mr.",
-   "img": "",
-   "date": "2026-12-15T21:06:02.277Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Vår Energi ASA's share saving plan allocates shares",
-   "source": "Vår Energi ASA",
-   "summary": "Sandnes, Norway, 15 December 2026: A total of 162 990 shares were purchased on behalf of employees in Vår Energi ASA (OSE: VAR) participating in the company's employee share saving programme. The average purchase price was NOK 42.3578 per share.",
-   "img": "",
-   "date": "2026-12-15T16:35:37.208Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -179,91 +160,11 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Keppel nets $470m from first leg of rig sell-off",
+   "title": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
    "source": "Splash247",
-   "summary": "Singapore’s Keppel has completed the $957m sale of six working jackups to an offshore fund backed by US investment giant Apollo. Keppel subsidiary RigCo received about $940m at closing, with a further payment of up to $16m tied to the charter status of the rig",
-   "img": "https://splash247.com/wp-content/uploads/2021/06/Keppel-yard-rigs.jpg",
-   "date": "2026-12-20T19:50:19+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Equinor pushes ahead with Barents Sea FPSO plans",
-   "source": "Splash247",
-   "summary": "Norwegian energy giant Equinor and its partners have agreed to move the Wisting oil project forward with an FPSO and a new pipeline that could also enable gas exports from the nearby Johan Castberg field. The line would carry gas from Wisting to Snøhvit via Jo",
-   "img": "https://splash247.com/wp-content/uploads/2026/10/Wisting-FPSO-Aibel.jpg",
-   "date": "2026-12-20T19:49:50+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Skyborn set to replace Ørsted on 1GW Polish offshore wind project",
-   "source": "Splash247",
-   "summary": "Danish offshore wind giant Ørsted has agreed to sell its 50% stake in Poland’s 1,045MW Baltica 3 project to joint venture partner PGE, which has already lined up a buyer for the holding. The Polish utility said it had signed a separate deal to sell the entire ",
-   "img": "https://splash247.com/wp-content/uploads/2023/08/Orsted-logo.jpg",
-   "date": "2026-12-20T19:48:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Prysmian gets green light for $749m Mallorca cable deal",
-   "source": "Splash247",
-   "summary": "Italian cable giant Prysmian has secured the go-ahead from Spanish grid operator Red Eléctrica to lay a second subsea power link between mainland Spain and Mallorca. The Milan-listed company said it would add around €700m ($749m) to its orderbook after receivi",
-   "img": "https://splash247.com/wp-content/uploads/2021/03/Prysmian-Leonardo-Da-Vinci.jpg",
-   "date": "2026-12-20T19:47:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
-   "source": "EnergyNow.com",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T23:22:45+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T03:52:12+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "AP News",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T14:09:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea 7 S.A. (SUBC) Wins $50M–$150M North Sea Contract",
-   "source": "TradingView",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T19:14:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "The North Sea’s next generation offshore field",
-   "source": "omterra.com",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T19:55:01+00:00"
+   "summary": "Knutsen NYK Offshore Tankers has returned with a 25% higher offer to take its New York-listed shuttle tanker arm private, nine months after its previous takeover attempt fell through. The joint venture between Trygve Seglem’s TS Shipping Invest and Japan’s NYK",
+   "img": "https://splash247.com/wp-content/uploads/2022/07/Ingrid-Knutsen.jpg",
+   "date": "2026-12-21T18:08:31+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -319,81 +220,81 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Jåvlevadtese Saemiedigkeste: Jon Daniel (21) 50.000 kråvnah åådtje",
+   "title": "– Eg skal berre liggje på koia og fyre i omnen og drikke god kaffi",
    "source": "NRK Trøndelag",
-   "summary": "Tjiehpiedæjja Jon Daniel Jåma jïjtsasse duedtiem lïereme, jïh daelie Saemiedigkien kultuvrestipende åådtje – akte hijven vadtese jåvli åvteli, aktem hoehkes boelhkesne båatsojne jåvli åvtelen.",
+   "summary": "Medan du ser på han på TV, ser Jens Kvernmo berre til hundane langt inne på fjellet i jula.",
    "img": "",
-   "date": "2026-12-21T06:18:52+00:00"
+   "date": "2026-12-21T16:36:41+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Alltid med Magnus",
+   "title": "Kommuner bruker millioner på å sparke toppsjefer: – Ellevill utvikling",
    "source": "NRK Trøndelag",
-   "summary": "Magnus Sivertsvik Forren (12) ville at alle skulle få oppleve det han elsket aller mest. Da han ble alvorlig syk, samlet fotballfamilien seg rundt ham.",
+   "summary": "Mens stortingspolitikere får etterlønnen avkortet krone for krone mot ny inntekt, viser en fersk NRK-kartlegging at kommunetopper går rett inn i ny direktørjobb med full etterlønn.",
    "img": "",
-   "date": "2026-12-20T14:23:24+00:00"
+   "date": "2026-12-21T11:43:56+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Person død etter dykkerulykke i Indre Fosen",
+   "title": "Varslar permittering av tilsette etter brannen i Trondheim Spektrum",
    "source": "NRK Trøndelag",
-   "summary": "De pårørende er varslet og blir ivaretatt av kriseteam.",
+   "summary": "Konsernet håpar å kunne ta delar av anlegget i bruk igjen i april.",
    "img": "",
-   "date": "2026-12-20T12:48:29+00:00"
+   "date": "2026-12-21T11:35:58+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Rykket ut til trusselsituasjon - èn person er pågrepet",
+   "title": "Fekk førarkortet beslaglagt etter ho snudde i 110-sone: – Kjennest som eit overgrep",
    "source": "NRK Trøndelag",
-   "summary": "Politiet rykte ut etter melding om en uavklart trusselsituasjon mellom flere personer i Trondheim, men melder nå at de har kontroll.",
+   "summary": "Kvinna i 40-åra meiner det er dårleg skilting og belysing som er grunnen til at fleire har snudd i den nye tunnelen på E6.",
    "img": "",
-   "date": "2026-12-20T12:21:14+00:00"
+   "date": "2026-12-21T10:32:44+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Bekrefter protest etter VAR-drama: – Vi gratulerer Ungarn med bronsen",
+   "title": "Sjakksjef i kjempetrøbbel: – Svært alvorleg",
    "source": "NRK",
-   "summary": "Det ble en dramatisk avslutning for håndballjentene som endte i nytt tap og varsel om protest. Nå har det kommet en oppdatering.",
+   "summary": "Mangemilliardæren er saksøkt for gigantisk svindel. Magnus Carlsens trenar meiner det skadar sporten.",
    "img": "",
-   "date": "2026-12-21T08:52:12+00:00"
+   "date": "2026-12-21T19:20:01+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "NRK erfarer: Rune Støstad blir ny landbruksminister",
+   "title": "Barn alvorlig skadet etter trafikkulykke på E18",
    "source": "NRK",
-   "summary": "Regjeringen varsler endringer mandag. NRK erfarer at Rune Støstad erstatter landbruksminister Nils Kristen Sandtrøen.",
+   "summary": "Syv personer var involvert i ulykken.",
    "img": "",
-   "date": "2026-12-21T08:03:26+00:00"
+   "date": "2026-12-21T19:12:14+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Ein per­son kri­tisk skadd et­ter front-mot-front-ulyk­ke på Jær­ve­gen",
+   "title": "Myhre etter at HamKam reddet plassen: – Mye følelser",
    "source": "NRK",
-   "summary": "Ein per­son er var fast­klemd, og er frak­ta til Stav­an­ger uni­ver­si­tets­sju­ke­hus med luft­am­bu­lan­se.",
+   "summary": "Kongsvinger mislyktes i kvalifiseringen for femte gang på rad. HamKam skal spille i Eliteserien 2027 for sjette strake året.",
    "img": "",
-   "date": "2026-12-21T06:55:27+00:00"
+   "date": "2026-12-21T18:58:10+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "E134 Haukelivegen opna for trafikk igjen etter trafikkulukke",
+   "title": "– Ei av dei mørkaste tidene i Sveio si historie",
    "source": "NRK",
-   "summary": "Eit vogntog lasta med lecablokker køyrde delvis utfor vegen ved Austmannalia i Ullensvang natt til måndag. Føraren kom uskadd frå ulukka, men vegen vart ein periode stengd for å gjere plass til eit krevjande bergingsarbeid.",
+   "summary": "Minneord og eitt minutt stille opna det første kommunestyremøtet etter at lokalpolitikar Leif Tore Haukås (Frp) blei drepen.",
    "img": "",
-   "date": "2026-12-21T05:05:38+00:00"
+   "date": "2026-12-21T18:30:22+00:00"
   }
  ]
 }
