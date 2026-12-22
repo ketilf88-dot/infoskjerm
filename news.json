@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-22T15:30:28.138158+00:00",
+ "updated": "2026-12-22T21:01:21.563210+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Subsea Afrika"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "The Goldman Sachs Group, Inc. Disclosure in BORR DRILLING LIMITED",
+   "source": "Borr Drilling Limited",
+   "summary": "Please see attachment on www.newsweb.no",
+   "img": "",
+   "date": "2026-12-22T16:34:54.315Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -96,16 +107,6 @@
    "date": "2026-12-21T09:01:17.213Z"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "NOL: Final result of the Subsequent Offering",
-   "source": "Northern Ocean Ltd.",
-   "summary": "THIS ANNOUNCEMENT IS NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, DIRECTLY OR INDIRECTLY, IN CANADA, JAPAN, HONG KONG, SOUTH AFRICA, AUSTRALIA, NEW ZEALAND, THE UNITED STATES, OR ANY OTHER JURISDICTION IN WHICH SUCH RELEASE, PUBLICATION OR DISTRIBUTION WOULD …",
-   "img": "",
-   "date": "2026-12-18T18:14:16.620Z"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -189,21 +190,51 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 2,
-   "title": "DOF lands major North Sea decommissioning deal with TAQA",
+   "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
    "source": "Splash247",
-   "summary": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhab",
-   "img": "https://splash247.com/wp-content/uploads/2023/07/Cormorant-Alpha-TAQA.jpg",
-   "date": "2026-12-22T08:09:53+00:00"
+   "summary": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a",
+   "img": "https://splash247.com/wp-content/uploads/2021/07/Seven-Borealis-Subsea-7.jpg",
+   "date": "2026-12-22T19:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Solstad wraps up $250m financing deal covering flagship CSV",
+   "source": "Splash247",
+   "summary": "Norwegian offshore vessel owner Solstad Offshore has secured a $250m financing package covering the refinancing of existing debt and the acquisition of the large construction support vessel Normand Maximus. The Oslo-listed outfit has signed up for $230m in sen",
+   "img": "https://splash247.com/wp-content/uploads/2022/09/Normand-Maximus.jpg",
+   "date": "2026-12-22T18:27:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Havila Shipping sells subsea vessel to tackle debt",
+   "source": "Splash247",
+   "summary": "Norwegian offshore vessel owner Havila Shipping has sold one of its subsea vessels to a company controlled by its parent, Havila Holding, ahead of a bond repayment deadline later this month. The Oslo-listed company has offloaded the 2011-built Havila Subsea in",
+   "img": "https://splash247.com/wp-content/uploads/2020/08/Reach-Havila-Subsea.jpg",
+   "date": "2026-12-22T18:00:00+00:00"
   },
   {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
+   "title": "Nam Cheong locks in up to 20 years of work for AHTS newbuild",
    "source": "Splash247",
-   "summary": "Knutsen NYK Offshore Tankers has returned with a 25% higher offer to take its New York-listed shuttle tanker arm private, nine months after its previous takeover attempt fell through. The joint venture between Trygve Seglem’s TS Shipping Invest and Japan’s NYK",
-   "img": "https://splash247.com/wp-content/uploads/2022/07/Ingrid-Knutsen.jpg",
-   "date": "2026-12-21T18:08:31+00:00"
+   "summary": "Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug",
+   "img": "https://splash247.com/wp-content/uploads/2025/04/Nam-Cheong-AHTS.jpg",
+   "date": "2026-12-22T17:23:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "BW Offshore buys out Macquarie in Barossa FPSO deal",
+   "source": "Splash247",
+   "summary": "Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie’s interest in the floating production unit serving Santos’ Barossa gas development off northern Australia. The acquisition will lift BW Offshore’s stake in the company owni",
+   "img": "https://splash247.com/wp-content/uploads/2026/09/FPSO-BW-Offshore-BW-Opal.jpg",
+   "date": "2026-12-22T17:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -246,54 +277,34 @@
    "date": "2026-12-17T19:14:00+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea 7 lines up 2028 campaign for North Sea oil and gas project",
-   "source": "Splash247",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Truer med retts‡sak – mener regjeringen presser på dem 2000 tam‡rein",
+   "source": "NRK Trøndelag",
+   "summary": "Ordfører i Tolga med kraftige utfall: – De følger ikke norsk lov, og det aksepterer vi ikke.",
    "img": "",
-   "date": "2026-12-18T07:21:17+00:00"
+   "date": "2026-12-22T17:47:26+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
-   "source": "Submarine Networks",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Full stans på Rørosbanen",
+   "source": "NRK Trøndelag",
+   "summary": "Et havarert lokomotiv påvirker reisen hjem til jul.",
    "img": "",
-   "date": "2026-12-17T05:43:48+00:00"
+   "date": "2026-12-22T16:51:33+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Shearwater wins additional 4D seismic work for TotalEnergies offshore Angola",
-   "source": "World Oil",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Bjørn Arild Gram: – Jeg er en person som liker å få til ting",
+   "source": "NRK Trøndelag",
+   "summary": "Sp-nestlederen stiller seg til disposisjon.",
    "img": "",
-   "date": "2026-12-17T22:46:04+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T22:22:11+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Namibia approaches a defining moment in its offshore oil development",
-   "source": "Oil & Gas 360",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T19:37:39+00:00"
+   "date": "2026-12-22T16:15:20+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -306,64 +317,44 @@
    "date": "2026-12-22T14:30:34+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Stor pågang for å få mat til jul: – Folk er gavmilde",
-   "source": "NRK Trøndelag",
-   "summary": "Givergleden er stor fra folk som gir penger til Frelsesarmeens julegryte. Det gjør det mulig å dele ut gavekort på mat denne uka.",
+   "title": "Endrar rutinar etter pakketjuveri i Froland",
+   "source": "NRK",
+   "summary": "Natt til søndag brøt tyver opp en kasse utenfor en bensinstasjon og stjal flere pakker. Nå skal pakkeleverandøren endre rutinene.",
    "img": "",
-   "date": "2026-12-22T14:14:43+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Vil gjennomføre nye avhør av Arne Bye",
-   "source": "NRK Trøndelag",
-   "summary": "Politiet ønsker å avhøre den tidligere kommuneoverlegen i Frosta på nyåret.",
-   "img": "",
-   "date": "2026-12-22T08:39:21+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Tidlig julegave fra Sametinget: Jon Daniel (21) får 50.000 kroner",
-   "source": "NRK Trøndelag",
-   "summary": "Den selvlærte håndverkeren Jon Daniel Jåma belønnes med Sametingets kulturstipend – en fin førjulspresang midt i en hektisk førjulstid med reindrift.",
-   "img": "",
-   "date": "2026-12-22T06:14:50+00:00"
+   "date": "2026-12-22T20:50:35+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Foreldre håper på løsning – nå inviterer NHO til nytt møte",
+   "title": "USA med store militærøvelser nær Cuba",
    "source": "NRK",
-   "summary": "NHO inviterer til nytt forhandlingsmøte i barnehagestreiken. Småbarnsforeldre håper på enighet før nyttår.",
+   "summary": "Cuba reagerer på amerikanske trusler og lover å svare på et eventuelt angrep med å lage et «helvete på jord».",
    "img": "",
-   "date": "2026-12-22T15:00:00+00:00"
+   "date": "2026-12-22T20:34:25+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Foreldre siktet for grov mishandling av et barn",
+   "title": "Hvor trygt sitter Eisenkot?",
    "source": "NRK",
-   "summary": "Politiet ble varslet av helsepersonell. – Det er en alvorlig sak som har høy prioritet, sier politiadvokat Marthe Johansen.",
+   "summary": "Samtidig som politiske motstandere prøver å styrte ham, drar Gadi Eisenkot for å møte Trump. Det kan hjelpe den ferske statsministeren.",
    "img": "",
-   "date": "2026-12-22T14:44:58+00:00"
+   "date": "2026-12-22T20:32:48+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Ødela fire hønsehaukreir - nå er hogstselskapet dømt",
+   "title": "Blodpris på multer – klimaendringer gir færre bær",
    "source": "NRK",
-   "summary": "Må betale 1,5 millioner kroner i bot, men Økokrim mener det burde vært mer.",
+   "summary": "Om du ikke allerede har sikret deg «skogens gull» kan multekremen bli kostbar.",
    "img": "",
-   "date": "2026-12-22T13:32:44+00:00"
+   "date": "2026-12-22T19:42:09+00:00"
   }
  ]
 }
