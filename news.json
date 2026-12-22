@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-22T01:41:29.995258+00:00",
+ "updated": "2026-12-22T07:57:19.251864+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "BW Offshore: Increases ownership in BW Opal to 75%",
+   "source": "BW Offshore Limited",
+   "summary": "Increases ownership in BW Opal to 75% BW Offshore Limited (\"BW Offshore\") has agreed, through its subsidiary BW Offshore Holdings Pte. Ltd., to acquire a further 24% shareholding in BW Offshore Aus-JV Pte. Ltd.",
+   "img": "",
+   "date": "2026-12-22T06:30:01.194Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -74,16 +84,6 @@
    "summary": "DOF Group ASA (\"DOF\") is pleased to announce that it has ordered a vertical lay system (\"VLS\") from Huisman Equipment.",
    "img": "",
    "date": "2026-12-17T12:20:22.778Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "NOTIFICATION OF MAJOR HOLDINGS",
-   "source": "Borr Drilling Limited",
-   "summary": "Please see attachment on www.newsweb.no",
-   "img": "",
-   "date": "2026-12-16T07:09:16.660Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -189,11 +189,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
+   "title": "Equinor advances Wisting FPSO, Barents Sea gas export plans",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-18T03:52:12+00:00"
+   "date": "2026-12-18T18:27:49+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -279,6 +279,16 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Tidlig julegave fra Sametinget: Jon Daniel (21) får 50.000 kroner",
+   "source": "NRK Trøndelag",
+   "summary": "Den selvlærte håndverkeren Jon Daniel Jåma belønnes med Sametingets kulturstipend – en fin førjulspresang midt i en hektisk førjulstid med reindrift.",
+   "img": "",
+   "date": "2026-12-22T06:14:50+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Nå blir det storfilm på Stiklestad",
    "source": "NRK Trøndelag",
    "summary": "Det så lenge ut til at storfilmen om Olav den hellige måtte spilles inn i Latvia. Nå er det klart at filmen «Stiklestad» skal spilles inn i Trøndelag.",
@@ -306,54 +316,44 @@
    "date": "2026-12-21T11:43:56+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Varslar permittering av tilsette etter brannen i Trondheim Spektrum",
-   "source": "NRK Trøndelag",
-   "summary": "Konsernet håpar å kunne ta delar av anlegget i bruk igjen i april.",
+   "title": "Utsatt for grov vold fra elev – opplevde å få munnkurv",
+   "source": "NRK",
+   "summary": "Den unge lærer-assistenten ble slått av en elev i skolegården. Etter volden spontanaborterte hun.",
    "img": "",
-   "date": "2026-12-21T11:35:58+00:00"
+   "date": "2026-12-22T05:48:01+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Brukar millionar på fosterheimar – Barneombodet meiner kommunane tenkjer kortsiktig",
+   "title": "Israels øverste diplomat i Norge: – Norges ansvar å bedre forholdet",
    "source": "NRK",
-   "summary": "Utgifter til barnevernstiltak skyter i været. Barneombudet mener kutt i forebygging rammer både utsatte barn og kommunenes egen økonomi.",
+   "summary": "«Stopp praten om sanksjoner og gå videre», er beskjeden fra toppdiplomaten Eytan Halon.",
    "img": "",
-   "date": "2026-12-21T22:49:15+00:00"
+   "date": "2026-12-21T22:04:08+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "VAR-drama: Tomålsscoreren så rødt, men slapp unna",
+   "title": "Mener Kenya ikke burde fått VM: – Veldig, veldig merkelig",
    "source": "NRK",
-   "summary": "Én utvisning, et rødt kort som ble trukket tilbake og to offside-mål.",
+   "summary": "Bare den siste drøye måneden er det blitt kjent at fem kenyanske løpere er utestengt i til sammen 23 år for brudd på dopingreglene. I 2029 skal landet være vertskap for friidretts-VM.",
    "img": "",
-   "date": "2026-12-21T21:58:50+00:00"
+   "date": "2026-12-22T04:24:14+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Norsk oppdagelse med i ny BBC-serie",
+   "title": "Fire av ti i nord fryktar invasjon – ungdommen fryktar noko heilt anna",
    "source": "NRK",
-   "summary": "Forskere ved UiT Norges Arktiske Universitet har funnet en gjørmevulkan på 400 meters dyp. Nå blir den sjeldne oppdagelsen presentert i BBCs nye naturserie Blue Planet III.",
+   "summary": "15-åringen Mille Nyhagen fryktar heller cyberangrep – og får full støtte frå forskar.",
    "img": "",
-   "date": "2026-12-21T21:45:59+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Reagerer på at kongehuset visste at Høiby skulle pågripes",
-   "source": "NRK",
-   "summary": "Før Marius Borg Høiby skulle pågripes i august 2024, visste både han, kronprinsparet og hoffet at det skulle skje. Det reagerer kommentatorer på.",
-   "img": "",
-   "date": "2026-12-21T20:31:30+00:00"
+   "date": "2026-12-22T04:20:58+00:00"
   }
  ]
 }
