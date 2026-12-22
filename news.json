@@ -1,10 +1,50 @@
 {
- "updated": "2026-12-22T07:57:19.251864+00:00",
+ "updated": "2026-12-22T15:30:28.138158+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Subsea 7 - Proposed Divestment of Seven Borealis",
+   "source": "Subsea 7 S.A.",
+   "summary": "Luxembourg - 22 December 2026 - Subsea 7 S.A. (Oslo Børs: SUBC, ADR: SUBCY) today announced that it has agreed to sell Seven Borealis to Allseas for $260 million.",
+   "img": "",
+   "date": "2026-12-22T12:40:07.508Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Havila Shipping ASA: Sale of Vessel, Redemption of Bond Loan and Partial Settlement in Connection with Bank Litigation",
+   "source": "Havila Shipping ASA",
+   "summary": "Havila Shipping ASA has today sold the subsea vessel Havila Subsea to a company owned by Havila Holding AS. The transaction has been carried out on arm's length terms, with independent external valuations forming the basis for determining the purchase price.",
+   "img": "",
+   "date": "2026-12-22T11:38:07.783Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Havila Shipping ASA: Salg av fartøy, innløsning av obligasjonslån og delvis oppgjør knyttet til tvistesaken med banker",
+   "source": "Havila Shipping ASA",
+   "summary": "Havila Shipping ASA har i dag solgt subsea fartøyet Havila Subsea til selskap eiet av Havila Holding AS. Transaksjonen er gjort på markedsmessige betingelser hvor eksterne verdivurderinger er lagt til grunn for verdifastsettelsen.",
+   "img": "",
+   "date": "2026-12-22T11:38:07.719Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Solstad Offshore ASA - Agreement for refinancing of the group's debt and financing of CSV Normand Maximus",
+   "source": "Solstad Offshore ASA",
+   "summary": "Skudeneshavn, 22 December 2026 Solstad Offshore ASA (\"Solstad Offshore\" or the \"Company\") is pleased to announce the signing of USD 230 million senior secured term loan facilities (the \"Term Loans\") and a USD 20 million revolving credit facility (the \"RCF\").",
+   "img": "",
+   "date": "2026-12-22T10:48:10.147Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -64,26 +104,6 @@
    "summary": "THIS ANNOUNCEMENT IS NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, DIRECTLY OR INDIRECTLY, IN CANADA, JAPAN, HONG KONG, SOUTH AFRICA, AUSTRALIA, NEW ZEALAND, THE UNITED STATES, OR ANY OTHER JURISDICTION IN WHICH SUCH RELEASE, PUBLICATION OR DISTRIBUTION WOULD …",
    "img": "",
    "date": "2026-12-18T18:14:16.620Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "NOL: Last day of the Subscription Period of the Subsequent Offering",
-   "source": "Northern Ocean Ltd.",
-   "summary": "THIS ANNOUNCEMENT IS NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, DIRECTLY OR INDIRECTLY, IN CANADA, JAPAN, HONG KONG, SOUTH AFRICA, AUSTRALIA, NEW ZEALAND, THE UNITED STATES, OR ANY OTHER JURISDICTION IN WHICH SUCH RELEASE, PUBLICATION OR DISTRIBUTION WOULD …",
-   "img": "",
-   "date": "2026-12-18T06:55:00.000Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "DOF Group ASA - Orders VLS to enhance capabilities for SURF projects",
-   "source": "DOF Group ASA",
-   "summary": "DOF Group ASA (\"DOF\") is pleased to announce that it has ordered a vertical lay system (\"VLS\") from Huisman Equipment.",
-   "img": "",
-   "date": "2026-12-17T12:20:22.778Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -166,6 +186,16 @@
    "date": "2026-12-04T20:46:33+00:00"
   },
   {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "DOF lands major North Sea decommissioning deal with TAQA",
+   "source": "Splash247",
+   "summary": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhab",
+   "img": "https://splash247.com/wp-content/uploads/2023/07/Cormorant-Alpha-TAQA.jpg",
+   "date": "2026-12-22T08:09:53+00:00"
+  },
+  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
@@ -189,11 +219,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Equinor advances Wisting FPSO, Barents Sea gas export plans",
+   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-18T18:27:49+00:00"
+   "date": "2026-12-18T03:52:12+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -219,21 +249,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "All systems go for Equinor’s drilling ops in North Sea",
-   "source": "Offshore Energy",
+   "title": "Subsea 7 lines up 2028 campaign for North Sea oil and gas project",
+   "source": "Splash247",
    "summary": "",
    "img": "",
-   "date": "2026-12-15T11:01:18+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "25 students complete Subsea Engineering Program in Namibia",
-   "source": "TechnipFMC plc",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-15T15:28:36+00:00"
+   "date": "2026-12-18T07:21:17+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -244,6 +264,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-17T05:43:48+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater wins additional 4D seismic work for TotalEnergies offshore Angola",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T22:46:04+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -266,14 +296,34 @@
    "date": "2026-12-17T19:37:39+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Shearwater Wins Additional 4D Seismic Campaign Offshore Angola For TotalEnergies",
-   "source": "Ocean News & Technology",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Satte livet på vent for å bli gravid: – Alt raknet",
+   "source": "NRK Trøndelag",
+   "summary": "I årevis styrte det sterke barneønsket alle valgene Mari Fevaag Heger tok. Først etter en spontanabort skjønte hun at en positiv test ikke kom til å fikse alt.",
    "img": "",
-   "date": "2026-12-17T14:30:58+00:00"
+   "date": "2026-12-22T14:30:34+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Stor pågang for å få mat til jul: – Folk er gavmilde",
+   "source": "NRK Trøndelag",
+   "summary": "Givergleden er stor fra folk som gir penger til Frelsesarmeens julegryte. Det gjør det mulig å dele ut gavekort på mat denne uka.",
+   "img": "",
+   "date": "2026-12-22T14:14:43+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Vil gjennomføre nye avhør av Arne Bye",
+   "source": "NRK Trøndelag",
+   "summary": "Politiet ønsker å avhøre den tidligere kommuneoverlegen i Frosta på nyåret.",
+   "img": "",
+   "date": "2026-12-22T08:39:21+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -286,74 +336,34 @@
    "date": "2026-12-22T06:14:50+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Nå blir det storfilm på Stiklestad",
-   "source": "NRK Trøndelag",
-   "summary": "Det så lenge ut til at storfilmen om Olav den hellige måtte spilles inn i Latvia. Nå er det klart at filmen «Stiklestad» skal spilles inn i Trøndelag.",
+   "title": "Foreldre håper på løsning – nå inviterer NHO til nytt møte",
+   "source": "NRK",
+   "summary": "NHO inviterer til nytt forhandlingsmøte i barnehagestreiken. Småbarnsforeldre håper på enighet før nyttår.",
    "img": "",
-   "date": "2026-12-21T20:10:41+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "– Eg skal berre liggje på koia og fyre i omnen og drikke god kaffi",
-   "source": "NRK Trøndelag",
-   "summary": "Medan du ser på han på TV, ser Jens Kvernmo berre til hundane langt inne på fjellet i jula.",
-   "img": "",
-   "date": "2026-12-21T16:36:41+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Kommuner bruker millioner på å sparke toppsjefer: – Ellevill utvikling",
-   "source": "NRK Trøndelag",
-   "summary": "Mens stortingspolitikere får etterlønnen avkortet krone for krone mot ny inntekt, viser en fersk NRK-kartlegging at kommunetopper går rett inn i ny direktørjobb med full etterlønn.",
-   "img": "",
-   "date": "2026-12-21T11:43:56+00:00"
+   "date": "2026-12-22T15:00:00+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Utsatt for grov vold fra elev – opplevde å få munnkurv",
+   "title": "Foreldre siktet for grov mishandling av et barn",
    "source": "NRK",
-   "summary": "Den unge lærer-assistenten ble slått av en elev i skolegården. Etter volden spontanaborterte hun.",
+   "summary": "Politiet ble varslet av helsepersonell. – Det er en alvorlig sak som har høy prioritet, sier politiadvokat Marthe Johansen.",
    "img": "",
-   "date": "2026-12-22T05:48:01+00:00"
+   "date": "2026-12-22T14:44:58+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Israels øverste diplomat i Norge: – Norges ansvar å bedre forholdet",
+   "title": "Ødela fire hønsehaukreir - nå er hogstselskapet dømt",
    "source": "NRK",
-   "summary": "«Stopp praten om sanksjoner og gå videre», er beskjeden fra toppdiplomaten Eytan Halon.",
+   "summary": "Må betale 1,5 millioner kroner i bot, men Økokrim mener det burde vært mer.",
    "img": "",
-   "date": "2026-12-21T22:04:08+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Mener Kenya ikke burde fått VM: – Veldig, veldig merkelig",
-   "source": "NRK",
-   "summary": "Bare den siste drøye måneden er det blitt kjent at fem kenyanske løpere er utestengt i til sammen 23 år for brudd på dopingreglene. I 2029 skal landet være vertskap for friidretts-VM.",
-   "img": "",
-   "date": "2026-12-22T04:24:14+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Fire av ti i nord fryktar invasjon – ungdommen fryktar noko heilt anna",
-   "source": "NRK",
-   "summary": "15-åringen Mille Nyhagen fryktar heller cyberangrep – og får full støtte frå forskar.",
-   "img": "",
-   "date": "2026-12-22T04:20:58+00:00"
+   "date": "2026-12-22T13:32:44+00:00"
   }
  ]
 }
