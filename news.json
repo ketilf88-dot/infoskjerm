@@ -1,11 +1,20 @@
 {
- "updated": "2026-12-21T19:26:08.987926+00:00",
+ "updated": "2026-12-22T01:41:29.995258+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Subsea Norden"
+  "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Borr Drilling Limited - Notification of PDMR Transaction",
+   "source": "Borr Drilling Limited",
+   "summary": "Hamilton, Bermuda, December 21, 2026 - Borr Drilling Limited (NYSE and OSE: BORR) (the \"Company\") has received notification of a transaction in its securities related to Mr.",
+   "img": "",
+   "date": "2026-12-21T22:19:51.235Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -167,6 +176,56 @@
    "date": "2026-12-21T18:08:31+00:00"
   },
   {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
+   "source": "EnergyNow.com",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T23:22:45+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T03:52:12+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "source": "AP News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T14:09:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Subsea 7 S.A. (SUBC) Wins $50M–$150M North Sea Contract",
+   "source": "TradingView",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T19:14:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "All systems go for Equinor’s drilling ops in North Sea",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-15T11:01:18+00:00"
+  },
+  {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
@@ -190,16 +249,6 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Shearwater wins additional 4D seismic work for TotalEnergies offshore Angola",
-   "source": "World Oil",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T22:46:04+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
    "source": "Offshore Magazine",
    "summary": "",
@@ -215,6 +264,26 @@
    "summary": "",
    "img": "",
    "date": "2026-12-17T19:37:39+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater Wins Additional 4D Seismic Campaign Offshore Angola For TotalEnergies",
+   "source": "Ocean News & Technology",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T14:30:58+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Nå blir det storfilm på Stiklestad",
+   "source": "NRK Trøndelag",
+   "summary": "Det så lenge ut til at storfilmen om Olav den hellige måtte spilles inn i Latvia. Nå er det klart at filmen «Stiklestad» skal spilles inn i Trøndelag.",
+   "img": "",
+   "date": "2026-12-21T20:10:41+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -247,54 +316,44 @@
    "date": "2026-12-21T11:35:58+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Fekk førarkortet beslaglagt etter ho snudde i 110-sone: – Kjennest som eit overgrep",
-   "source": "NRK Trøndelag",
-   "summary": "Kvinna i 40-åra meiner det er dårleg skilting og belysing som er grunnen til at fleire har snudd i den nye tunnelen på E6.",
+   "title": "Brukar millionar på fosterheimar – Barneombodet meiner kommunane tenkjer kortsiktig",
+   "source": "NRK",
+   "summary": "Utgifter til barnevernstiltak skyter i været. Barneombudet mener kutt i forebygging rammer både utsatte barn og kommunenes egen økonomi.",
    "img": "",
-   "date": "2026-12-21T10:32:44+00:00"
+   "date": "2026-12-21T22:49:15+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Sjakksjef i kjempetrøbbel: – Svært alvorleg",
+   "title": "VAR-drama: Tomålsscoreren så rødt, men slapp unna",
    "source": "NRK",
-   "summary": "Mangemilliardæren er saksøkt for gigantisk svindel. Magnus Carlsens trenar meiner det skadar sporten.",
+   "summary": "Én utvisning, et rødt kort som ble trukket tilbake og to offside-mål.",
    "img": "",
-   "date": "2026-12-21T19:20:01+00:00"
+   "date": "2026-12-21T21:58:50+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Barn alvorlig skadet etter trafikkulykke på E18",
+   "title": "Norsk oppdagelse med i ny BBC-serie",
    "source": "NRK",
-   "summary": "Syv personer var involvert i ulykken.",
+   "summary": "Forskere ved UiT Norges Arktiske Universitet har funnet en gjørmevulkan på 400 meters dyp. Nå blir den sjeldne oppdagelsen presentert i BBCs nye naturserie Blue Planet III.",
    "img": "",
-   "date": "2026-12-21T19:12:14+00:00"
+   "date": "2026-12-21T21:45:59+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Myhre etter at HamKam reddet plassen: – Mye følelser",
+   "title": "Reagerer på at kongehuset visste at Høiby skulle pågripes",
    "source": "NRK",
-   "summary": "Kongsvinger mislyktes i kvalifiseringen for femte gang på rad. HamKam skal spille i Eliteserien 2027 for sjette strake året.",
+   "summary": "Før Marius Borg Høiby skulle pågripes i august 2024, visste både han, kronprinsparet og hoffet at det skulle skje. Det reagerer kommentatorer på.",
    "img": "",
-   "date": "2026-12-21T18:58:10+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "– Ei av dei mørkaste tidene i Sveio si historie",
-   "source": "NRK",
-   "summary": "Minneord og eitt minutt stille opna det første kommunestyremøtet etter at lokalpolitikar Leif Tore Haukås (Frp) blei drepen.",
-   "img": "",
-   "date": "2026-12-21T18:30:22+00:00"
+   "date": "2026-12-21T20:31:30+00:00"
   }
  ]
 }
