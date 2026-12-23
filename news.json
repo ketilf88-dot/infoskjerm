@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-23T07:30:17.227119+00:00",
+ "updated": "2026-12-23T15:05:57.824181+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247",
+  "Subsea Norden"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "NOL: New share capital registered",
+   "source": "Northern Ocean Ltd.",
+   "summary": "Reference is made to the stock exchange announcement made by Northern Ocean Ltd. (\"NOL\") on 18 December 2026 regarding the final results of a subsequent offering of 2,280,302 offer shares (the \"Offer Shares\") at a subscription price of NOK 6.50 per share (the …",
+   "img": "",
+   "date": "2026-12-23T11:40:26.338Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -96,16 +108,6 @@
    "date": "2026-12-21T22:19:51.235Z"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "DOF Group ASA - Awarded major decommissioning contract by TAQA in the UK North Sea",
-   "source": "DOF Group ASA",
-   "summary": "DOF Group ASA (\"DOF\") is pleased to announce that it has, through its wholly owned subsidiary DOF Subsea UK Limited, been awarded a major contract by TAQA BRATANI LIMITED for its Subsea Infrastructure Removal, Disposal and Remediation Activities (SIR) project …",
-   "img": "",
-   "date": "2026-12-21T14:07:11.180Z"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -186,96 +188,6 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
-   "source": "Splash247",
-   "summary": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a",
-   "img": "https://splash247.com/wp-content/uploads/2021/07/Seven-Borealis-Subsea-7.jpg",
-   "date": "2026-12-22T19:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Solstad wraps up $250m financing deal covering flagship CSV",
-   "source": "Splash247",
-   "summary": "Norwegian offshore vessel owner Solstad Offshore has secured a $250m financing package covering the refinancing of existing debt and the acquisition of the large construction support vessel Normand Maximus. The Oslo-listed outfit has signed up for $230m in sen",
-   "img": "https://splash247.com/wp-content/uploads/2022/09/Normand-Maximus.jpg",
-   "date": "2026-12-22T18:27:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Havila Shipping sells subsea vessel to tackle debt",
-   "source": "Splash247",
-   "summary": "Norwegian offshore vessel owner Havila Shipping has sold one of its subsea vessels to a company controlled by its parent, Havila Holding, ahead of a bond repayment deadline later this month. The Oslo-listed company has offloaded the 2011-built Havila Subsea in",
-   "img": "https://splash247.com/wp-content/uploads/2020/08/Reach-Havila-Subsea.jpg",
-   "date": "2026-12-22T18:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Nam Cheong locks in up to 20 years of work for AHTS newbuild",
-   "source": "Splash247",
-   "summary": "Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug",
-   "img": "https://splash247.com/wp-content/uploads/2025/04/Nam-Cheong-AHTS.jpg",
-   "date": "2026-12-22T17:23:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "BW Offshore buys out Macquarie in Barossa FPSO deal",
-   "source": "Splash247",
-   "summary": "Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie’s interest in the floating production unit serving Santos’ Barossa gas development off northern Australia. The acquisition will lift BW Offshore’s stake in the company owni",
-   "img": "https://splash247.com/wp-content/uploads/2026/09/FPSO-BW-Offshore-BW-Opal.jpg",
-   "date": "2026-12-22T17:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
-   "source": "EnergyNow.com",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-22T18:38:04+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T03:52:12+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "AP News",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T14:09:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea 7 S.A. (SUBC) Wins $50M–$150M North Sea Contract",
-   "source": "TradingView",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T19:14:00+00:00"
-  },
-  {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
@@ -289,11 +201,11 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
+   "title": "TotalEnergies advances Mopane drilling as exploration expands offshore Namibia",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-17T22:22:11+00:00"
+   "date": "2026-12-16T21:16:58+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -319,11 +231,31 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Google announces new subsea cable 'Equiano', connecting Africa and Europe",
-   "source": "Yeni Safak English",
+   "title": "Six Weeks That Will Decide Namibia's Oil Future",
+   "source": "Yahoo Finance",
    "summary": "",
    "img": "",
-   "date": "2026-12-20T05:49:37+00:00"
+   "date": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Person klemt mellom to bilar i Overhalla",
+   "source": "NRK Trøndelag",
+   "summary": "Nødetatane er på staden.",
+   "img": "",
+   "date": "2026-12-23T12:49:37+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Kripos avslørte barnefar – dømd til fengsel for valdtekt av sitt eige barn",
+   "source": "NRK Trøndelag",
+   "summary": "Mannen forklarte at han ikkje klarte å gjennomføre overgrepet han forsøkte på. Retten meiner likevel han er skuldig i grov valdtekt.",
+   "img": "",
+   "date": "2026-12-23T10:58:04+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -346,64 +278,44 @@
    "date": "2026-12-22T17:47:26+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Full stans på Rørosbanen",
-   "source": "NRK Trøndelag",
-   "summary": "Et havarert lokomotiv påvirker reisen hjem til jul.",
+   "title": "Supermåne og nordlys på julaften",
+   "source": "NRK",
+   "summary": "Natt til julaften kan julenissen og reinsdyrene få et spektakulært følge på himmelen når de gjør seg klare til å dele ut pakker.",
    "img": "",
-   "date": "2026-12-22T16:51:33+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Bjørn Arild Gram: – Jeg er en person som liker å få til ting",
-   "source": "NRK Trøndelag",
-   "summary": "Sp-nestlederen stiller seg til disposisjon.",
-   "img": "",
-   "date": "2026-12-22T16:15:20+00:00"
+   "date": "2026-12-23T14:58:39+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+   "title": "Oslo-politiet: «Sterk bekymring» for politiets behandling av Høiby",
    "source": "NRK",
-   "summary": "Flere har forsøkt og mislyktes. Likevel vil norgesrekordholder Amanda Frøynes forsøke å revolusjonere idretten med et plaster på overarmen.",
-   "img": "https://gfx.nrk.no/1zFE5t1esrznAGVCe6urFg0qE441KIFUjRFZCshPxKew.jpg",
-   "date": "2026-12-23T04:29:21+00:00"
+   "summary": "I et brev til PST skrev politiet at de mente en rekke tjenestepersoner kunne ha utført tjenesten på en måte som «i beste fall er usaklig og partisk».",
+   "img": "",
+   "date": "2026-12-23T14:11:27+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Fornøyde turister i regntunge Oslo",
+   "title": "Dronningen uteblir fra julegudstjeneste",
    "source": "NRK",
-   "summary": "Like før julaften er snøen borte og paraplyene oppe i hovedstaden.",
+   "summary": "Dronning Mette Marit deltar likevel ikke under julegudstjenesten i Asker kirke julaften. I dronningens kalender stod det inntil nylig oppført at hun skulle delta på gudstjenesten sammen med resten av kongefamilien. Slottet vil ikke kommentere saken overfor NRK",
    "img": "",
-   "date": "2026-12-23T04:26:59+00:00"
+   "date": "2026-12-23T13:53:09+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Clint Eastwood (96) er død: – Jobbet til siste slutt",
+   "title": "Kommentar: Verdens barskeste mann er død",
    "source": "NRK",
-   "summary": "Westernlegenden slo igjennom på 60-tallet og har spilt i mer enn 70 filmer.",
+   "summary": "Clint Eastwood ble selve symbolet på en tradisjonell, tøff maskulinitet.",
    "img": "",
-   "date": "2026-12-23T01:45:03+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
-   "source": "NRK",
-   "summary": "USAs president Donald Trump møtte i natt Israels nye statsminister Gadi Eisenkot for første gang.",
-   "img": "",
-   "date": "2026-12-23T00:00:55+00:00"
+   "date": "2026-12-23T13:06:35+00:00"
   }
  ]
 }
