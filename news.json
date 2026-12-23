@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-23T01:18:57.955487+00:00",
+ "updated": "2026-12-23T07:30:17.227119+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Solstad Maritime ASA - Contract extension for CSV Normand Subsea",
+   "source": "Solstad Maritime ASA",
+   "summary": "Solstad Maritime ASA (\"SOMA\") is pleased to announce that Subsea7 has declared a 1-year option for Normand Subsea, extending the firm contract period until the end of 2028. The contract has two remaining 1-year options.",
+   "img": "",
+   "date": "2026-12-23T07:30:08.792Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -94,16 +104,6 @@
    "summary": "DOF Group ASA (\"DOF\") is pleased to announce that it has, through its wholly owned subsidiary DOF Subsea UK Limited, been awarded a major contract by TAQA BRATANI LIMITED for its Subsea Infrastructure Removal, Disposal and Remediation Activities (SIR) project …",
    "img": "",
    "date": "2026-12-21T14:07:11.180Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Aker Solutions ASA: Reporting of transactions made by persons discharging managerial responsibilities",
-   "source": "Aker Solutions ASA",
-   "summary": "21 December 2026 - Aker Solutions ASA (\"Aker Solutions\") has today allocated shares to primary insiders participating in the company's employee share purchase program for 2026.",
-   "img": "",
-   "date": "2026-12-21T12:17:38.268Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -243,7 +243,7 @@
    "source": "EnergyNow.com",
    "summary": "",
    "img": "",
-   "date": "2026-12-17T23:22:45+00:00"
+   "date": "2026-12-22T18:38:04+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -369,31 +369,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Trump tok imot Israels nye statsminister: – Opp til han hva som skjer med Hamas",
+   "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
    "source": "NRK",
-   "summary": "USAs president Donald Trump tok tirsdag kveld imot Israels nye statsminister Gadi Eisenkot på Mar-a-Lago.",
+   "summary": "Flere har forsøkt og mislyktes. Likevel vil norgesrekordholder Amanda Frøynes forsøke å revolusjonere idretten med et plaster på overarmen.",
+   "img": "https://gfx.nrk.no/1zFE5t1esrznAGVCe6urFg0qE441KIFUjRFZCshPxKew.jpg",
+   "date": "2026-12-23T04:29:21+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Fornøyde turister i regntunge Oslo",
+   "source": "NRK",
+   "summary": "Like før julaften er snøen borte og paraplyene oppe i hovedstaden.",
+   "img": "",
+   "date": "2026-12-23T04:26:59+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Clint Eastwood (96) er død: – Jobbet til siste slutt",
+   "source": "NRK",
+   "summary": "Westernlegenden slo igjennom på 60-tallet og har spilt i mer enn 70 filmer.",
+   "img": "",
+   "date": "2026-12-23T01:45:03+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
+   "source": "NRK",
+   "summary": "USAs president Donald Trump møtte i natt Israels nye statsminister Gadi Eisenkot for første gang.",
    "img": "",
    "date": "2026-12-23T00:00:55+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Endrar rutinar etter pakketjuveri i Froland",
-   "source": "NRK",
-   "summary": "Natt til søndag brøt tyver opp en kasse utenfor en bensinstasjon og stjal flere pakker. Nå skal pakkeleverandøren endre rutinene.",
-   "img": "",
-   "date": "2026-12-22T20:50:35+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "USA med store militærøvelser nær Cuba",
-   "source": "NRK",
-   "summary": "Cuba reagerer på amerikanske trusler og lover å svare på et eventuelt angrep med å lage et «helvete på jord».",
-   "img": "",
-   "date": "2026-12-22T20:34:25+00:00"
   }
  ]
 }
