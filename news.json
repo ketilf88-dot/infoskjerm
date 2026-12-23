@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-23T15:05:57.824181+00:00",
+ "updated": "2026-12-23T20:38:06.002696+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247",
-  "Subsea Norden"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -188,6 +186,86 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "US slashes offshore decom guarantees by $6.2bn",
+   "source": "Splash247",
+   "summary": "The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain ",
+   "img": "https://splash247.com/wp-content/uploads/2025/01/Donald-Trump-signing.jpg",
+   "date": "2026-12-23T08:57:14+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Subsea 7 keeps Solstad CSV busy through 2028",
+   "source": "Splash247",
+   "summary": "Norwegian offshore vessel owner Solstad Maritime has secured another year of employment for its construction support vessel Normand Subsea with long-standing client Subsea 7. The offshore engineering and construction giant has exercised a one-year option, exte",
+   "img": "https://splash247.com/wp-content/uploads/2025/03/Normand_Subsea-Subsea7.jpg",
+   "date": "2026-12-23T08:30:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "DeepOcean bags US Gulf installation job",
+   "source": "Splash247",
+   "summary": "Norwegian subsea contractor DeepOcean has lined up Østensjø Rederi’s Edda Freya for a new installation campaign at a platform in the US Gulf of Mexico. An unnamed oil major has hired DeepOcean to install two dynamic umbilicals, each around 6 km long, along wit",
+   "img": "https://splash247.com/wp-content/uploads/2023/08/Edda-Freya.jpg",
+   "date": "2026-12-23T08:25:19+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "NCT Offshore orders two cablelayers at Vard for over $320m",
+   "source": "Splash247",
+   "summary": "Danish owner NCT Offshore has returned to Fincantieri-owned Vard for a pair of fibre-optic cablelaying vessels in a deal worth more than €300m ($320.7m). The first ship is due to be delivered from Norway in the second quarter of 2029, followed by its sister fr",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/NCT-Offshore-cable-layer.jpg",
+   "date": "2026-12-23T08:19:37+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "DOF wins major TAQA UK North Sea subsea decommissioning contract",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-22T17:37:50+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
+   "source": "EnergyNow.com",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-22T18:38:04+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Equinor advances Wisting FPSO, Barents Sea gas export plans",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T18:27:49+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "source": "AP News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T14:09:00+00:00"
+  },
+  {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
@@ -211,6 +289,16 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
+   "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
+   "source": "Oil & Gas Journal",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-23T18:32:06+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
    "title": "Namibia approaches a defining moment in its offshore oil development",
    "source": "Oil & Gas 360",
    "summary": "",
@@ -228,14 +316,14 @@
    "date": "2026-12-17T14:30:58+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Six Weeks That Will Decide Namibia's Oil Future",
-   "source": "Yahoo Finance",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Ringer rundt til foreldre etter mistenkelege Vipps-betalingar",
+   "source": "NRK Trøndelag",
+   "summary": "Titals foreldre har fått ein spesiell førjuls-telefon etter at barna deira dukka opp i betalingshistorikken til narkotika-sikta.",
    "img": "",
-   "date": "2026-12-17T00:00:00+00:00"
+   "date": "2026-12-23T17:52:14+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -243,7 +331,7 @@
    "weight": 1,
    "title": "Person klemt mellom to bilar i Overhalla",
    "source": "NRK Trøndelag",
-   "summary": "Nødetatane er på staden.",
+   "summary": "En mann kom i klem mellom to biler onsdag.",
    "img": "",
    "date": "2026-12-23T12:49:37+00:00"
   },
@@ -268,54 +356,44 @@
    "date": "2026-12-22T21:39:47+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Truer med retts‡sak – mener regjeringen presser på dem 2000 tam‡rein",
-   "source": "NRK Trøndelag",
-   "summary": "Ordfører i Tolga med kraftige utfall: – De følger ikke norsk lov, og det aksepterer vi ikke.",
-   "img": "",
-   "date": "2026-12-22T17:47:26+00:00"
+   "title": "Haaland overrasket med julegaver: – Sjokk",
+   "source": "NRK",
+   "summary": "Erling Braut Haaland inntok rollen som julenisse da han dro hjem til Bryne. Både kinarestauranten Wen Hua House og gatekjøkkenet Yummy Time ble overrasket med signerte gaver.",
+   "img": "https://gfx.nrk.no/suiFzZMnQcd8jSRor5kFDgsxtJlfeXImv0qO97H3sHug.jpg",
+   "date": "2026-12-23T19:59:12+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Supermåne og nordlys på julaften",
+   "title": "Fly måtte bråbremse under takeoff: – Hørte et stort «boom»",
    "source": "NRK",
-   "summary": "Natt til julaften kan julenissen og reinsdyrene få et spektakulært følge på himmelen når de gjør seg klare til å dele ut pakker.",
+   "summary": "Flyet måtte bråbremse på rullebanen, opplyser Avinor. Passasjerer om bord beskriver en eksplosjon i en motor.",
    "img": "",
-   "date": "2026-12-23T14:58:39+00:00"
+   "date": "2026-12-23T19:45:27+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Oslo-politiet: «Sterk bekymring» for politiets behandling av Høiby",
+   "title": "Julerush hos dyrlegene: – Magen var full av ledninger",
    "source": "NRK",
-   "summary": "I et brev til PST skrev politiet at de mente en rekke tjenestepersoner kunne ha utført tjenesten på en måte som «i beste fall er usaklig og partisk».",
-   "img": "",
-   "date": "2026-12-23T14:11:27+00:00"
+   "summary": "I jula er det travle dager hos veterinærene. If Dyrehjelp registrerte i fjor en økning på 600 prosent i antall dyr som får i seg ting de ikke tåler.",
+   "img": "https://gfx.nrk.no/ZDnMiIrZFfBWi8cttu1jKA-lSLBJNpTvNrN4dYlXwuOQ.jpg",
+   "date": "2026-12-23T19:55:28+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Dronningen uteblir fra julegudstjeneste",
+   "title": "Vold mot lærer i skolen ble ikke fulgt opp: – Det er bekymringsfullt",
    "source": "NRK",
-   "summary": "Dronning Mette Marit deltar likevel ikke under julegudstjenesten i Asker kirke julaften. I dronningens kalender stod det inntil nylig oppført at hun skulle delta på gudstjenesten sammen med resten av kongefamilien. Slottet vil ikke kommentere saken overfor NRK",
+   "summary": "I årevis har Stavanger kommune fått beskjed om å bedre rutiner for forebygging av vold og trusler i skolen. Nå avdekker en ny rapport alvorlig svikt ved enda en skole.",
    "img": "",
-   "date": "2026-12-23T13:53:09+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Kommentar: Verdens barskeste mann er død",
-   "source": "NRK",
-   "summary": "Clint Eastwood ble selve symbolet på en tradisjonell, tøff maskulinitet.",
-   "img": "",
-   "date": "2026-12-23T13:06:35+00:00"
+   "date": "2026-12-23T18:37:46+00:00"
   }
  ]
 }
