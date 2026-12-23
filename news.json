@@ -1,11 +1,20 @@
 {
- "updated": "2026-12-22T21:01:21.563210+00:00",
+ "updated": "2026-12-23T01:18:57.955487+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Subsea Afrika"
+  "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Archer Limited announces leadership change",
+   "source": "Archer Limited",
+   "summary": "Hamilton, Bermuda (December 22, 2026) Archer Limited (\"Archer\") and Dag Skindlo have agreed that Mr. Skindlo will step down as Chief Executive Officer (\"CEO\"), effective December 22, 2026.",
+   "img": "",
+   "date": "2026-12-22T21:22:24.664Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -97,14 +106,14 @@
    "date": "2026-12-21T12:17:38.268Z"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "OKEA ASA - Minutes of extraordinary general meeting",
-   "source": "OKEA ASA",
-   "summary": "(Trondheim, 21 December 2026) OKEA ASA (OSE: OKEA) On 21 December 2026 at 09:00 OKEA ASA held an extraordinary general meeting as a digital meeting with online participation.",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+   "source": "gCaptain Offshore",
+   "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
    "img": "",
-   "date": "2026-12-21T09:01:17.213Z"
+   "date": "2026-12-22T22:19:27+00:00"
   },
   {
    "tag": "Offshore · Globalt",
@@ -175,16 +184,6 @@
    "summary": "Norway will further restrict where oil companies can explore in the Arctic in future, under a fiscal budget deal the minority Labour government concluded on Monday with its partners to avoid a government collapse.",
    "img": "",
    "date": "2026-12-07T10:01:00+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-   "source": "gCaptain Offshore",
-   "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
-   "img": "",
-   "date": "2026-12-04T20:46:33+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -277,6 +276,66 @@
    "date": "2026-12-17T19:14:00+00:00"
   },
   {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
+   "source": "Submarine Networks",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T05:43:48+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T22:22:11+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Namibia approaches a defining moment in its offshore oil development",
+   "source": "Oil & Gas 360",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T19:37:39+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater Wins Additional 4D Seismic Campaign Offshore Angola For TotalEnergies",
+   "source": "Ocean News & Technology",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T14:30:58+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Google announces new subsea cable 'Equiano', connecting Africa and Europe",
+   "source": "Yeni Safak English",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-20T05:49:37+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Trondheim: Kvelte ekskjærasten til ho svima av tre gongar",
+   "source": "NRK Trøndelag",
+   "summary": "Ein mann i 20-åra er sikta for drapsforsøk og må bere omvendt valdsalarm og halde seg utanfor Trøndelag.",
+   "img": "",
+   "date": "2026-12-22T21:39:47+00:00"
+  },
+  {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
@@ -307,14 +366,14 @@
    "date": "2026-12-22T16:15:20+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Satte livet på vent for å bli gravid: – Alt raknet",
-   "source": "NRK Trøndelag",
-   "summary": "I årevis styrte det sterke barneønsket alle valgene Mari Fevaag Heger tok. Først etter en spontanabort skjønte hun at en positiv test ikke kom til å fikse alt.",
+   "title": "Trump tok imot Israels nye statsminister: – Opp til han hva som skjer med Hamas",
+   "source": "NRK",
+   "summary": "USAs president Donald Trump tok tirsdag kveld imot Israels nye statsminister Gadi Eisenkot på Mar-a-Lago.",
    "img": "",
-   "date": "2026-12-22T14:30:34+00:00"
+   "date": "2026-12-23T00:00:55+00:00"
   },
   {
    "tag": "Norge",
@@ -335,26 +394,6 @@
    "summary": "Cuba reagerer på amerikanske trusler og lover å svare på et eventuelt angrep med å lage et «helvete på jord».",
    "img": "",
    "date": "2026-12-22T20:34:25+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Hvor trygt sitter Eisenkot?",
-   "source": "NRK",
-   "summary": "Samtidig som politiske motstandere prøver å styrte ham, drar Gadi Eisenkot for å møte Trump. Det kan hjelpe den ferske statsministeren.",
-   "img": "",
-   "date": "2026-12-22T20:32:48+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Blodpris på multer – klimaendringer gir færre bær",
-   "source": "NRK",
-   "summary": "Om du ikke allerede har sikret deg «skogens gull» kan multekremen bli kostbar.",
-   "img": "",
-   "date": "2026-12-22T19:42:09+00:00"
   }
  ]
 }
