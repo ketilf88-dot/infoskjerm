@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:47:30.233162+00:00",
+ "updated": "2026-12-24T06:54:27.816879+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -239,16 +239,6 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Telecom Egypt Expands Sinai Subsea Mesh with Sharm El Sheikh–Ras Ghareb Cable Landings",
-   "source": "Submarine Networks",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T05:43:48+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
    "source": "Oil & Gas Journal",
    "summary": "",
@@ -286,6 +276,26 @@
    "date": "2026-12-17T14:30:58+00:00"
   },
   {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "KOIL Energy Bags Five-Year Subsea Equipment Supply Deal",
+   "source": "Marine Technology News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-21T13:55:58+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Ville lage eget brød til barnehagebarna: – Det skal smake godt og være sunt",
+   "source": "NRK Trøndelag",
+   "summary": "En idé fra en barnehageleder har blitt til et nytt brød for barnehager og skoler i Trondheim. Nå skal barna få sette sitt preg på brødet.",
+   "img": "",
+   "date": "2026-12-24T06:49:15+00:00"
+  },
+  {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
@@ -316,22 +326,12 @@
    "date": "2026-12-23T10:58:04+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Trondheim: Kvelte ekskjærasten til ho svima av tre gongar",
-   "source": "NRK Trøndelag",
-   "summary": "Ein mann i 20-åra er sikta for drapsforsøk og må bere omvendt valdsalarm og halde seg utanfor Trøndelag.",
-   "img": "",
-   "date": "2026-12-22T21:39:47+00:00"
-  },
-  {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Megaflis ramma av datainnbrot, melder Bergensavisen",
+   "title": "Coop og Megaflis ramma av datainnbrot",
    "source": "NRK",
-   "summary": "Megaflis har informert kundane sine om at hackarar kan ha fått tilgang til opplysningar via ein underleverandør.",
+   "summary": "Selskapa har informert kundane sine om at hackarar kan ha fått tilgang til opplysningar via ein underleverandør.",
    "img": "",
    "date": "2026-12-24T00:32:37+00:00"
   },
