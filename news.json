@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:38:06.002696+00:00",
+ "updated": "2026-12-24T00:47:30.233162+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -198,36 +198,6 @@
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
-   "weight": 2,
-   "title": "Subsea 7 keeps Solstad CSV busy through 2028",
-   "source": "Splash247",
-   "summary": "Norwegian offshore vessel owner Solstad Maritime has secured another year of employment for its construction support vessel Normand Subsea with long-standing client Subsea 7. The offshore engineering and construction giant has exercised a one-year option, exte",
-   "img": "https://splash247.com/wp-content/uploads/2025/03/Normand_Subsea-Subsea7.jpg",
-   "date": "2026-12-23T08:30:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "DeepOcean bags US Gulf installation job",
-   "source": "Splash247",
-   "summary": "Norwegian subsea contractor DeepOcean has lined up Østensjø Rederi’s Edda Freya for a new installation campaign at a platform in the US Gulf of Mexico. An unnamed oil major has hired DeepOcean to install two dynamic umbilicals, each around 6 km long, along wit",
-   "img": "https://splash247.com/wp-content/uploads/2023/08/Edda-Freya.jpg",
-   "date": "2026-12-23T08:25:19+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "NCT Offshore orders two cablelayers at Vard for over $320m",
-   "source": "Splash247",
-   "summary": "Danish owner NCT Offshore has returned to Fincantieri-owned Vard for a pair of fibre-optic cablelaying vessels in a deal worth more than €300m ($320.7m). The first ship is due to be delivered from Norway in the second quarter of 2029, followed by its sister fr",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/NCT-Offshore-cable-layer.jpg",
-   "date": "2026-12-23T08:19:37+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
    "weight": 3,
    "title": "DOF wins major TAQA UK North Sea subsea decommissioning contract",
    "source": "World Oil",
@@ -279,21 +249,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "TotalEnergies advances Mopane drilling as exploration expands offshore Namibia",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-16T21:16:58+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
    "source": "Oil & Gas Journal",
    "summary": "",
    "img": "",
    "date": "2026-12-23T18:32:06+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T22:22:11+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -359,41 +329,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Haaland overrasket med julegaver: – Sjokk",
+   "title": "Megaflis ramma av datainnbrot, melder Bergensavisen",
    "source": "NRK",
-   "summary": "Erling Braut Haaland inntok rollen som julenisse da han dro hjem til Bryne. Både kinarestauranten Wen Hua House og gatekjøkkenet Yummy Time ble overrasket med signerte gaver.",
-   "img": "https://gfx.nrk.no/suiFzZMnQcd8jSRor5kFDgsxtJlfeXImv0qO97H3sHug.jpg",
-   "date": "2026-12-23T19:59:12+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Fly måtte bråbremse under takeoff: – Hørte et stort «boom»",
-   "source": "NRK",
-   "summary": "Flyet måtte bråbremse på rullebanen, opplyser Avinor. Passasjerer om bord beskriver en eksplosjon i en motor.",
+   "summary": "Megaflis har informert kundane sine om at hackarar kan ha fått tilgang til opplysningar via ein underleverandør.",
    "img": "",
-   "date": "2026-12-23T19:45:27+00:00"
+   "date": "2026-12-24T00:32:37+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Julerush hos dyrlegene: – Magen var full av ledninger",
+   "title": "Ti år med blålys og juleglede på sykehuset",
    "source": "NRK",
-   "summary": "I jula er det travle dager hos veterinærene. If Dyrehjelp registrerte i fjor en økning på 600 prosent i antall dyr som får i seg ting de ikke tåler.",
-   "img": "https://gfx.nrk.no/ZDnMiIrZFfBWi8cttu1jKA-lSLBJNpTvNrN4dYlXwuOQ.jpg",
-   "date": "2026-12-23T19:55:28+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Vold mot lærer i skolen ble ikke fulgt opp: – Det er bekymringsfullt",
-   "source": "NRK",
-   "summary": "I årevis har Stavanger kommune fått beskjed om å bedre rutiner for forebygging av vold og trusler i skolen. Nå avdekker en ny rapport alvorlig svikt ved enda en skole.",
+   "summary": "På lille julaften rullet nødetatene, redningstjenesten og frivillige organisasjoner inn mot Rikshospitalet for tiende gang.",
    "img": "",
-   "date": "2026-12-23T18:37:46+00:00"
+   "date": "2026-12-23T21:47:58+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
+   "source": "NRK",
+   "summary": "Et barn er alvorlig skadet etter en trafikkulykke i Hallingdal like etter klokken 20. Barnet satt på akebrett da det ble påkjørt av en bil og fraktet til legevakten. Operasjonsleder Ståle Fuglaas sier til NRK at ulykken skjedde i et boligområde ved en trafikke",
+   "img": "",
+   "date": "2026-12-23T21:11:51+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "USA sat henne på sanksjonslista – nå verkar verken kredittkort eller Google",
+   "source": "NRK",
+   "summary": "Dommar Kimberly Prost meinte amerikanske soldatar burde etterforskast for moglege krigsbrotsverk i Afghanistan. I dag kan ho ikkje bruke kredittkort eller Google.",
+   "img": "",
+   "date": "2026-12-23T20:14:00+00:00"
   }
  ]
 }
