@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-24T14:31:28.256448+00:00",
+ "updated": "2026-12-24T20:14:25.581387+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Subsea Afrika"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -190,11 +189,41 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
-   "title": "US slashes offshore decom guarantees by $6.2bn",
+   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
    "source": "Splash247",
-   "summary": "The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain ",
-   "img": "https://splash247.com/wp-content/uploads/2025/01/Donald-Trump-signing.jpg",
-   "date": "2026-12-23T08:57:14+00:00"
+   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
+   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
+   "date": "2026-12-24T15:44:18+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Eldorado Drilling strikes deal for SFL semisub",
+   "source": "Splash247",
+   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
+   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
+   "date": "2026-12-24T15:40:11+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+   "source": "Splash247",
+   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
+   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
+   "date": "2026-12-24T15:34:37+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+   "source": "Splash247",
+   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
+   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
+   "date": "2026-12-24T15:25:33+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -210,16 +239,6 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
-   "source": "EnergyNow.com",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-22T18:38:04+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
    "source": "Offshore Magazine",
    "summary": "",
@@ -230,11 +249,81 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
+   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
+   "source": "EnergyNow.com",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-22T18:38:04+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
    "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
    "source": "AP News",
    "summary": "",
    "img": "",
    "date": "2026-12-18T14:09:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Barents Sea oil project advances with FID on the agenda for 2027",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T14:03:00+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
+   "source": "Oil & Gas Journal",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-23T18:32:06+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-17T22:22:11+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
+   "source": "Natural Gas Intelligence",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T15:57:23+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "KOIL Energy Bags Five-Year Subsea Equipment Supply Deal",
+   "source": "Marine Technology News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-21T13:55:58+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Can Nigeria’s Existing Deepwater Facilities Deliver Its Next Offshore Barrels?",
+   "source": "Africa Oil+Gas Report",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-21T03:29:53+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -280,41 +369,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Solbakken fikk knekk etter VM: «Hva er poenget?»",
+   "title": "Da Tor-Aanen (42) så i doskåla skjønte han at noe var galt",
    "source": "NRK",
-   "summary": "Ståle Solbakken ser tilbake på fotballåret 2026 med blandede følelser – og med klare håp og forventninger for 2027.",
+   "summary": "Tor-Aanen Kallekleiv hadde vunnet, men klarte ikke bevege seg. En lege på Ullevål sykehus sier at de ser en økning i antall som kommer til dem i denne tilstanden.",
    "img": "",
-   "date": "2026-12-24T14:03:32+00:00"
+   "date": "2026-12-24T18:24:10+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Nederland forbyr Meta-briller",
+   "title": "Her er de morsomste julesakene fra avisene",
    "source": "NRK",
-   "summary": "Tingretten i Amsterdam forbyr salg av Metas omstridte kamerabriller.",
+   "summary": "Det er mange måter å komme i julestemning på. BADesKens Ken André Ottesen får den ved å finne julesnacks fra avisene.",
    "img": "",
-   "date": "2026-12-24T12:14:01+00:00"
+   "date": "2026-12-24T17:36:37+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Sara (28) vil dyrke egen mat på småbruk – men finner ingenting å kjøpe",
+   "title": "Stoppa  «julenisse» på E6",
    "source": "NRK",
-   "summary": "Det finnes 32.600 gårdsbruk uten fast bosetting i Norge. Kun et fåtall er til salgs. I Hamarøy håper ordføreren at strengere skattegrep skal gi flere helårsboere.",
+   "summary": "Klokka 17.10 julaftan fekk politiet fleire meldingar om ein mann som køyrde med elektrisk rullestol på E6 i Trøndelag. – Ein patrulje stoppar etter kort tid ein mann i 40-åra på ein elektrisk rullestol. Mannen var iført nisselue, skriv politiet. Dei meiner at ",
    "img": "",
-   "date": "2026-12-24T11:58:59+00:00"
+   "date": "2026-12-24T16:50:46+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Bruker 5000 kroner på julegåve per tilsett: – Eg «maksar»",
+   "title": "Opplysninger til NRK: Stort narkotyveri del av etterforskningen etter drapet på Betew",
    "source": "NRK",
-   "summary": "Nokre bedrifter kniper på gåvene til tilsette, mens andre tar den heilt ut.",
+   "summary": "En sentral polititeori er at drapet på Metkel Betew også kan knyttes til planer om å drepe en gjengleder utenfor Bastøy fengsel, får NRK opplyst.",
    "img": "",
-   "date": "2026-12-24T11:17:25+00:00"
+   "date": "2026-12-24T16:54:02+00:00"
   }
  ]
 }
