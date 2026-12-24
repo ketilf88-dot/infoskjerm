@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-24T06:54:27.816879+00:00",
+ "updated": "2026-12-24T14:31:28.256448+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Subsea Afrika"
  ],
  "items": [
   {
@@ -219,11 +220,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Equinor advances Wisting FPSO, Barents Sea gas export plans",
+   "title": "Subsea7, Kistos and ABB advance North Sea energy projects",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-18T18:27:49+00:00"
+   "date": "2026-12-18T03:52:12+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -236,54 +237,34 @@
    "date": "2026-12-18T14:09:00+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
-   "source": "Oil & Gas Journal",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Flytting av rein fra Fosen – mener frontene er unødvendig harde",
+   "source": "NRK Trøndelag",
+   "summary": "Ordførere i Østerdalen truer staten med rettssak om rein fra Fosen kommer til regionen. Men Sør-Fosen sijte mener det knapt vil merkes at reinen er der.",
    "img": "",
-   "date": "2026-12-23T18:32:06+00:00"
+   "date": "2026-12-24T13:01:21+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Shearwater, Viridien expand offshore seismic activity in Angola and Gabon",
-   "source": "Offshore Magazine",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "15-åring vil bli komponist – fikk prøve seg på universitetet",
+   "source": "NRK Trøndelag",
+   "summary": "Jens Diguele Ter Steege fra Ytterøya drømmer om å bli komponist og lærer på universitetet. I tre dager fikk han følge musikkstudentene ved Nord universitet.",
    "img": "",
-   "date": "2026-12-17T22:22:11+00:00"
+   "date": "2026-12-24T12:18:03+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Namibia approaches a defining moment in its offshore oil development",
-   "source": "Oil & Gas 360",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Bolighus totalskadd i brann på julaften",
+   "source": "NRK Trøndelag",
+   "summary": "Brannvesenet forsøkte å redde julegaver etter at det begynte å brenne i et hus i Rørvik.",
    "img": "",
-   "date": "2026-12-17T19:37:39+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Shearwater Wins Additional 4D Seismic Campaign Offshore Angola For TotalEnergies",
-   "source": "Ocean News & Technology",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-17T14:30:58+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "KOIL Energy Bags Five-Year Subsea Equipment Supply Deal",
-   "source": "Marine Technology News",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-21T13:55:58+00:00"
+   "date": "2026-12-24T09:29:09+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -296,74 +277,44 @@
    "date": "2026-12-24T06:49:15+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Ringer rundt til foreldre etter mistenkelege Vipps-betalingar",
-   "source": "NRK Trøndelag",
-   "summary": "Titals foreldre har fått ein spesiell førjuls-telefon etter at barna deira dukka opp i betalingshistorikken til narkotika-sikta.",
+   "title": "Solbakken fikk knekk etter VM: «Hva er poenget?»",
+   "source": "NRK",
+   "summary": "Ståle Solbakken ser tilbake på fotballåret 2026 med blandede følelser – og med klare håp og forventninger for 2027.",
    "img": "",
-   "date": "2026-12-23T17:52:14+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Person klemt mellom to bilar i Overhalla",
-   "source": "NRK Trøndelag",
-   "summary": "En mann kom i klem mellom to biler onsdag.",
-   "img": "",
-   "date": "2026-12-23T12:49:37+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Kripos avslørte barnefar – dømd til fengsel for valdtekt av sitt eige barn",
-   "source": "NRK Trøndelag",
-   "summary": "Mannen forklarte at han ikkje klarte å gjennomføre overgrepet han forsøkte på. Retten meiner likevel han er skuldig i grov valdtekt.",
-   "img": "",
-   "date": "2026-12-23T10:58:04+00:00"
+   "date": "2026-12-24T14:03:32+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Coop og Megaflis ramma av datainnbrot",
+   "title": "Nederland forbyr Meta-briller",
    "source": "NRK",
-   "summary": "Selskapa har informert kundane sine om at hackarar kan ha fått tilgang til opplysningar via ein underleverandør.",
+   "summary": "Tingretten i Amsterdam forbyr salg av Metas omstridte kamerabriller.",
    "img": "",
-   "date": "2026-12-24T00:32:37+00:00"
+   "date": "2026-12-24T12:14:01+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Ti år med blålys og juleglede på sykehuset",
+   "title": "Sara (28) vil dyrke egen mat på småbruk – men finner ingenting å kjøpe",
    "source": "NRK",
-   "summary": "På lille julaften rullet nødetatene, redningstjenesten og frivillige organisasjoner inn mot Rikshospitalet for tiende gang.",
+   "summary": "Det finnes 32.600 gårdsbruk uten fast bosetting i Norge. Kun et fåtall er til salgs. I Hamarøy håper ordføreren at strengere skattegrep skal gi flere helårsboere.",
    "img": "",
-   "date": "2026-12-23T21:47:58+00:00"
+   "date": "2026-12-24T11:58:59+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
+   "title": "Bruker 5000 kroner på julegåve per tilsett: – Eg «maksar»",
    "source": "NRK",
-   "summary": "Et barn er alvorlig skadet etter en trafikkulykke i Hallingdal like etter klokken 20. Barnet satt på akebrett da det ble påkjørt av en bil og fraktet til legevakten. Operasjonsleder Ståle Fuglaas sier til NRK at ulykken skjedde i et boligområde ved en trafikke",
+   "summary": "Nokre bedrifter kniper på gåvene til tilsette, mens andre tar den heilt ut.",
    "img": "",
-   "date": "2026-12-23T21:11:51+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "USA sat henne på sanksjonslista – nå verkar verken kredittkort eller Google",
-   "source": "NRK",
-   "summary": "Dommar Kimberly Prost meinte amerikanske soldatar burde etterforskast for moglege krigsbrotsverk i Afghanistan. I dag kan ho ikkje bruke kredittkort eller Google.",
-   "img": "",
-   "date": "2026-12-23T20:14:00+00:00"
+   "date": "2026-12-24T11:17:25+00:00"
   }
  ]
 }
