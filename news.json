@@ -1,10 +1,9 @@
 {
- "updated": "2026-12-25T14:17:07.949008+00:00",
+ "updated": "2026-12-25T19:58:29.975445+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy",
-  "Splash247",
-  "Subsea Afrika"
+  "Splash247"
  ],
  "items": [
   {
@@ -191,16 +190,6 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T14:36:11+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "DOF wins major TAQA UK North Sea subsea decommissioning contract",
    "source": "World Oil",
    "summary": "",
@@ -218,14 +207,24 @@
    "date": "2026-12-22T18:38:04+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Equinor advances Wisting FPSO, Barents Sea gas export plans",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Neptun Deep completes 10-well drilling campaign ahead of 2027 first gas",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-18T18:27:49+00:00"
+   "date": "2026-12-18T21:12:55+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "source": "Toledo Blade",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-20T12:18:47+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -236,6 +235,56 @@
    "summary": "",
    "img": "",
    "date": "2026-12-24T09:10:10+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
+   "source": "Oil & Gas Journal",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-23T18:32:06+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "UTM FLNG, NNPC take FID on $2.5-billion FLNG project",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-22T22:43:53+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
+   "source": "Natural Gas Intelligence",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T15:57:23+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "KOIL Energy Bags Five-Year Subsea Equipment Supply Deal",
+   "source": "Marine Technology News",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-21T13:55:58+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Can Nigeria’s Existing Deepwater Facilities Deliver Its Next Offshore Barrels?",
+   "source": "Africa Oil+Gas Report",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-21T03:29:53+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -281,41 +330,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Over 2000 uten strøm på Sjusjøen",
+   "title": "Sjekk! Det er 25 år mellom desse bileta",
    "source": "NRK",
-   "summary": "1. juledag måtte hytteturister og julefeirende tenne stearinlys da strømmen forsvant i to av Norges største ski- og hyttekommuner.",
+   "summary": "Ein ny Harry Potter inntek verdsscena.",
    "img": "",
-   "date": "2026-12-25T12:27:56+00:00"
+   "date": "2026-12-25T19:50:32+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Stusselig romjulsvær over hele landet",
+   "title": "Venter at 2027 sprenger varmerekorder",
    "source": "NRK",
-   "summary": "Det er dårlig skiføre i lavlandet, og våte dager i vest. Men det finnes et lite håp om både minusgrader og snødryss før vi går inn i 2027.",
+   "summary": "– Det blir et voldsomt hopp, sier klimaforsker Bjørn Samset om den ventede temperatur-rekorden neste år.",
    "img": "",
-   "date": "2026-12-25T13:01:56+00:00"
+   "date": "2026-12-25T19:27:58+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Dronning Sonja om kong Harald: – Tror han har det bedre nå",
+   "title": "Brann i to biler ved politistasjon",
    "source": "NRK",
-   "summary": "Dronning Sonja beskriver det som at en vegg falt ut da kong Harald døde. Hun trøster seg med at hun tror det var det beste for ham.",
+   "summary": "Det har brent i to kjøretøy ved politistasjonen på Kjelsrud i Oslo.",
    "img": "",
-   "date": "2026-12-25T12:14:41+00:00"
+   "date": "2026-12-25T19:12:57+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kong Haralds farvel med familien: – Han fikk sett oss i øynene og hatt en siste prat",
+   "title": "Tenåringsgutt siktet for forsøk på  terrorhandling",
    "source": "NRK",
-   "summary": "Kong Haakon forteller om året som endret alt. Det sto om livet for kona, fremtiden til stesønnen og tilliten etter Epstein-skandalen. Så mistet han faren.",
+   "summary": "Gutten ble varetektsfengslet mandag. Etter det NRK kjenner til er han 15 år.",
    "img": "",
-   "date": "2026-12-25T12:14:47+00:00"
+   "date": "2026-12-25T17:47:25+00:00"
   }
  ]
 }
