@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-25T19:58:29.975445+00:00",
+ "updated": "2026-12-25T23:42:32.979877+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -187,6 +186,46 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+   "source": "Splash247",
+   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
+   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
+   "date": "2026-12-24T15:44:18+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Eldorado Drilling strikes deal for SFL semisub",
+   "source": "Splash247",
+   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
+   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
+   "date": "2026-12-24T15:40:11+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+   "source": "Splash247",
+   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
+   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
+   "date": "2026-12-24T15:34:37+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+   "source": "Splash247",
+   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
+   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
+   "date": "2026-12-24T15:25:33+00:00"
+  },
+  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -205,16 +244,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-22T18:38:04+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "Neptun Deep completes 10-well drilling campaign ahead of 2027 first gas",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-18T21:12:55+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -257,16 +286,6 @@
    "date": "2026-12-22T22:43:53+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
-   "source": "Natural Gas Intelligence",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T15:57:23+00:00"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -280,11 +299,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Can Nigeria’s Existing Deepwater Facilities Deliver Its Next Offshore Barrels?",
-   "source": "Africa Oil+Gas Report",
+   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
+   "source": "Natural Gas Intelligence",
    "summary": "",
    "img": "",
-   "date": "2026-12-21T03:29:53+00:00"
+   "date": "2026-12-24T15:57:23+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "$2.5 billion floating LNG project crosses the FID finish line",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-23T12:24:12+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -330,41 +359,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Sjekk! Det er 25 år mellom desse bileta",
+   "title": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
    "source": "NRK",
-   "summary": "Ein ny Harry Potter inntek verdsscena.",
+   "summary": "Kort tid etter at julevåpenhvile mellom Russland og Ukraina tok slutt fredag kveld, ble det meldt om nye angrep mot Kyiv.",
    "img": "",
-   "date": "2026-12-25T19:50:32+00:00"
+   "date": "2026-12-25T22:27:04+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Venter at 2027 sprenger varmerekorder",
+   "title": "Mistenker at russisk fly krenka grensa til Finland",
    "source": "NRK",
-   "summary": "– Det blir et voldsomt hopp, sier klimaforsker Bjørn Samset om den ventede temperatur-rekorden neste år.",
+   "summary": "Skjer to dagar etter at missil blei skote ned over Finland.",
    "img": "",
-   "date": "2026-12-25T19:27:58+00:00"
+   "date": "2026-12-25T10:56:05+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Brann i to biler ved politistasjon",
+   "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
    "source": "NRK",
-   "summary": "Det har brent i to kjøretøy ved politistasjonen på Kjelsrud i Oslo.",
+   "summary": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld. Ifølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen. – Vi tar den mistenkte territoriale krenke",
    "img": "",
-   "date": "2026-12-25T19:12:57+00:00"
+   "date": "2026-12-25T20:35:24+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Tenåringsgutt siktet for forsøk på  terrorhandling",
+   "title": "Ukraina-flyktningen skal spille VM for Norge",
    "source": "NRK",
-   "summary": "Gutten ble varetektsfengslet mandag. Etter det NRK kjenner til er han 15 år.",
+   "summary": "Hjembyen ligger rett ved fronten i Ukraina og trues av Putins styrker. I VM i romjula spiller han for Norge.",
    "img": "",
-   "date": "2026-12-25T17:47:25+00:00"
+   "date": "2026-12-25T21:24:35+00:00"
   }
  ]
 }
