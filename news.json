@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-25T06:38:07.882327+00:00",
+ "updated": "2026-12-25T14:17:07.949008+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247",
+  "Subsea Afrika"
  ],
  "items": [
   {
@@ -186,44 +188,14 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-   "source": "Splash247",
-   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
-   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
-   "date": "2026-12-24T15:44:18+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Eldorado Drilling strikes deal for SFL semisub",
-   "source": "Splash247",
-   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
-   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
-   "date": "2026-12-24T15:40:11+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-   "source": "Splash247",
-   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
-   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
-   "date": "2026-12-24T15:34:37+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
-   "source": "Splash247",
-   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
-   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
-   "date": "2026-12-24T15:25:33+00:00"
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-18T14:36:11+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -259,71 +231,31 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "AP News",
+   "title": "Subsea7 awarded contract in the UK North Sea",
+   "source": "World Pipelines",
    "summary": "",
    "img": "",
-   "date": "2026-12-18T14:11:14+00:00"
+   "date": "2026-12-24T09:10:10+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Barents Sea oil project advances with FID on the agenda for 2027",
-   "source": "Offshore Energy",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Dukket opp midt under julemiddagen: – Veldig spesielt",
+   "source": "NRK Trøndelag",
+   "summary": "Et kraftig lysglimt på himmelen fanget familiens oppmerksomhet på selveste julaften, mens de satt og spiste middag.",
    "img": "",
-   "date": "2026-12-18T14:03:00+00:00"
+   "date": "2026-12-25T12:46:15+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
-   "source": "Oil & Gas Journal",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Juleunderholdning for store og små",
+   "source": "NRK Trøndelag",
+   "summary": "Sofakroken er fin den – helt til du merker at du er i ferd med å gro fast. Her er en guide til deg som vil komme deg ut av sofaen og finne på noe mellom jul og nyttår!",
    "img": "",
-   "date": "2026-12-23T18:32:06+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "UTM FLNG, NNPC take FID on $2.5-billion FLNG project",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-22T22:43:53+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
-   "source": "Natural Gas Intelligence",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T15:57:23+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "KOIL Energy Bags Five-Year Subsea Equipment Supply Deal",
-   "source": "Marine Technology News",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-21T13:55:58+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Can Nigeria’s Existing Deepwater Facilities Deliver Its Next Offshore Barrels?",
-   "source": "Africa Oil+Gas Report",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-21T03:29:53+00:00"
+   "date": "2026-12-25T08:15:15+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -346,64 +278,44 @@
    "date": "2026-12-24T12:18:03+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Bolighus totalskadd i brann på julaften",
-   "source": "NRK Trøndelag",
-   "summary": "Brannvesenet forsøkte å redde julegaver etter at det begynte å brenne i et hus i Rørvik.",
+   "title": "Over 2000 uten strøm på Sjusjøen",
+   "source": "NRK",
+   "summary": "1. juledag måtte hytteturister og julefeirende tenne stearinlys da strømmen forsvant i to av Norges største ski- og hyttekommuner.",
    "img": "",
-   "date": "2026-12-24T09:29:09+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Ville lage eget brød til barnehagebarna: – Det skal smake godt og være sunt",
-   "source": "NRK Trøndelag",
-   "summary": "En idé fra en barnehageleder har blitt til et nytt brød for barnehager og skoler i Trondheim. Nå skal barna få sette sitt preg på brødet.",
-   "img": "",
-   "date": "2026-12-24T06:49:15+00:00"
+   "date": "2026-12-25T12:27:56+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Trump varslar svar om Serbia-eksplosjonen",
+   "title": "Stusselig romjulsvær over hele landet",
    "source": "NRK",
-   "summary": "USAs president Trump trur svara på kva som forårsaka den dødelege eksplosjonen på ein sprengstoffabrikk er få timar unna.",
+   "summary": "Det er dårlig skiføre i lavlandet, og våte dager i vest. Men det finnes et lite håp om både minusgrader og snødryss før vi går inn i 2027.",
    "img": "",
-   "date": "2026-12-25T04:25:38+00:00"
+   "date": "2026-12-25T13:01:56+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Bilist kjørte mot kjøreretningen på E18",
+   "title": "Dronning Sonja om kong Harald: – Tror han har det bedre nå",
    "source": "NRK",
-   "summary": "Politiet mottok flere nødtelefoner om en bil som kjørte sørgående i nordgående kjørefelt på E18 ved Sande i Holmestrand natt til første juledag. Politiet kontaktet Veitrafikksentralen, som satte ned hastigheten på strekningen. I tillegg ble en bom stengt ved B",
+   "summary": "Dronning Sonja beskriver det som at en vegg falt ut da kong Harald døde. Hun trøster seg med at hun tror det var det beste for ham.",
    "img": "",
-   "date": "2026-12-25T01:44:47+00:00"
+   "date": "2026-12-25T12:14:41+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Melding om brann i flermannsbolig på Nesodden",
+   "title": "Kong Haralds farvel med familien: – Han fikk sett oss i øynene og hatt en siste prat",
    "source": "NRK",
-   "summary": "Nødetatene har rykket ut til Nesodden i Akershus etter melding om brann i en flermannsbolig natt til første juledag. – Åtte personer er evakuert, fire av disse har fått i seg røyk og undersøkes på stedet av helsepersonell. Det er kraftig røykutvikling på stede",
+   "summary": "Kong Haakon forteller om året som endret alt. Det sto om livet for kona, fremtiden til stesønnen og tilliten etter Epstein-skandalen. Så mistet han faren.",
    "img": "",
-   "date": "2026-12-25T01:28:22+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Over 44 pluss i sør – snøstormer og tornadoer i nord",
-   "source": "NRK",
-   "summary": "Rio de Janeiro sendte ut sitt høyeste varsel for varme noensinne.",
-   "img": "",
-   "date": "2026-12-24T20:34:20+00:00"
+   "date": "2026-12-25T12:14:47+00:00"
   }
  ]
 }
