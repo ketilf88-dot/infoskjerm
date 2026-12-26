@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:25:23.321783+00:00",
+ "updated": "2026-12-26T16:32:15.093481+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -239,11 +239,11 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Norway Oil Service Lockout Takes Effect, Disrupts Offshore Drilling",
+   "title": "Norway Oil Service Workers’ Strike Cuts Output by 2.4 Million boe, Industry Group Says",
    "source": "EnergyNow.com",
    "summary": "",
    "img": "",
-   "date": "2026-12-22T18:38:04+00:00"
+   "date": "2026-12-21T19:36:43+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -264,6 +264,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-24T09:10:10+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "The Norwegian Offshore Directorate",
+   "source": "Sokkeldirektoratet",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-23T08:00:00+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -319,6 +329,16 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Båt med fire personer om bord kantret i Trøndelag",
+   "source": "NRK Trøndelag",
+   "summary": "Alle fire er trygt på land.",
+   "img": "",
+   "date": "2026-12-26T15:29:48+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Dukket opp midt under julemiddagen: – Veldig spesielt",
    "source": "NRK Trøndelag",
    "summary": "Et kraftig lysglimt på himmelen fanget familiens oppmerksomhet på selveste julaften, mens de satt og spiste middag.",
@@ -346,54 +366,34 @@
    "date": "2026-12-24T13:01:21+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "15-åring vil bli komponist – fikk prøve seg på universitetet",
-   "source": "NRK Trøndelag",
-   "summary": "Jens Diguele Ter Steege fra Ytterøya drømmer om å bli komponist og lærer på universitetet. I tre dager fikk han følge musikkstudentene ved Nord universitet.",
+   "title": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
+   "source": "NRK",
+   "summary": "En Sarpsborg 08-supporter raser etter 20.000 kroner i bot levert på døren lille julaften. Politiet svarer med å varsle flere bøter.",
    "img": "",
-   "date": "2026-12-24T12:18:03+00:00"
+   "date": "2026-12-26T16:08:47+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kvinneleg matbod greip inn og stoppa mogleg partnarvald",
+   "title": "En person frigjort etter frontkollisjon",
    "source": "NRK",
-   "summary": "Får skryt av politiet.",
+   "summary": "To personer er kjørt til sykehus etter en alvorlig frontkollisjon i Skien. To biler tas i beslag for undersøkelser.",
    "img": "",
-   "date": "2026-12-26T09:51:21+00:00"
+   "date": "2026-12-26T14:55:35+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Roman (11) kan bli tidenes yngste: – Eit gudbenåda talent",
+   "title": "Fant hestehov på årets mørkeste dag: – Det her er jo helt feil",
    "source": "NRK",
-   "summary": "Som åtteåring sjokkerte han det norske sjakkpublikummet da han slo sjakkprofilen Johan-Sebastian Christiansen. No kan Roman (11) bli tidenes yngste til å bryte draumegrense.",
+   "summary": "Vanligvis dukker hestehoven opp i slutten av april i Nord-Norge. Nå blomstrer den midt i jula.",
    "img": "",
-   "date": "2026-12-26T06:43:08+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Mann alvorlig skadd etter knivstikking – politiet måtte true med våpen",
-   "source": "NRK",
-   "summary": "En person er pågrepet og siktet for grov kroppsskade etter hendelsen på en bensinstasjon natt til lørdag.",
-   "img": "",
-   "date": "2026-12-26T05:00:29+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Flere døde i brann på sykehjem i Brasil",
-   "source": "NRK",
-   "summary": "Minst 13 døde og flere ble skadd i brann på sykehjem i Brasil.",
-   "img": "",
-   "date": "2026-12-26T03:36:33+00:00"
+   "date": "2026-12-26T14:21:27+00:00"
   }
  ]
 }
