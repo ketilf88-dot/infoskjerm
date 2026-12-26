@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:32:15.093481+00:00",
+ "updated": "2026-12-26T20:26:54.189953+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -369,31 +369,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
+   "title": "Kong Haakon om kronprinsesse Ingrid Alexandra: – Stolt av henne",
    "source": "NRK",
-   "summary": "En Sarpsborg 08-supporter raser etter 20.000 kroner i bot levert på døren lille julaften. Politiet svarer med å varsle flere bøter.",
+   "summary": "Kong Haakon er imponert over måten datteren har håndtert sin nye kongelige rolle på.",
    "img": "",
-   "date": "2026-12-26T16:08:47+00:00"
+   "date": "2026-12-26T20:06:21+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "En person frigjort etter frontkollisjon",
+   "title": "Karateroboten gjekk verda rundt",
    "source": "NRK",
-   "summary": "To personer er kjørt til sykehus etter en alvorlig frontkollisjon i Skien. To biler tas i beslag for undersøkelser.",
+   "summary": "Ein feilberekna avstand på stovegolvet har gitt gründer Njål Hopen Eliasson over 35 millionar visningar på Instagram.",
    "img": "",
-   "date": "2026-12-26T14:55:35+00:00"
+   "date": "2026-12-26T19:09:44+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Fant hestehov på årets mørkeste dag: – Det her er jo helt feil",
+   "title": "«Sesongens bom» i Liverpool-nedtur: – Skal ikke være mulig",
    "source": "NRK",
-   "summary": "Vanligvis dukker hestehoven opp i slutten av april i Nord-Norge. Nå blomstrer den midt i jula.",
+   "summary": "Alexander Isak så ut til å endelig få slutt på måltørken, men serverte i stedet en vanvittig miss.",
    "img": "",
-   "date": "2026-12-26T14:21:27+00:00"
+   "date": "2026-12-26T19:24:05+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "E-sjefen: – Russland blir farligere",
+   "source": "NRK",
+   "summary": "Norge må være forberedt på et farligere Russland neste år, sier den nye etterretningssjefen Lars S. Lervik til NRK.",
+   "img": "",
+   "date": "2026-12-26T18:40:42+00:00"
   }
  ]
 }
