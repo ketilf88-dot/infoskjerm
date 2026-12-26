@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-26T03:22:56.333669+00:00",
+ "updated": "2026-12-26T10:25:23.321783+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -187,6 +186,46 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+   "source": "Splash247",
+   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
+   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
+   "date": "2026-12-24T15:44:18+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Eldorado Drilling strikes deal for SFL semisub",
+   "source": "Splash247",
+   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
+   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
+   "date": "2026-12-24T15:40:11+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+   "source": "Splash247",
+   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
+   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
+   "date": "2026-12-24T15:34:37+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+   "source": "Splash247",
+   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
+   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
+   "date": "2026-12-24T15:25:33+00:00"
+  },
+  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -210,21 +249,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Subsea7 awarded contract in the UK North Sea",
-   "source": "World Pipelines",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T09:10:10+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
    "source": "Toledo Blade",
    "summary": "",
    "img": "",
    "date": "2026-12-20T12:18:47+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Subsea7 awarded contract in the UK North Sea",
+   "source": "World Pipelines",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T09:10:10+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -320,41 +359,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Ein person omkom i bustadbrann",
+   "title": "Kvinneleg matbod greip inn og stoppa mogleg partnarvald",
    "source": "NRK",
-   "summary": "Ein person er stadfesta omkomen i ein brann i Hustadvika.",
+   "summary": "Får skryt av politiet.",
    "img": "",
-   "date": "2026-12-26T02:21:46+00:00"
+   "date": "2026-12-26T09:51:21+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
+   "title": "Roman (11) kan bli tidenes yngste: – Eit gudbenåda talent",
    "source": "NRK",
-   "summary": "Flere er såret etter russisk rakettangrep mot Kyiv i natt - kort tid etter at julevåpenhvilen gikk ut fredag kveld.",
+   "summary": "Som åtteåring sjokkerte han det norske sjakkpublikummet da han slo sjakkprofilen Johan-Sebastian Christiansen. No kan Roman (11) bli tidenes yngste til å bryte draumegrense.",
    "img": "",
-   "date": "2026-12-25T22:27:04+00:00"
+   "date": "2026-12-26T06:43:08+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Mistenker at russisk fly krenka grensa til Finland",
+   "title": "Mann alvorlig skadd etter knivstikking – politiet måtte true med våpen",
    "source": "NRK",
-   "summary": "Skjer to dagar etter at missil blei skote ned over Finland.",
+   "summary": "En person er pågrepet og siktet for grov kroppsskade etter hendelsen på en bensinstasjon natt til lørdag.",
    "img": "",
-   "date": "2026-12-25T10:56:05+00:00"
+   "date": "2026-12-26T05:00:29+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
+   "title": "Flere døde i brann på sykehjem i Brasil",
    "source": "NRK",
-   "summary": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld. Ifølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen. – Vi tar den mistenkte territoriale krenke",
+   "summary": "Minst 13 døde og flere ble skadd i brann på sykehjem i Brasil.",
    "img": "",
-   "date": "2026-12-25T20:35:24+00:00"
+   "date": "2026-12-26T03:36:33+00:00"
   }
  ]
 }
