@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-25T23:42:32.979877+00:00",
+ "updated": "2026-12-26T03:22:56.333669+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -186,46 +187,6 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-   "source": "Splash247",
-   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
-   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
-   "date": "2026-12-24T15:44:18+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Eldorado Drilling strikes deal for SFL semisub",
-   "source": "Splash247",
-   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
-   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
-   "date": "2026-12-24T15:40:11+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-   "source": "Splash247",
-   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
-   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
-   "date": "2026-12-24T15:34:37+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
-   "source": "Splash247",
-   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
-   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
-   "date": "2026-12-24T15:25:33+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -249,21 +210,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "Toledo Blade",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-20T12:18:47+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Subsea7 awarded contract in the UK North Sea",
    "source": "World Pipelines",
    "summary": "",
    "img": "",
    "date": "2026-12-24T09:10:10+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "source": "Toledo Blade",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-20T12:18:47+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -286,16 +247,6 @@
    "date": "2026-12-22T22:43:53+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "KOIL Energy Bags Five-Year Subsea Equipment Supply Deal",
-   "source": "Marine Technology News",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-21T13:55:58+00:00"
-  },
-  {
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
@@ -309,11 +260,21 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
-   "title": "$2.5 billion floating LNG project crosses the FID finish line",
-   "source": "Offshore Energy",
+   "title": "KOIL Energy Bags Five-Year Subsea Equipment Supply Deal",
+   "source": "Marine Technology News",
    "summary": "",
    "img": "",
-   "date": "2026-12-23T12:24:12+00:00"
+   "date": "2026-12-21T13:55:58+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "OceanAlpha’s L42 USV Advances Uncrewed Hydrographic Surveying in African Waters",
+   "source": "Offshore Engineer Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T10:47:52+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -359,9 +320,19 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Ein person omkom i bustadbrann",
+   "source": "NRK",
+   "summary": "Ein person er stadfesta omkomen i ein brann i Hustadvika.",
+   "img": "",
+   "date": "2026-12-26T02:21:46+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
    "source": "NRK",
-   "summary": "Kort tid etter at julevåpenhvile mellom Russland og Ukraina tok slutt fredag kveld, ble det meldt om nye angrep mot Kyiv.",
+   "summary": "Flere er såret etter russisk rakettangrep mot Kyiv i natt - kort tid etter at julevåpenhvilen gikk ut fredag kveld.",
    "img": "",
    "date": "2026-12-25T22:27:04+00:00"
   },
@@ -384,16 +355,6 @@
    "summary": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld. Ifølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen. – Vi tar den mistenkte territoriale krenke",
    "img": "",
    "date": "2026-12-25T20:35:24+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ukraina-flyktningen skal spille VM for Norge",
-   "source": "NRK",
-   "summary": "Hjembyen ligger rett ved fronten i Ukraina og trues av Putins styrker. I VM i romjula spiller han for Norge.",
-   "img": "",
-   "date": "2026-12-25T21:24:35+00:00"
   }
  ]
 }
