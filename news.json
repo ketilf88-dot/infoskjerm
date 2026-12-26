@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:26:54.189953+00:00",
+ "updated": "2026-12-26T23:51:54.481036+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -279,6 +279,16 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
+   "title": "25 students complete Subsea Engineering Program in Namibia",
+   "source": "TechnipFMC plc",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-25T08:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
    "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
    "source": "Oil & Gas Journal",
    "summary": "",
@@ -296,16 +306,6 @@
    "date": "2026-12-22T22:43:53+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
-   "source": "Natural Gas Intelligence",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T15:57:23+00:00"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -319,11 +319,11 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "OceanAlpha’s L42 USV Advances Uncrewed Hydrographic Surveying in African Waters",
-   "source": "Offshore Engineer Magazine",
+   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
+   "source": "Natural Gas Intelligence",
    "summary": "",
    "img": "",
-   "date": "2026-12-24T10:47:52+00:00"
+   "date": "2026-12-24T15:57:23+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -369,29 +369,19 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kong Haakon om kronprinsesse Ingrid Alexandra: – Stolt av henne",
+   "title": "Demonstrasjonar mot Israels nye regjering",
    "source": "NRK",
-   "summary": "Kong Haakon er imponert over måten datteren har håndtert sin nye kongelige rolle på.",
+   "summary": "Protestane mot Israels nye regjering held fram, med Gadi Eisenkot som statsminister, held fram i Tel Aviv laurdag kveld.",
    "img": "",
-   "date": "2026-12-26T20:06:21+00:00"
+   "date": "2026-12-26T23:31:05+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Karateroboten gjekk verda rundt",
+   "title": "Haaland brøt barriere med ny scoring: – Nådeløs",
    "source": "NRK",
-   "summary": "Ein feilberekna avstand på stovegolvet har gitt gründer Njål Hopen Eliasson over 35 millionar visningar på Instagram.",
-   "img": "",
-   "date": "2026-12-26T19:09:44+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "«Sesongens bom» i Liverpool-nedtur: – Skal ikke være mulig",
-   "source": "NRK",
-   "summary": "Alexander Isak så ut til å endelig få slutt på måltørken, men serverte i stedet en vanvittig miss.",
+   "summary": "Snart er det vel ingen milepæler igjen?",
    "img": "",
    "date": "2026-12-26T19:24:05+00:00"
   },
@@ -399,11 +389,21 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "E-sjefen: – Russland blir farligere",
+   "title": "Israel hevder å ha drept Hizbollah-topp i Libanon",
    "source": "NRK",
-   "summary": "Norge må være forberedt på et farligere Russland neste år, sier den nye etterretningssjefen Lars S. Lervik til NRK.",
+   "summary": "Den israelske hæren opplyser å ha drept en av lederne i Hizbollah-militsen, men har ikke navngitt vedkommende. Målet for det israelske angrepet var ifølge The Times of Israel Hizbollahs militære stabssjef Bilal Abu Issa. Lørdagens angrep var rettet mot Dohat a",
    "img": "",
-   "date": "2026-12-26T18:40:42+00:00"
+   "date": "2026-12-26T20:33:33+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Kommentar: Russland og Ukraina uenige om når Jesus ble født",
+   "source": "NRK",
+   "summary": "Den ortodokse kirken i Ukraina insisterer på å feire jul 25. desember. Ledelsen i Kreml mener det er galskap.",
+   "img": "",
+   "date": "2026-12-26T21:07:04+00:00"
   }
  ]
 }
