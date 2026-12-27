@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-27T03:25:22.981960+00:00",
+ "updated": "2026-12-27T10:35:32.623398+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -186,46 +187,6 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-   "source": "Splash247",
-   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
-   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
-   "date": "2026-12-24T15:44:18+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Eldorado Drilling strikes deal for SFL semisub",
-   "source": "Splash247",
-   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
-   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
-   "date": "2026-12-24T15:40:11+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-   "source": "Splash247",
-   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
-   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
-   "date": "2026-12-24T15:34:37+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
-   "source": "Splash247",
-   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
-   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
-   "date": "2026-12-24T15:25:33+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -296,6 +257,16 @@
    "date": "2026-12-23T18:32:06+00:00"
   },
   {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
+   "source": "Natural Gas Intelligence",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T15:57:23+00:00"
+  },
+  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -316,14 +287,14 @@
    "date": "2026-12-21T13:55:58+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
-   "source": "Natural Gas Intelligence",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Politiet bevæpnet seg etter trusler: – Kjørte av veien med politiet bak seg",
+   "source": "NRK Trøndelag",
+   "summary": "Mannen i 20-årene blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
    "img": "",
-   "date": "2026-12-24T15:57:23+00:00"
+   "date": "2026-12-27T07:36:46+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -356,14 +327,24 @@
    "date": "2026-12-25T08:15:15+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Flytting av rein fra Fosen – mener frontene er unødvendig harde",
-   "source": "NRK Trøndelag",
-   "summary": "Ordførere i Østerdalen truer staten med rettssak om rein fra Fosen kommer til regionen. Men Sør-Fosen sijte mener det knapt vil merkes at reinen er der.",
+   "title": "To skutt og drept i Stockholm",
+   "source": "NRK",
+   "summary": "To personer ble skutt og drept i Stockholm i natt.",
    "img": "",
-   "date": "2026-12-24T13:01:21+00:00"
+   "date": "2026-12-27T05:34:25+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Cubas president: – Vi overgir oss ikke til USA",
+   "source": "NRK",
+   "summary": "Cubas president Miguel Díaz-Canel sier at landet hans ikke kommer til å overgi seg hvis USA skulle gå til angrep.",
+   "img": "",
+   "date": "2026-12-27T04:59:25+00:00"
   },
   {
    "tag": "Norge",
@@ -381,29 +362,9 @@
    "weight": 1,
    "title": "Demonstrasjonar mot Israels nye regjering",
    "source": "NRK",
-   "summary": "Protestane mot Israels nye regjering, med Gadi Eisenkot som statsminister, held fram i Tel Aviv laurdag kveld.",
+   "summary": "Protestane mot Israels nye regjering heldt fram i Tel Aviv laurdag kveld etter oppmoding frå Nethanyahu.",
    "img": "",
    "date": "2026-12-26T23:31:05+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Haaland brøt barriere med ny scoring: – Nådeløs",
-   "source": "NRK",
-   "summary": "Snart er det vel ingen milepæler igjen?",
-   "img": "",
-   "date": "2026-12-26T19:24:05+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Israel hevder å ha drept Hizbollah-topp i Libanon",
-   "source": "NRK",
-   "summary": "Den israelske hæren opplyser å ha drept en av lederne i Hizbollah-militsen, men har ikke navngitt vedkommende. Målet for det israelske angrepet var ifølge The Times of Israel Hizbollahs militære stabssjef Bilal Abu Issa. Lørdagens angrep var rettet mot Dohat a",
-   "img": "",
-   "date": "2026-12-26T20:33:33+00:00"
   }
  ]
 }
