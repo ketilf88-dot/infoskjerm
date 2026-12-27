@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-27T10:35:32.623398+00:00",
+ "updated": "2026-12-27T17:05:52.605469+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -187,6 +186,46 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+   "source": "Splash247",
+   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
+   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
+   "date": "2026-12-24T15:44:18+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Eldorado Drilling strikes deal for SFL semisub",
+   "source": "Splash247",
+   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
+   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
+   "date": "2026-12-24T15:40:11+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+   "source": "Splash247",
+   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
+   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
+   "date": "2026-12-24T15:34:37+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+   "source": "Splash247",
+   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
+   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
+   "date": "2026-12-24T15:25:33+00:00"
+  },
+  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -210,16 +249,6 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "source": "Toledo Blade",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-20T12:18:47+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Subsea7 awarded contract in the UK North Sea",
    "source": "World Pipelines",
    "summary": "",
@@ -235,6 +264,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-23T08:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Equinor, Aker BP, and Vår Energi come up dry in North Sea",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T07:21:13+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -290,6 +329,26 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Røykutvikling på institusjon i Trondheim",
+   "source": "NRK Trøndelag",
+   "summary": "Åtte er evakuert etter røykutvikling fra et askebeger ble tømt i en søppelbøtte.",
+   "img": "",
+   "date": "2026-12-27T15:26:17+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Rykker ut til trafikkulykke på E6",
+   "source": "NRK Trøndelag",
+   "summary": "Et kjøretøy skal ha rullet rundt og havnet i grøfta.",
+   "img": "",
+   "date": "2026-12-27T12:28:36+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Politiet bevæpnet seg etter trusler: – Kjørte av veien med politiet bak seg",
    "source": "NRK Trøndelag",
    "summary": "Mannen i 20-årene blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
@@ -307,64 +366,44 @@
    "date": "2026-12-26T15:29:48+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Dukket opp midt under julemiddagen: – Veldig spesielt",
-   "source": "NRK Trøndelag",
-   "summary": "Et kraftig lysglimt på himmelen fanget familiens oppmerksomhet på selveste julaften, mens de satt og spiste middag.",
+   "title": "Vil ha mer ramp blant ungdom: – Både sunt og fornuftig",
+   "source": "NRK",
+   "summary": "En hamburger på taket, en elefant i rundkjøringen, og et helt eget Hollywood-skilt. I over 200 år har en helt spesiell juletradisjon fått utvikle seg i sørlandsbygda.",
    "img": "",
-   "date": "2026-12-25T12:46:15+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Juleunderholdning for store og små",
-   "source": "NRK Trøndelag",
-   "summary": "Sofakroken er fin den – helt til du merker at du er i ferd med å gro fast. Her er en guide til deg som vil komme deg ut av sofaen og finne på noe mellom jul og nyttår!",
-   "img": "",
-   "date": "2026-12-25T08:15:15+00:00"
+   "date": "2026-12-27T16:42:45+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "To skutt og drept i Stockholm",
+   "title": "Røykutvikling på ferje på Ibestad",
    "source": "NRK",
-   "summary": "To personer ble skutt og drept i Stockholm i natt.",
+   "summary": "Politiet ber folk om å stenge vindauge og halde seg innandørs.",
    "img": "",
-   "date": "2026-12-27T05:34:25+00:00"
+   "date": "2026-12-27T15:21:32+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Cubas president: – Vi overgir oss ikke til USA",
+   "title": "Tog evakuert i Danmark",
    "source": "NRK",
-   "summary": "Cubas president Miguel Díaz-Canel sier at landet hans ikke kommer til å overgi seg hvis USA skulle gå til angrep.",
+   "summary": "Dansk politi har evakuert eit tog. Ein person er gripen sikta for truslar.",
    "img": "",
-   "date": "2026-12-27T04:59:25+00:00"
+   "date": "2026-12-27T14:15:11+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Massedrap i Florida: – Heilt mogleg å unngå",
+   "title": "Norske Cor Dekker med mirakel i dart-VM: – Jeg har ikke ord",
    "source": "NRK",
-   "summary": "Ei kvinne og tre barn vart knivstukne og drepne i St. Petersburg andre juledag.",
+   "summary": "Med en overbevisende seier mot nederlandske Kevin Doets tok Cor Dekker seg nok en gang videre i VM i dart.",
    "img": "",
-   "date": "2026-12-27T00:51:07+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Demonstrasjonar mot Israels nye regjering",
-   "source": "NRK",
-   "summary": "Protestane mot Israels nye regjering heldt fram i Tel Aviv laurdag kveld etter oppmoding frå Nethanyahu.",
-   "img": "",
-   "date": "2026-12-26T23:31:05+00:00"
+   "date": "2026-12-27T14:07:46+00:00"
   }
  ]
 }
