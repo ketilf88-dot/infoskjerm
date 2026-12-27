@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:51:54.481036+00:00",
+ "updated": "2026-12-27T03:25:22.981960+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -369,9 +369,19 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Massedrap i Florida: – Heilt mogleg å unngå",
+   "source": "NRK",
+   "summary": "Ei kvinne og tre barn vart knivstukne og drepne i St. Petersburg andre juledag.",
+   "img": "",
+   "date": "2026-12-27T00:51:07+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Demonstrasjonar mot Israels nye regjering",
    "source": "NRK",
-   "summary": "Protestane mot Israels nye regjering held fram, med Gadi Eisenkot som statsminister, held fram i Tel Aviv laurdag kveld.",
+   "summary": "Protestane mot Israels nye regjering, med Gadi Eisenkot som statsminister, held fram i Tel Aviv laurdag kveld.",
    "img": "",
    "date": "2026-12-26T23:31:05+00:00"
   },
@@ -394,16 +404,6 @@
    "summary": "Den israelske hæren opplyser å ha drept en av lederne i Hizbollah-militsen, men har ikke navngitt vedkommende. Målet for det israelske angrepet var ifølge The Times of Israel Hizbollahs militære stabssjef Bilal Abu Issa. Lørdagens angrep var rettet mot Dohat a",
    "img": "",
    "date": "2026-12-26T20:33:33+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Kommentar: Russland og Ukraina uenige om når Jesus ble født",
-   "source": "NRK",
-   "summary": "Den ortodokse kirken i Ukraina insisterer på å feire jul 25. desember. Ledelsen i Kreml mener det er galskap.",
-   "img": "",
-   "date": "2026-12-26T21:07:04+00:00"
   }
  ]
 }
