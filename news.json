@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:05:52.605469+00:00",
+ "updated": "2026-12-27T21:25:37.544188+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -249,6 +249,16 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
+   "title": "North Sea - Fishing, Shipping, Oil",
+   "source": "Britannica",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-25T08:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
    "title": "Subsea7 awarded contract in the UK North Sea",
    "source": "World Pipelines",
    "summary": "",
@@ -264,16 +274,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-23T08:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Equinor, Aker BP, and Vår Energi come up dry in North Sea",
-   "source": "Offshore Energy",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T07:21:13+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -296,16 +296,6 @@
    "date": "2026-12-23T18:32:06+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
-   "source": "Natural Gas Intelligence",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T15:57:23+00:00"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -324,6 +314,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-21T13:55:58+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
+   "source": "Natural Gas Intelligence",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T15:57:23+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -369,41 +369,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Vil ha mer ramp blant ungdom: – Både sunt og fornuftig",
+   "title": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
    "source": "NRK",
-   "summary": "En hamburger på taket, en elefant i rundkjøringen, og et helt eget Hollywood-skilt. I over 200 år har en helt spesiell juletradisjon fått utvikle seg i sørlandsbygda.",
+   "summary": "Justisministeren åtvarar no om at fleire politistillingar kan bli ståande tomme neste år.",
    "img": "",
-   "date": "2026-12-27T16:42:45+00:00"
+   "date": "2026-12-27T20:37:23+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Røykutvikling på ferje på Ibestad",
+   "title": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
    "source": "NRK",
-   "summary": "Politiet ber folk om å stenge vindauge og halde seg innandørs.",
+   "summary": "Fra nyttår får 230 brannfolk i Vestfold én sjef. Fylket er først i landet og Regjeringen håper flere lar seg inspirere.",
    "img": "",
-   "date": "2026-12-27T15:21:32+00:00"
+   "date": "2026-12-27T20:04:48+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Tog evakuert i Danmark",
+   "title": "– Det er så vidt det er nok snø, men det går bra",
    "source": "NRK",
-   "summary": "Dansk politi har evakuert eit tog. Ein person er gripen sikta for truslar.",
+   "summary": "Skal man ut på ski i romjulen, må man på høyfjellet eller langt nord. Meteorologen tror vi må bli vant til milde og grønne julefeiringer.",
    "img": "",
-   "date": "2026-12-27T14:15:11+00:00"
+   "date": "2026-12-27T18:12:36+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Norske Cor Dekker med mirakel i dart-VM: – Jeg har ikke ord",
+   "title": "Ny studie: Kvar femte bilførar i alvorlege ulykker er ruspåverka",
    "source": "NRK",
-   "summary": "Med en overbevisende seier mot nederlandske Kevin Doets tok Cor Dekker seg nok en gang videre i VM i dart.",
+   "summary": "Bilførarar som hamnar i alvorlege ulykker har ofte mykje alkohol eller sløvande medisinar i blodet. Det viser ny norsk studie.",
    "img": "",
-   "date": "2026-12-27T14:07:46+00:00"
+   "date": "2026-12-27T18:38:34+00:00"
   }
  ]
 }
