@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:30:07.482702+00:00",
+ "updated": "2026-12-28T19:20:27.246815+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -189,6 +189,36 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
+   "title": "Cyan Sentinel takes offshore orderbook to seven",
+   "source": "Splash247",
+   "summary": "Aberdeen-based offshore vessel owner Cyan Sentinel has more than doubled its newbuilding programme with an order for four multipurpose support vessels in China. The Singapore-backed company has signed up for a quartet of 65 m DP2 multirole vessels at Yuexin Sh",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/Cyan-Sentinel.jpg",
+   "date": "2026-12-28T17:05:27+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Cadeler lines up two vessels for European foundation job",
+   "source": "Splash247",
+   "summary": "BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The Oslo- and New York-listed contractor will",
+   "img": "https://splash247.com/wp-content/uploads/2026/08/T-Class-Cadeler.jpg",
+   "date": "2026-12-28T16:56:51+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Seagems builds on Brazilian contract haul",
+   "source": "Splash247",
+   "summary": "Brazilian subsea contractor Seagems has lined up additional work for its pipelay support vessel Jade ahead of the vessel’s four-year charter with Petrobras. The joint venture between Oslo-listed Paratus Energy Services and Malaysia’s Vantris Energy has receive",
+   "img": "https://splash247.com/wp-content/uploads/2026/09/Sapura-Jade-Seagems.jpg",
+   "date": "2026-12-28T16:53:59+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
    "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
    "source": "Splash247",
    "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
@@ -204,26 +234,6 @@
    "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
    "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
    "date": "2026-12-24T15:40:11+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-   "source": "Splash247",
-   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
-   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
-   "date": "2026-12-24T15:34:37+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
-   "source": "Splash247",
-   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
-   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
-   "date": "2026-12-24T15:25:33+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -244,16 +254,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-21T19:36:43+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "North Sea - Fishing, Shipping, Oil",
-   "source": "Britannica",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-25T08:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -296,6 +296,16 @@
    "date": "2026-12-23T18:32:06+00:00"
   },
   {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
+   "source": "Natural Gas Intelligence",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T15:57:00+00:00"
+  },
+  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -306,24 +316,34 @@
    "date": "2026-12-22T22:43:53+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "$2.5 billion floating LNG project crosses the FID finish line",
-   "source": "Offshore Energy",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Sola ble norgesmester etter klokketrøbbel",
+   "source": "NRK Trøndelag",
+   "summary": "Like før ti minutter spilt ble NM-finalen i håndball mellom Sola og Byåsen i Oslo Spektrum stoppet som følge av en klokke som sluttet å tikke.",
    "img": "",
-   "date": "2026-12-23T12:24:12+00:00"
+   "date": "2026-12-28T18:55:08+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "KOIL Energy Bags Five-Year Subsea Equipment Supply Deal",
-   "source": "Marine Technology News",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Køyrde i 200 km/t: – Kan framstå som at han har vore ute etter å tøffe seg",
+   "source": "NRK Trøndelag",
+   "summary": "Mannen i slutten av 20-åra hadde tre ungdommar med seg i bilen. No må han sone 45 dagar i fengsel.",
    "img": "",
-   "date": "2026-12-21T13:55:58+00:00"
+   "date": "2026-12-28T15:44:16+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Dette er folkets turfavoritter",
+   "source": "NRK Trøndelag",
+   "summary": "Trekanten i Trollheimen klatrer til topps i ny nasjonal kåring.",
+   "img": "",
+   "date": "2026-12-28T09:49:12+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -336,74 +356,34 @@
    "date": "2026-12-27T15:26:17+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Rykker ut til trafikkulykke på E6",
-   "source": "NRK Trøndelag",
-   "summary": "Et kjøretøy skal ha rullet rundt og havnet i grøfta.",
-   "img": "",
-   "date": "2026-12-27T12:28:36+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Politiet bevæpnet seg etter trusler: – Kjørte av veien med politiet bak seg",
-   "source": "NRK Trøndelag",
-   "summary": "Mannen i 20-årene blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
-   "img": "",
-   "date": "2026-12-27T07:36:46+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Båt med fire personer om bord kantret i Trøndelag",
-   "source": "NRK Trøndelag",
-   "summary": "Alle fire er trygt på land.",
-   "img": "",
-   "date": "2026-12-26T15:29:48+00:00"
+   "title": "Flere hundre klager mot treningssentrene: – Tyder på at det ikke er helt enkelt for folk",
+   "source": "NRK",
+   "summary": "Treningssentrene prøver å lokke til seg kunder før nyttår, men Forbrukerrådet og Forbrukertilsynet følger nøye med.",
+   "img": "https://gfx.nrk.no/EUbdKdE40mEaUikBcJRkKApij8s6IzxzRUCVZZX7soig.jpg",
+   "date": "2026-12-28T18:43:11+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "– USA har angrepet Cuba",
+   "title": "UD åtvarar mot å reise til Cuba",
    "source": "NRK",
-   "summary": "Donald Trump sier de har gjennomført et begrenset angrep på Cuba. Civita-rådgiver Eirik Løkke utelukker ikke at det kan komme flere angrep.",
+   "summary": "Utanriksdepartementet innfører på nytt reiseåtvaringa for heile Cuba etter USAs angrep mot landet natt til måndag. I ei pressemelding skriv UD at dei rår frå å gjennomføre reiser som ikkje er er strengt naudsynte til Cuba. – Situasjonen er lite oversiktleg, og",
    "img": "",
-   "date": "2026-12-28T07:11:41+00:00"
+   "date": "2026-12-28T18:16:16+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Elleve savnet etter at boligblokk raste i Tyskland",
+   "title": "Storma til då bil gjekk i fjorden: – Å komme seg på land der er heilt umogleg",
    "source": "NRK",
-   "summary": "En lavblokk på fire etasjer raste sammen i byen Leverkusen vest i Tyskland natt til mandag. Brannmannskaper leter etter elleve savnede i ruinene. En person er allerede funnet. Lokalbefolkningen bes om å holde seg unna området og holde veiene åpne for redningst",
-   "img": "https://gfx.nrk.no/X3pSIY3qmubq50mrN9HrEQYyfDRNsodME11mC0Y-sj0Q.jpg",
-   "date": "2026-12-28T06:30:04+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Advarer mot useriøse smykkeselgere på Finn",
-   "source": "NRK",
-   "summary": "Selgere tilbyr smykker for millioner på Finn, men kan verken dokumentere at de er rettmessig eiere eller at smykkene er ekte.",
+   "summary": "Arild Fardal sprang til for å hjelpe då ein bil med to personar hamna i Sogndalsfjorden søndag.",
    "img": "",
-   "date": "2026-12-28T05:59:21+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ingen forstår teknologien vi nå slipper løs",
-   "source": "NRK",
-   "summary": "Ingen vet hvordan KI-er fungerer. Nå advarer flere KI-eksperter om at vi veldig snart mister kontrollen.",
-   "img": "",
-   "date": "2026-12-28T05:24:18+00:00"
+   "date": "2026-12-28T15:27:45+00:00"
   }
  ]
 }
