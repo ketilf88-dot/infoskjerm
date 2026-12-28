@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-27T21:25:37.544188+00:00",
+ "updated": "2026-12-28T01:26:41.674096+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -186,46 +187,6 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-   "source": "Splash247",
-   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
-   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
-   "date": "2026-12-24T15:44:18+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Eldorado Drilling strikes deal for SFL semisub",
-   "source": "Splash247",
-   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
-   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
-   "date": "2026-12-24T15:40:11+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-   "source": "Splash247",
-   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
-   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
-   "date": "2026-12-24T15:34:37+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
-   "source": "Splash247",
-   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
-   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
-   "date": "2026-12-24T15:25:33+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -309,21 +270,21 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
+   "title": "$2.5 billion floating LNG project crosses the FID finish line",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-23T12:24:12+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
    "title": "KOIL Energy Bags Five-Year Subsea Equipment Supply Deal",
    "source": "Marine Technology News",
    "summary": "",
    "img": "",
    "date": "2026-12-21T13:55:58+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
-   "source": "Natural Gas Intelligence",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T15:57:23+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -369,41 +330,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Trump snur og vil ikke signere brikkelov mot Kina",
+   "source": "NRK",
+   "summary": "USAs president Donald Trump vil likevel ikke signere eksportloven for avanserte databrikker til Kina, men lar vedtaket gå gjennom.",
+   "img": "",
+   "date": "2026-12-28T00:12:29+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Klar for stjernemøte: – Blåser i hvem jeg spiller mot",
+   "source": "NRK",
+   "summary": "Cor Dekker fortsetter å levere i dart-VM. Nå venter verdensstjernen i neste runde.",
+   "img": "",
+   "date": "2026-12-27T14:07:46+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Støtten til vindkraft går ned",
+   "source": "NRK",
+   "summary": "Stadig færre støtter vindkraftproduksjon, viser en ny undersøkelse. Folk som har levd med vindturbiner i flere år er også skeptiske.",
+   "img": "",
+   "date": "2026-12-27T21:04:24+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
    "source": "NRK",
    "summary": "Justisministeren åtvarar no om at fleire politistillingar kan bli ståande tomme neste år.",
    "img": "",
    "date": "2026-12-27T20:37:23+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
-   "source": "NRK",
-   "summary": "Fra nyttår får 230 brannfolk i Vestfold én sjef. Fylket er først i landet og Regjeringen håper flere lar seg inspirere.",
-   "img": "",
-   "date": "2026-12-27T20:04:48+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "– Det er så vidt det er nok snø, men det går bra",
-   "source": "NRK",
-   "summary": "Skal man ut på ski i romjulen, må man på høyfjellet eller langt nord. Meteorologen tror vi må bli vant til milde og grønne julefeiringer.",
-   "img": "",
-   "date": "2026-12-27T18:12:36+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Ny studie: Kvar femte bilførar i alvorlege ulykker er ruspåverka",
-   "source": "NRK",
-   "summary": "Bilførarar som hamnar i alvorlege ulykker har ofte mykje alkohol eller sløvande medisinar i blodet. Det viser ny norsk studie.",
-   "img": "",
-   "date": "2026-12-27T18:38:34+00:00"
   }
  ]
 }
