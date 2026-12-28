@@ -1,11 +1,30 @@
 {
- "updated": "2026-12-28T01:26:41.674096+00:00",
+ "updated": "2026-12-28T08:30:07.482702+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247"
+  "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Aker Solutions wins FEED contract for Equinor tie-back project to Åsgard B",
+   "source": "Aker Solutions ASA",
+   "summary": "28 December 2026 - Aker Solutions has been awarded a front-end engineering and design (FEED) contract by Equinor to prepare the Åsgard B platform for production from the Linnorm and Mistral Sør subsea tie-back development at Haltenbanken in the Norwegian Sea.",
+   "img": "",
+   "date": "2026-12-28T06:59:58.074Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 4,
+   "title": "TGS Awarded OBN Contract in West Africa",
+   "source": "TGS ASA",
+   "summary": "OSLO, Norway (28 December 2026) - TGS, a leading global provider of energy data and intelligence, is pleased to announce the award of an ocean bottom node (OBN) acquisition contract in West Africa.",
+   "img": "",
+   "date": "2026-12-28T06:00:01.534Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -87,26 +106,6 @@
    "date": "2026-12-22T10:48:10.147Z"
   },
   {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "BW Offshore: Increases ownership in BW Opal to 75%",
-   "source": "BW Offshore Limited",
-   "summary": "Increases ownership in BW Opal to 75% BW Offshore Limited (\"BW Offshore\") has agreed, through its subsidiary BW Offshore Holdings Pte. Ltd., to acquire a further 24% shareholding in BW Offshore Aus-JV Pte. Ltd.",
-   "img": "",
-   "date": "2026-12-22T06:30:01.194Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Borr Drilling Limited - Notification of PDMR Transaction",
-   "source": "Borr Drilling Limited",
-   "summary": "Hamilton, Bermuda, December 21, 2026 - Borr Drilling Limited (NYSE and OSE: BORR) (the \"Company\") has received notification of a transaction in its securities related to Mr.",
-   "img": "",
-   "date": "2026-12-21T22:19:51.235Z"
-  },
-  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
@@ -185,6 +184,46 @@
    "summary": "Norway will further restrict where oil companies can explore in the Arctic in future, under a fiscal budget deal the minority Labour government concluded on Monday with its partners to avoid a government collapse.",
    "img": "",
    "date": "2026-12-07T10:01:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+   "source": "Splash247",
+   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
+   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
+   "date": "2026-12-24T15:44:18+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Eldorado Drilling strikes deal for SFL semisub",
+   "source": "Splash247",
+   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
+   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
+   "date": "2026-12-24T15:40:11+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+   "source": "Splash247",
+   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s S",
+   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
+   "date": "2026-12-24T15:34:37+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 1,
+   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+   "source": "Splash247",
+   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on Decem",
+   "img": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker.jpg",
+   "date": "2026-12-24T15:25:33+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -330,41 +369,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Trump snur og vil ikke signere brikkelov mot Kina",
+   "title": "– USA har angrepet Cuba",
    "source": "NRK",
-   "summary": "USAs president Donald Trump vil likevel ikke signere eksportloven for avanserte databrikker til Kina, men lar vedtaket gå gjennom.",
+   "summary": "Donald Trump sier de har gjennomført et begrenset angrep på Cuba. Civita-rådgiver Eirik Løkke utelukker ikke at det kan komme flere angrep.",
    "img": "",
-   "date": "2026-12-28T00:12:29+00:00"
+   "date": "2026-12-28T07:11:41+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Klar for stjernemøte: – Blåser i hvem jeg spiller mot",
+   "title": "Elleve savnet etter at boligblokk raste i Tyskland",
    "source": "NRK",
-   "summary": "Cor Dekker fortsetter å levere i dart-VM. Nå venter verdensstjernen i neste runde.",
-   "img": "",
-   "date": "2026-12-27T14:07:46+00:00"
+   "summary": "En lavblokk på fire etasjer raste sammen i byen Leverkusen vest i Tyskland natt til mandag. Brannmannskaper leter etter elleve savnede i ruinene. En person er allerede funnet. Lokalbefolkningen bes om å holde seg unna området og holde veiene åpne for redningst",
+   "img": "https://gfx.nrk.no/X3pSIY3qmubq50mrN9HrEQYyfDRNsodME11mC0Y-sj0Q.jpg",
+   "date": "2026-12-28T06:30:04+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Støtten til vindkraft går ned",
+   "title": "Advarer mot useriøse smykkeselgere på Finn",
    "source": "NRK",
-   "summary": "Stadig færre støtter vindkraftproduksjon, viser en ny undersøkelse. Folk som har levd med vindturbiner i flere år er også skeptiske.",
+   "summary": "Selgere tilbyr smykker for millioner på Finn, men kan verken dokumentere at de er rettmessig eiere eller at smykkene er ekte.",
    "img": "",
-   "date": "2026-12-27T21:04:24+00:00"
+   "date": "2026-12-28T05:59:21+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
+   "title": "Ingen forstår teknologien vi nå slipper løs",
    "source": "NRK",
-   "summary": "Justisministeren åtvarar no om at fleire politistillingar kan bli ståande tomme neste år.",
+   "summary": "Ingen vet hvordan KI-er fungerer. Nå advarer flere KI-eksperter om at vi veldig snart mister kontrollen.",
    "img": "",
-   "date": "2026-12-27T20:37:23+00:00"
+   "date": "2026-12-28T05:24:18+00:00"
   }
  ]
 }
