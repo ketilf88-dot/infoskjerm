@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:32:11.096722+00:00",
+ "updated": "2026-12-29T09:59:31.744552+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -269,21 +269,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "The Norwegian Offshore Directorate",
-   "source": "Sokkeldirektoratet",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-23T08:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Subsea7 awarded contract in the UK North Sea",
    "source": "World Pipelines",
    "summary": "",
    "img": "",
    "date": "2026-12-24T09:10:10+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "The Norwegian Offshore Directorate",
+   "source": "Sokkeldirektoratet",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-23T08:00:00+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -326,14 +326,34 @@
    "date": "2026-12-22T22:43:53+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "$2.5 billion floating LNG project crosses the FID finish line",
-   "source": "Offshore Energy",
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "OceanAlpha’s L42 USV Advances Uncrewed Hydrographic Surveying in African Waters",
+   "source": "Offshore Engineer Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-23T12:24:12+00:00"
+   "date": "2026-12-24T10:47:52+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "En person siktet etter voldshendelse i Namdalen",
+   "source": "NRK Trøndelag",
+   "summary": "En kvinne fikk skader etter voldsepisoden. Politiet omtaler saken som alvorlig.",
+   "img": "",
+   "date": "2026-12-29T07:22:44+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Leteaksjon i Trondheim",
+   "source": "NRK Trøndelag",
+   "summary": "Det letes etter en kvinne i 30-årene som ble meldt savna av nær familie sent mandag kveld.",
+   "img": "",
+   "date": "2026-12-29T05:19:59+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -356,54 +376,44 @@
    "date": "2026-12-28T15:44:16+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Dette er folkets turfavoritter",
-   "source": "NRK Trøndelag",
-   "summary": "Trekanten i Trollheimen klatrer til topps i ny nasjonal kåring.",
+   "title": "Forventa batterifabrikk – fekk datasenter",
+   "source": "NRK",
+   "summary": "Politikarane meiner dei blei førespegla ein batterifabrikk. No reiser det seg eit 70.000 kvadratmeter stort datasenter på Jæren. – Hadde eg visst kva dette skulle bli, hadde eg stemt nei.",
    "img": "",
-   "date": "2026-12-28T09:49:12+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Røykutvikling på institusjon i Trondheim",
-   "source": "NRK Trøndelag",
-   "summary": "Åtte er evakuert etter røykutvikling fra et askebeger ble tømt i en søppelbøtte.",
-   "img": "",
-   "date": "2026-12-27T15:26:17+00:00"
+   "date": "2026-12-29T09:50:10+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Demonstranter samles over hele verden etter angrepet på Cuba",
+   "title": "Oppdaget ugle i pip-a: – Den var helt skremt",
    "source": "NRK",
-   "summary": "Angrepet både hylles og fordømmes i flere store byer verden rundt. I Oslo har også folk samlet seg.",
+   "summary": "Hjemme fra juleferie oppdaget familien at det var noe annet enn julenissen som hadde kommet ned pipa.",
    "img": "",
-   "date": "2026-12-28T20:23:08+00:00"
+   "date": "2026-12-29T08:53:49+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "KI gjør feil i legejournaler: – En god venn med dårlige sider",
+   "title": "Tjente penger på Cuba-angrepet",
    "source": "NRK",
-   "summary": "KI-verktøy lagde alvorlige feil i nær 12 prosent av journalene etter samtaler mellom lege og pasient.",
+   "summary": "Nyopprettede kontoer på Polymarket tjente penger på at USA angrep Cuba.",
    "img": "",
-   "date": "2026-12-28T19:44:11+00:00"
+   "date": "2026-12-29T08:36:22+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Flere hundre klager mot treningssentrene: – Tyder på at det ikke er helt enkelt for folk",
+   "title": "Milliardæren Michele (67) utfordrer fotballgutta",
    "source": "NRK",
-   "summary": "Treningssentrene prøver å lokke til seg kunder før nyttår, men Forbrukerrådet og Forbrukertilsynet følger nøye med.",
-   "img": "https://gfx.nrk.no/EUbdKdE40mEaUikBcJRkKApij8s6IzxzRUCVZZX7soig.jpg",
-   "date": "2026-12-28T18:43:11+00:00"
+   "summary": "Michele Kang har kjøpt tre topplag i tre land for å gi kvinnene like vilkår som herrene. Men er hun for mektig for fotballens beste?",
+   "img": "",
+   "date": "2026-12-29T05:59:28+00:00"
   }
  ]
 }
