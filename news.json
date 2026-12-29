@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:45:36.498497+00:00",
+ "updated": "2026-12-29T22:56:31.001454+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -306,14 +306,14 @@
    "date": "2026-12-24T15:57:00+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "UTM FLNG, NNPC take FID on $2.5-billion FLNG project",
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "BP advances deepwater exploration deal offshore Gabon",
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-22T22:43:53+00:00"
+   "date": "2026-12-27T23:34:40+00:00"
   },
   {
    "tag": "Offshore · Globalt",
@@ -359,7 +359,7 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Leteaksjon i Bymarka avsluttet – kvinne funnet død",
+   "title": "Leteaksjon i Bymarka avsluttet",
    "source": "NRK Trøndelag",
    "summary": "En omfattende leteaksjon har pågått i Bymarka etter at en kvinne i 30-årene ble meldt savnet av nær familie sent mandag kveld.",
    "img": "",
@@ -369,31 +369,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Dekkers uvanlige grep før stjernemøtet: – Det hjelper mye",
+   "title": "Frustrert Haaland fikk drakten revet i stykker: – Han er noe for seg selv",
    "source": "NRK",
-   "summary": "Cor Dekker tar et grep «ingen» andre gjør. Men nordmannen har flere triks på lur før møtet med verdenseneren tirsdag kveld.",
+   "summary": "Erling Braut Haaland (26) havnet i fokus flere ganger da Manchester City slet voldsomt borte mot Everton tirsdag kveld.",
    "img": "",
-   "date": "2026-12-29T16:37:29+00:00"
+   "date": "2026-12-29T22:08:03+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Tre vogntog kollidert",
+   "title": "Kan Trump velte det cubanske regimet?",
    "source": "NRK",
-   "summary": "Tre vogntog har kollidert på E134 på Haukelivegen ved Røldal i Ullensvang kommune. Vegen er heilt stengd.",
+   "summary": "Verden følger spent med på hva som blir neste trekk på Cuba. Eksperter tror regimeendring er lite sannsynlig.",
    "img": "",
-   "date": "2026-12-29T15:40:00+00:00"
+   "date": "2026-12-29T21:40:37+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Dramatisk fall for norsk håp – fraktet vekk på båre",
+   "title": "Slik gjorde Magnus Carlsen sjakk til «big business»",
    "source": "NRK",
-   "summary": "Isak Andreas Langmo ble liggende i snøen mens sikkerhetspersonell kom løpende til. Så hoppet Marius Lindvik inn til ledelse.",
+   "summary": "Kontroversene øker interessen rundt Magnus Carlsen. Det har bidratt til å gjøre ham til den profilen han er, mener manageren.",
    "img": "",
-   "date": "2026-12-29T15:47:02+00:00"
+   "date": "2026-12-29T21:26:24+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Draumeferien kan fort by på overraskingar",
+   "source": "NRK",
+   "summary": "Å bestille ferie på nett er eit større sjansespel for nokon enn for andre, viser ny studie.",
+   "img": "",
+   "date": "2026-12-29T19:36:48+00:00"
   }
  ]
 }
