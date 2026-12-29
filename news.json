@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:59:31.744552+00:00",
+ "updated": "2026-12-29T17:45:36.498497+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -186,6 +186,26 @@
    "date": "2026-12-07T10:01:00+00:00"
   },
   {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 2,
+   "title": "Aker Solutions scores Equinor platform revamp work",
+   "source": "Splash247",
+   "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to t",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/Asgard-B-Aker-Solutions.jpg",
+   "date": "2026-12-29T16:32:44+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 2,
+   "title": "TGS bags fresh West African seismic work",
+   "source": "Splash247",
+   "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry ou",
+   "img": "https://splash247.com/wp-content/uploads/2024/07/TGS-OBN-1.jpg",
+   "date": "2026-12-29T16:30:11+00:00"
+  },
+  {
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 1,
@@ -216,26 +236,6 @@
    "date": "2026-12-28T16:53:59+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-   "source": "Splash247",
-   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora ",
-   "img": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras.jpg",
-   "date": "2026-12-24T15:44:18+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Eldorado Drilling strikes deal for SFL semisub",
-   "source": "Splash247",
-   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price",
-   "img": "https://splash247.com/wp-content/uploads/2022/05/west-hercules.jpg",
-   "date": "2026-12-24T15:40:11+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -244,16 +244,6 @@
    "summary": "",
    "img": "",
    "date": "2026-12-28T19:37:25+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "DOF wins major TAQA UK North Sea subsea decommissioning contract",
-   "source": "World Oil",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-22T17:37:50+00:00"
   },
   {
    "tag": "Offshore · Globalt",
@@ -269,21 +259,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "Subsea7 awarded contract in the UK North Sea",
-   "source": "World Pipelines",
+   "title": "North Sea - Fishing, Shipping, Oil",
+   "source": "Britannica",
    "summary": "",
    "img": "",
-   "date": "2026-12-24T09:10:10+00:00"
+   "date": "2026-12-25T08:00:00+00:00"
   },
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "The Norwegian Offshore Directorate",
-   "source": "Sokkeldirektoratet",
+   "title": "Subsea7 awarded contract in the UK North Sea",
+   "source": "World Pipelines",
    "summary": "",
    "img": "",
-   "date": "2026-12-23T08:00:00+00:00"
+   "date": "2026-12-24T09:10:10+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -326,22 +316,42 @@
    "date": "2026-12-22T22:43:53+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "OceanAlpha’s L42 USV Advances Uncrewed Hydrographic Surveying in African Waters",
-   "source": "Offshore Engineer Magazine",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "$2.5 billion floating LNG project crosses the FID finish line",
+   "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-12-24T10:47:52+00:00"
+   "date": "2026-12-23T12:24:12+00:00"
   },
   {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "En person siktet etter voldshendelse i Namdalen",
+   "title": "Barn påkjørt av bil i Trondheim",
    "source": "NRK Trøndelag",
-   "summary": "En kvinne fikk skader etter voldsepisoden. Politiet omtaler saken som alvorlig.",
+   "summary": "Et barn er sendt til sykehus etter å ha blitt påkjørt i et gangfelt.",
+   "img": "",
+   "date": "2026-12-29T15:16:33+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Store skader på bolig i Rørvik etter brann – huseier var ikke hjemme",
+   "source": "NRK Trøndelag",
+   "summary": "Røykdykkere ble sendt inn i huset.",
+   "img": "",
+   "date": "2026-12-29T14:45:22+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Mann siktet etter voldshendelse i Namdalen",
+   "source": "NRK Trøndelag",
+   "summary": "En kvinne ble sendt til sykehuset med alvorlige skader.",
    "img": "",
    "date": "2026-12-29T07:22:44+00:00"
   },
@@ -349,71 +359,41 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Leteaksjon i Trondheim",
+   "title": "Leteaksjon i Bymarka avsluttet – kvinne funnet død",
    "source": "NRK Trøndelag",
-   "summary": "Det letes etter en kvinne i 30-årene som ble meldt savna av nær familie sent mandag kveld.",
+   "summary": "En omfattende leteaksjon har pågått i Bymarka etter at en kvinne i 30-årene ble meldt savnet av nær familie sent mandag kveld.",
    "img": "",
    "date": "2026-12-29T05:19:59+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Sola ble norgesmester etter klokketrøbbel",
-   "source": "NRK Trøndelag",
-   "summary": "Like før ti minutter spilt ble NM-finalen i håndball mellom Sola og Byåsen i Oslo Spektrum stoppet som følge av en klokke som sluttet å tikke.",
+   "title": "Dekkers uvanlige grep før stjernemøtet: – Det hjelper mye",
+   "source": "NRK",
+   "summary": "Cor Dekker tar et grep «ingen» andre gjør. Men nordmannen har flere triks på lur før møtet med verdenseneren tirsdag kveld.",
    "img": "",
-   "date": "2026-12-28T18:55:08+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Køyrde i 200 km/t: – Kan framstå som at han har vore ute etter å tøffe seg",
-   "source": "NRK Trøndelag",
-   "summary": "Mannen i slutten av 20-åra hadde tre ungdommar med seg i bilen. No må han sone 45 dagar i fengsel.",
-   "img": "",
-   "date": "2026-12-28T15:44:16+00:00"
+   "date": "2026-12-29T16:37:29+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Forventa batterifabrikk – fekk datasenter",
+   "title": "Tre vogntog kollidert",
    "source": "NRK",
-   "summary": "Politikarane meiner dei blei førespegla ein batterifabrikk. No reiser det seg eit 70.000 kvadratmeter stort datasenter på Jæren. – Hadde eg visst kva dette skulle bli, hadde eg stemt nei.",
+   "summary": "Tre vogntog har kollidert på E134 på Haukelivegen ved Røldal i Ullensvang kommune. Vegen er heilt stengd.",
    "img": "",
-   "date": "2026-12-29T09:50:10+00:00"
+   "date": "2026-12-29T15:40:00+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Oppdaget ugle i pip-a: – Den var helt skremt",
+   "title": "Dramatisk fall for norsk håp – fraktet vekk på båre",
    "source": "NRK",
-   "summary": "Hjemme fra juleferie oppdaget familien at det var noe annet enn julenissen som hadde kommet ned pipa.",
+   "summary": "Isak Andreas Langmo ble liggende i snøen mens sikkerhetspersonell kom løpende til. Så hoppet Marius Lindvik inn til ledelse.",
    "img": "",
-   "date": "2026-12-29T08:53:49+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Tjente penger på Cuba-angrepet",
-   "source": "NRK",
-   "summary": "Nyopprettede kontoer på Polymarket tjente penger på at USA angrep Cuba.",
-   "img": "",
-   "date": "2026-12-29T08:36:22+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Milliardæren Michele (67) utfordrer fotballgutta",
-   "source": "NRK",
-   "summary": "Michele Kang har kjøpt tre topplag i tre land for å gi kvinnene like vilkår som herrene. Men er hun for mektig for fotballens beste?",
-   "img": "",
-   "date": "2026-12-29T05:59:28+00:00"
+   "date": "2026-12-29T15:47:02+00:00"
   }
  ]
 }
