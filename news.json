@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:20:27.246815+00:00",
+ "updated": "2026-12-29T02:32:11.096722+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -239,6 +239,16 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
+   "title": "Equinor awards FEED contract for subsea tie-back development",
+   "source": "Oil & Gas Journal",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-28T19:37:25+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
    "title": "DOF wins major TAQA UK North Sea subsea decommissioning contract",
    "source": "World Oil",
    "summary": "",
@@ -246,24 +256,14 @@
    "date": "2026-12-22T17:37:50+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Norway Oil Service Workers’ Strike Cuts Output by 2.4 Million boe, Industry Group Says",
-   "source": "EnergyNow.com",
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Finder Awards SLB OneSubsea EPC Contract For KTJ Subsea Production System",
+   "source": "Ocean News & Technology",
    "summary": "",
    "img": "",
-   "date": "2026-12-21T19:36:43+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea7 awarded contract in the UK North Sea",
-   "source": "World Pipelines",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T09:10:10+00:00"
+   "date": "2026-12-28T15:27:46+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -274,6 +274,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-23T08:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Subsea7 awarded contract in the UK North Sea",
+   "source": "World Pipelines",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T09:10:10+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -314,6 +324,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-22T22:43:53+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "$2.5 billion floating LNG project crosses the FID finish line",
+   "source": "Offshore Energy",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-23T12:24:12+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -359,31 +379,31 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Demonstranter samles over hele verden etter angrepet på Cuba",
+   "source": "NRK",
+   "summary": "Angrepet både hylles og fordømmes i flere store byer verden rundt. I Oslo har også folk samlet seg.",
+   "img": "",
+   "date": "2026-12-28T20:23:08+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "KI gjør feil i legejournaler: – En god venn med dårlige sider",
+   "source": "NRK",
+   "summary": "KI-verktøy lagde alvorlige feil i nær 12 prosent av journalene etter samtaler mellom lege og pasient.",
+   "img": "",
+   "date": "2026-12-28T19:44:11+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Flere hundre klager mot treningssentrene: – Tyder på at det ikke er helt enkelt for folk",
    "source": "NRK",
    "summary": "Treningssentrene prøver å lokke til seg kunder før nyttår, men Forbrukerrådet og Forbrukertilsynet følger nøye med.",
    "img": "https://gfx.nrk.no/EUbdKdE40mEaUikBcJRkKApij8s6IzxzRUCVZZX7soig.jpg",
    "date": "2026-12-28T18:43:11+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "UD åtvarar mot å reise til Cuba",
-   "source": "NRK",
-   "summary": "Utanriksdepartementet innfører på nytt reiseåtvaringa for heile Cuba etter USAs angrep mot landet natt til måndag. I ei pressemelding skriv UD at dei rår frå å gjennomføre reiser som ikkje er er strengt naudsynte til Cuba. – Situasjonen er lite oversiktleg, og",
-   "img": "",
-   "date": "2026-12-28T18:16:16+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Storma til då bil gjekk i fjorden: – Å komme seg på land der er heilt umogleg",
-   "source": "NRK",
-   "summary": "Arild Fardal sprang til for å hjelpe då ein bil med to personar hamna i Sogndalsfjorden søndag.",
-   "img": "",
-   "date": "2026-12-28T15:27:45+00:00"
   }
  ]
 }
