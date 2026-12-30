@@ -1,11 +1,20 @@
 {
- "updated": "2026-12-30T03:11:51.508542+00:00",
+ "updated": "2026-12-30T10:39:57.170695+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Splash247"
+  "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "TGS Awarded OBN Acquisition and Imaging Contract in Latin America",
+   "source": "TGS ASA",
+   "summary": "OSLO, Norway (30 December 2026) - TGS, a leading global provider of energy data and intelligence, is pleased to announce the award of an ocean bottom node (OBN) acquisition and imaging contract in Latin America.",
+   "img": "",
+   "date": "2026-12-30T06:00:01.444Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -129,6 +138,26 @@
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
+   "weight": 2,
+   "title": "Aker Solutions scores Equinor platform revamp work",
+   "source": "Splash247",
+   "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to t",
+   "img": "https://splash247.com/wp-content/uploads/2026/12/Asgard-B-Aker-Solutions.jpg",
+   "date": "2026-12-29T16:32:44+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 2,
+   "title": "TGS bags fresh West African seismic work",
+   "source": "Splash247",
+   "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry ou",
+   "img": "https://splash247.com/wp-content/uploads/2024/07/TGS-OBN-1.jpg",
+   "date": "2026-12-29T16:30:11+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
    "weight": 3,
    "title": "Equinor awards FEED contract for subsea tie-back development",
    "source": "Oil & Gas Journal",
@@ -220,6 +249,16 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Eldre kvinne funnet etter leteaksjon",
+   "source": "NRK Trøndelag",
+   "summary": "Kvinnen ble funnet innendørs etter å ha vært savnet i flere timer.",
+   "img": "",
+   "date": "2026-12-30T06:52:07+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Barn påkjørt av bil i Trondheim",
    "source": "NRK Trøndelag",
    "summary": "Et barn er sendt til sykehus etter å ha blitt påkjørt i et gangfelt.",
@@ -247,54 +286,34 @@
    "date": "2026-12-29T07:22:44+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Leteaksjon i Bymarka avsluttet",
-   "source": "NRK Trøndelag",
-   "summary": "En omfattende leteaksjon har pågått i Bymarka etter at en kvinne i 30-årene ble meldt savnet av nær familie sent mandag kveld.",
+   "title": "Expressen: Steinar Wangen dømt i Sverige",
+   "source": "NRK",
+   "summary": "En svensk lagmannsrett mener Wangen har gjort seg skyldig i fire tilfeller av oppfordring til selvmord, ifølge avisen.",
    "img": "",
-   "date": "2026-12-29T05:19:59+00:00"
+   "date": "2026-12-30T10:20:34+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Advarer om nye missilangrep i Ukraina",
+   "title": "Trodde han oppfylte alle krav – så kom avslaget",
    "source": "NRK",
-   "summary": "Flere skal ha blitt såret i et tidligere luftangrep mot Kyiv natt til onsdag.",
+   "summary": "Oljepioneren Jan Birger Aarsland blir verre dag for dag. Kompensasjonen skulle være en trøst, men den får 7 av 10 avslag på.",
    "img": "",
-   "date": "2026-12-30T00:31:00+00:00"
+   "date": "2026-12-30T09:19:13+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
+   "title": "Metas KI-sjef: Mennesker er «tilbakestående»",
    "source": "NRK",
-   "summary": "Det norske darteventyret sa stopp i fjerde runde.",
+   "summary": "I et hemmelig opptak hevder Metas KI-sjef at KI vil erstatte oss alle, ifølge The New York Times. Ekspert tror holdningen er utbredt.",
    "img": "",
-   "date": "2026-12-29T22:57:12+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Frustrert Haaland fikk drakten revet i stykker: – Han er noe for seg selv",
-   "source": "NRK",
-   "summary": "Erling Braut Haaland (26) havnet i fokus flere ganger da Manchester City slet voldsomt borte mot Everton tirsdag kveld.",
-   "img": "",
-   "date": "2026-12-29T22:08:03+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Kan Trump velte det cubanske regimet?",
-   "source": "NRK",
-   "summary": "Verden følger spent med på hva som blir neste trekk på Cuba. Eksperter tror regimeendring er lite sannsynlig.",
-   "img": "",
-   "date": "2026-12-29T21:40:37+00:00"
+   "date": "2026-12-30T08:28:38+00:00"
   }
  ]
 }
