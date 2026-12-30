@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-30T10:39:57.170695+00:00",
+ "updated": "2026-12-30T18:01:21.595992+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Subsea Afrika"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Borr Drilling Limited - Notification of PDMR Transactions",
+   "source": "Borr Drilling Limited",
+   "summary": "Hamilton, Bermuda, December 30, 2026 - Borr Drilling Limited (NYSE and OSE: BORR) (the \"Company\") has received notification of transactions in its securities related to the following persons discharging managerial responsibilities (\"PDMRs\") in the Company: - …",
+   "img": "",
+   "date": "2026-12-30T11:35:00.000Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -186,64 +197,14 @@
    "date": "2026-12-25T08:00:00+00:00"
   },
   {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
-   "title": "Subsea7 awarded contract in the UK North Sea",
-   "source": "World Pipelines",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Barn påkjørt av ATV",
+   "source": "NRK Trøndelag",
+   "summary": "Et barn er sendt til legevakt etter å ha blitt rygget på av en ATV.",
    "img": "",
-   "date": "2026-12-24T09:10:10+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "25 students complete Subsea Engineering Program in Namibia",
-   "source": "TechnipFMC plc",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-25T08:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
-   "source": "Oil & Gas Journal",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-23T18:32:06+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
-   "source": "Natural Gas Intelligence",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T15:57:00+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "BP advances deepwater exploration deal offshore Gabon",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-27T23:34:40+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "$2.5 billion floating LNG project crosses the FID finish line",
-   "source": "Offshore Energy",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-23T12:24:12+00:00"
+   "date": "2026-12-30T12:29:30+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -259,16 +220,6 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
-   "title": "Barn påkjørt av bil i Trondheim",
-   "source": "NRK Trøndelag",
-   "summary": "Et barn er sendt til sykehus etter å ha blitt påkjørt i et gangfelt.",
-   "img": "",
-   "date": "2026-12-29T15:16:33+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
    "title": "Store skader på bolig i Rørvik etter brann – huseier var ikke hjemme",
    "source": "NRK Trøndelag",
    "summary": "Røykdykkere ble sendt inn i huset.",
@@ -276,44 +227,44 @@
    "date": "2026-12-29T14:45:22+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Mann siktet etter voldshendelse i Namdalen",
-   "source": "NRK Trøndelag",
-   "summary": "En kvinne ble sendt til sykehuset med alvorlige skader.",
+   "title": "Stranda kval i Øygarden – har slite seg",
+   "source": "NRK",
+   "summary": "Den stranda kvalen i Øygarden skulle slepast vekk onsdag. No har han slite seg laus frå Kystvakta sitt fartøy.",
    "img": "",
-   "date": "2026-12-29T07:22:44+00:00"
+   "date": "2026-12-30T17:10:09+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Expressen: Steinar Wangen dømt i Sverige",
+   "title": "Kronikk: Cubakrisen",
    "source": "NRK",
-   "summary": "En svensk lagmannsrett mener Wangen har gjort seg skyldig i fire tilfeller av oppfordring til selvmord, ifølge avisen.",
+   "summary": "USAs angrep på Cuba handler ikke om Cuba.",
    "img": "",
-   "date": "2026-12-30T10:20:34+00:00"
+   "date": "2026-12-30T16:51:14+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Trodde han oppfylte alle krav – så kom avslaget",
+   "title": "TV 2: Én pågrepet for Hermès-tyveri",
    "source": "NRK",
-   "summary": "Oljepioneren Jan Birger Aarsland blir verre dag for dag. Kompensasjonen skulle være en trøst, men den får 7 av 10 avslag på.",
+   "summary": "En mann er pågrepet etter sjokkbrekket mot luksusbutikken i Oslo i november.",
    "img": "",
-   "date": "2026-12-30T09:19:13+00:00"
+   "date": "2026-12-30T13:58:08+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Metas KI-sjef: Mennesker er «tilbakestående»",
+   "title": "Slik var kong Haralds siste år",
    "source": "NRK",
-   "summary": "I et hemmelig opptak hevder Metas KI-sjef at KI vil erstatte oss alle, ifølge The New York Times. Ekspert tror holdningen er utbredt.",
+   "summary": "Han ga «Alt for Norge» helt til det siste. Nå forteller noen av dem som var tettest på hendelser i kong Haralds siste tid, om året de aldri glemmer.",
    "img": "",
-   "date": "2026-12-30T08:28:38+00:00"
+   "date": "2026-12-30T13:56:11+00:00"
   }
  ]
 }
