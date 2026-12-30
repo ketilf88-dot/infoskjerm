@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-30T18:01:21.595992+00:00",
+ "updated": "2026-12-30T23:32:57.450522+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy",
-  "Subsea Afrika"
+  "Offshore Energy"
  ],
  "items": [
   {
@@ -65,6 +64,16 @@
    "summary": "Solstad Maritime ASA (\"SOMA\") is pleased to announce that Subsea7 has declared a 1-year option for Normand Subsea, extending the firm contract period until the end of 2028. The contract has two remaining 1-year options.",
    "img": "",
    "date": "2026-12-23T07:30:08.792Z"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power",
+   "source": "gCaptain Offshore",
+   "summary": "Offshore wind installation giant Cadeler has secured a major foundation transport and installation contract in Europe worth an estimated €200 million to €300 million, further expanding its business beyond its...",
+   "img": "",
+   "date": "2026-12-30T19:46:38+00:00"
   },
   {
    "tag": "Offshore · Globalt",
@@ -139,16 +148,6 @@
   {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
-   "weight": 3,
-   "title": "Norway’s Government Limits Future Arctic Oil Drilling to Secure Backing for Budget",
-   "source": "gCaptain Offshore",
-   "summary": "Norway will further restrict where oil companies can explore in the Arctic in future, under a fiscal budget deal the minority Labour government concluded on Monday with its partners to avoid a government collapse.",
-   "img": "",
-   "date": "2026-12-07T10:01:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
    "weight": 2,
    "title": "Aker Solutions scores Equinor platform revamp work",
    "source": "Splash247",
@@ -197,6 +196,56 @@
    "date": "2026-12-25T08:00:00+00:00"
   },
   {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "25 students complete Subsea Engineering Program in Namibia",
+   "source": "TechnipFMC plc",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-25T08:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
+   "source": "Natural Gas Intelligence",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T15:57:00+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "BP advances deepwater exploration deal offshore Gabon",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-27T23:34:40+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "Saipem wins $3-billion Sub-Saharan Africa EPCI contract",
+   "source": "World Oil",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-30T21:13:15+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "OceanAlpha’s L42 USV Advances Uncrewed Hydrographic Surveying in African Waters",
+   "source": "Offshore Engineer Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-24T10:47:52+00:00"
+  },
+  {
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
@@ -230,41 +279,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Stranda kval i Øygarden – har slite seg",
+   "title": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
    "source": "NRK",
-   "summary": "Den stranda kvalen i Øygarden skulle slepast vekk onsdag. No har han slite seg laus frå Kystvakta sitt fartøy.",
+   "summary": "Mot Liverpool hadde Aston Villa full kontroll. Men noen sekunders hodemist fra Aston-Villa-stopperen ble til slutt skjebnesvangert.",
    "img": "",
-   "date": "2026-12-30T17:10:09+00:00"
+   "date": "2026-12-30T22:17:43+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kronikk: Cubakrisen",
+   "title": "Dovrebana open att",
    "source": "NRK",
-   "summary": "USAs angrep på Cuba handler ikke om Cuba.",
+   "summary": "Toglinja vart stengd mellom Lillehammer og Moelv. Feilen er no retta, opplyser Bane Nor seint onsdag kveld.",
    "img": "",
-   "date": "2026-12-30T16:51:14+00:00"
+   "date": "2026-12-30T21:18:33+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "TV 2: Én pågrepet for Hermès-tyveri",
+   "title": "Fikk oppdrettsanlegg til jul: – En stor sorg",
    "source": "NRK",
-   "summary": "En mann er pågrepet etter sjokkbrekket mot luksusbutikken i Oslo i november.",
+   "summary": "Få oppdrettsklager fører fram. Mens Ingjerd Sigmundstad Nicolaysen fremdeles venter på svar, fikk hun ny utsikt fra barndomshjemmet.",
    "img": "",
-   "date": "2026-12-30T13:58:08+00:00"
+   "date": "2026-12-30T21:20:58+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Slik var kong Haralds siste år",
+   "title": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
    "source": "NRK",
-   "summary": "Han ga «Alt for Norge» helt til det siste. Nå forteller noen av dem som var tettest på hendelser i kong Haralds siste tid, om året de aldri glemmer.",
+   "summary": "Det er stengt for togtrafikk mellom Moelv og Lillehammer som følge av en feil på sporet. Det skriver Bane Nor litt over halv ti onsdag kveld. En ny oppdatering om situasjonen er ventet om en time. Feilen kan påvirke linje F6 mellom Oslo og Trondheim, samt RE10",
    "img": "",
-   "date": "2026-12-30T13:56:11+00:00"
+   "date": "2026-12-30T21:15:33+00:00"
   }
  ]
 }
