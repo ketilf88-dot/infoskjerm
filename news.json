@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-29T22:56:31.001454+00:00",
+ "updated": "2026-12-30T03:11:51.508542+00:00",
  "sources": 8,
  "failed": [
-  "Offshore Energy"
+  "Offshore Energy",
+  "Splash247"
  ],
  "items": [
   {
@@ -44,66 +45,6 @@
    "summary": "Solstad Maritime ASA (\"SOMA\") is pleased to announce that Subsea7 has declared a 1-year option for Normand Subsea, extending the firm contract period until the end of 2028. The contract has two remaining 1-year options.",
    "img": "",
    "date": "2026-12-23T07:30:08.792Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Archer Limited announces leadership change",
-   "source": "Archer Limited",
-   "summary": "Hamilton, Bermuda (December 22, 2026) Archer Limited (\"Archer\") and Dag Skindlo have agreed that Mr. Skindlo will step down as Chief Executive Officer (\"CEO\"), effective December 22, 2026.",
-   "img": "",
-   "date": "2026-12-22T21:22:24.664Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "The Goldman Sachs Group, Inc. Disclosure in BORR DRILLING LIMITED",
-   "source": "Borr Drilling Limited",
-   "summary": "Please see attachment on www.newsweb.no",
-   "img": "",
-   "date": "2026-12-22T16:34:54.315Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Subsea 7 - Proposed Divestment of Seven Borealis",
-   "source": "Subsea 7 S.A.",
-   "summary": "Luxembourg - 22 December 2026 - Subsea 7 S.A. (Oslo Børs: SUBC, ADR: SUBCY) today announced that it has agreed to sell Seven Borealis to Allseas for $260 million.",
-   "img": "",
-   "date": "2026-12-22T12:40:07.508Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Havila Shipping ASA: Sale of Vessel, Redemption of Bond Loan and Partial Settlement in Connection with Bank Litigation",
-   "source": "Havila Shipping ASA",
-   "summary": "Havila Shipping ASA has today sold the subsea vessel Havila Subsea to a company owned by Havila Holding AS. The transaction has been carried out on arm's length terms, with independent external valuations forming the basis for determining the purchase price.",
-   "img": "",
-   "date": "2026-12-22T11:38:07.783Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Havila Shipping ASA: Salg av fartøy, innløsning av obligasjonslån og delvis oppgjør knyttet til tvistesaken med banker",
-   "source": "Havila Shipping ASA",
-   "summary": "Havila Shipping ASA har i dag solgt subsea fartøyet Havila Subsea til selskap eiet av Havila Holding AS. Transaksjonen er gjort på markedsmessige betingelser hvor eksterne verdivurderinger er lagt til grunn for verdifastsettelsen.",
-   "img": "",
-   "date": "2026-12-22T11:38:07.719Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Solstad Offshore ASA - Agreement for refinancing of the group's debt and financing of CSV Normand Maximus",
-   "source": "Solstad Offshore ASA",
-   "summary": "Skudeneshavn, 22 December 2026 Solstad Offshore ASA (\"Solstad Offshore\" or the \"Company\") is pleased to announce the signing of USD 230 million senior secured term loan facilities (the \"Term Loans\") and a USD 20 million revolving credit facility (the \"RCF\").",
-   "img": "",
-   "date": "2026-12-22T10:48:10.147Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -184,56 +125,6 @@
    "summary": "Norway will further restrict where oil companies can explore in the Arctic in future, under a fiscal budget deal the minority Labour government concluded on Monday with its partners to avoid a government collapse.",
    "img": "",
    "date": "2026-12-07T10:01:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 2,
-   "title": "Aker Solutions scores Equinor platform revamp work",
-   "source": "Splash247",
-   "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to t",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/Asgard-B-Aker-Solutions.jpg",
-   "date": "2026-12-29T16:32:44+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 2,
-   "title": "TGS bags fresh West African seismic work",
-   "source": "Splash247",
-   "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry ou",
-   "img": "https://splash247.com/wp-content/uploads/2024/07/TGS-OBN-1.jpg",
-   "date": "2026-12-29T16:30:11+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Cyan Sentinel takes offshore orderbook to seven",
-   "source": "Splash247",
-   "summary": "Aberdeen-based offshore vessel owner Cyan Sentinel has more than doubled its newbuilding programme with an order for four multipurpose support vessels in China. The Singapore-backed company has signed up for a quartet of 65 m DP2 multirole vessels at Yuexin Sh",
-   "img": "https://splash247.com/wp-content/uploads/2026/12/Cyan-Sentinel.jpg",
-   "date": "2026-12-28T17:05:27+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Cadeler lines up two vessels for European foundation job",
-   "source": "Splash247",
-   "summary": "BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The Oslo- and New York-listed contractor will",
-   "img": "https://splash247.com/wp-content/uploads/2026/08/T-Class-Cadeler.jpg",
-   "date": "2026-12-28T16:56:51+00:00"
-  },
-  {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 1,
-   "title": "Seagems builds on Brazilian contract haul",
-   "source": "Splash247",
-   "summary": "Brazilian subsea contractor Seagems has lined up additional work for its pipelay support vessel Jade ahead of the vessel’s four-year charter with Petrobras. The joint venture between Oslo-listed Paratus Energy Services and Malaysia’s Vantris Energy has receive",
-   "img": "https://splash247.com/wp-content/uploads/2026/09/Sapura-Jade-Seagems.jpg",
-   "date": "2026-12-28T16:53:59+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -369,6 +260,26 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Advarer om nye missilangrep i Ukraina",
+   "source": "NRK",
+   "summary": "Flere skal ha blitt såret i et tidligere luftangrep mot Kyiv natt til onsdag.",
+   "img": "",
+   "date": "2026-12-30T00:31:00+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
+   "source": "NRK",
+   "summary": "Det norske darteventyret sa stopp i fjerde runde.",
+   "img": "",
+   "date": "2026-12-29T22:57:12+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Frustrert Haaland fikk drakten revet i stykker: – Han er noe for seg selv",
    "source": "NRK",
    "summary": "Erling Braut Haaland (26) havnet i fokus flere ganger da Manchester City slet voldsomt borte mot Everton tirsdag kveld.",
@@ -384,26 +295,6 @@
    "summary": "Verden følger spent med på hva som blir neste trekk på Cuba. Eksperter tror regimeendring er lite sannsynlig.",
    "img": "",
    "date": "2026-12-29T21:40:37+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Slik gjorde Magnus Carlsen sjakk til «big business»",
-   "source": "NRK",
-   "summary": "Kontroversene øker interessen rundt Magnus Carlsen. Det har bidratt til å gjøre ham til den profilen han er, mener manageren.",
-   "img": "",
-   "date": "2026-12-29T21:26:24+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Draumeferien kan fort by på overraskingar",
-   "source": "NRK",
-   "summary": "Å bestille ferie på nett er eit større sjansespel for nokon enn for andre, viser ny studie.",
-   "img": "",
-   "date": "2026-12-29T19:36:48+00:00"
   }
  ]
 }
