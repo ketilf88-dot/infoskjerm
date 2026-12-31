@@ -1,10 +1,30 @@
 {
- "updated": "2026-12-31T11:44:50.817915+00:00",
+ "updated": "2026-12-31T19:02:27.259850+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Moreld ASA: Ocean Installer receives Limited Notice To Proceed",
+   "source": "Moreld ASA",
+   "summary": "Stavanger, 31 December: Ocean Installer AS, a wholly owned subsidiary of Moreld ASA, has received a Limited Notice To Proceed (LNTP) for a mega* project. The LNTP is from an undisclosed oil and gas operator.",
+   "img": "",
+   "date": "2026-12-31T18:00:05.085Z"
+  },
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Major Holding Notification",
+   "source": "Moreld ASA",
+   "summary": "Please see attachment on www.newsweb.no",
+   "img": "",
+   "date": "2026-12-31T16:37:06.697Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -189,16 +209,6 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
-   "source": "Natural Gas Intelligence",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-24T15:57:00+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Saipem wins $3-billion Sub-Saharan Africa EPCI contract",
    "source": "World Oil",
    "summary": "",
@@ -214,6 +224,26 @@
    "summary": "",
    "img": "",
    "date": "2026-12-27T23:34:40+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Disse sakene preget nyhetsbildet i Trøndelag i 2026",
+   "source": "NRK Trøndelag",
+   "summary": "To brannmenn mistet livet i brannen i Verdal, kong Harald gikk bort, Rosenborg fikk nye trenere, Norge tok OL-gull, og Åge Aleksandersen ble hedret med en kongelig utmerkelse. Dette er noen av sakene som preget året.",
+   "img": "",
+   "date": "2026-12-31T15:21:06+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Mann flydd til sykehus etter snøskuterulykke i Røros",
+   "source": "NRK Trøndelag",
+   "summary": "Ulykken skjedde i 14-tiden på nyttårsaften.",
+   "img": "",
+   "date": "2026-12-31T14:26:48+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -236,64 +266,44 @@
    "date": "2026-12-31T00:16:30+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Barn påkjørt av ATV",
-   "source": "NRK Trøndelag",
-   "summary": "Et barn er sendt til legevakt etter å ha blitt rygget på av en ATV.",
+   "title": "Kraftig bilbrann i parkeringskjeller i Drammen: – Smeller kraftig",
+   "source": "NRK",
+   "summary": "Det brenner i en parkeringskjeller i Drammen. Det skal være snakk om brann i flere biler. Det smeller kraftig fra brannen, ifølge politiet. De ber folk holde seg unna området. – En del ungdommer kom løpende ut av parkeringskjelleren i det brannen startet. En e",
    "img": "",
-   "date": "2026-12-30T12:29:30+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Eldre kvinne funnet etter leteaksjon",
-   "source": "NRK Trøndelag",
-   "summary": "Kvinnen ble funnet innendørs etter å ha vært savnet i flere timer.",
-   "img": "",
-   "date": "2026-12-30T06:52:07+00:00"
+   "date": "2026-12-31T18:55:48+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Warholm «tvingast» til å gjere endringar: – Leif har masa på meg i mange år",
+   "title": "Nyttårstale om takksemd",
    "source": "NRK",
-   "summary": "Karsten Warholm mista verdsrekorden og vann ikkje eit einaste løp mot rivalen i 2026. No har han planen klar for å slå tilbake.",
+   "summary": "Kong Haakon VIII held sin første nyttårstale som konge. Kongen skildrar eit krevjande år, men fokuserer på dei gode stundene.",
    "img": "",
-   "date": "2026-12-31T11:02:39+00:00"
+   "date": "2026-12-31T18:31:52+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Fullt snøkaos og kraftig vind kan stoppe Tour de Ski: – Sikkerhet er det viktigste",
+   "title": "Alt for kongen",
    "source": "NRK",
-   "summary": "Været i de franske alpene kan sette en stopper for Tour de Ski-åpningen fredag. Krisemøter avholdes på arenaen.",
+   "summary": "Hans Majestet Kongens Garde har vært kongehusets livgarde i 170 år. I år fikk soldatene bruk for alt de har lært.",
    "img": "",
-   "date": "2026-12-31T11:02:17+00:00"
+   "date": "2026-12-31T17:36:23+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Desse endringane slår ut i lommeboka di i 2027",
+   "title": "– Det pregar et heilt lokalsamfunn",
    "source": "NRK",
-   "summary": "Nyttår betyr endringar i kvardagsøkonomien over heile landet. Her er sju ting som blir dyrare, sju ting som blir billigare – og sju ting som kan slå begge vegar.",
+   "summary": "Mange undommar samla seg i kyrkja i Ålesund nyttårsaften, for å minnast den 16 år gamle guten som mista livet på Strandafjellet onsdag.",
    "img": "",
-   "date": "2026-12-31T10:57:56+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Jenny evakuerer hestane før rakettane smell",
-   "source": "NRK",
-   "summary": "Mange dyr lèt seg skremme på nyttårsaftan. I Julsundet har det blitt ein tradisjon å sende Goliat og Prins til seters.",
-   "img": "",
-   "date": "2026-12-31T10:24:46+00:00"
+   "date": "2026-12-31T10:24:01+00:00"
   }
  ]
 }
