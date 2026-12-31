@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-31T03:52:26.429041+00:00",
+ "updated": "2026-12-31T11:44:50.817915+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
  ],
  "items": [
+  {
+   "tag": "Oslo Børs",
+   "cls": "t-bors",
+   "weight": 3,
+   "title": "Subsea7 awarded contract extension offshore Türkiye",
+   "source": "Subsea 7 S.A.",
+   "summary": "Luxembourg - 31 December 2026 - Subsea 7 S.A. (Oslo Børs: SUBC, ADR: SUBCY) today announced the award of a sizeable(1) one-year extension to its subsea inspection, repair and maintenance (IRM) services contract in the Black Sea by Turkish Petroleum Offshore …",
+   "img": "",
+   "date": "2026-12-31T09:48:50.649Z"
+  },
   {
    "tag": "Oslo Børs",
    "cls": "t-bors",
@@ -126,6 +136,16 @@
    "date": "2026-12-11T17:11:38+00:00"
   },
   {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 2,
+   "title": "Saipem lands $3bn offshore deal in Africa",
+   "source": "Splash247",
+   "summary": "Italian offshore engineering and construction giant Saipem has landed a contract worth around $3bn in Sub-Saharan Africa from a company jointly controlled by compatriot energy major Eni. The Milan-listed contractor has received a limited notice to proceed cove",
+   "img": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker.jpg",
+   "date": "2026-12-31T10:00:00+00:00"
+  },
+  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 2,
@@ -134,16 +154,6 @@
    "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to t",
    "img": "https://splash247.com/wp-content/uploads/2026/12/Asgard-B-Aker-Solutions.jpg",
    "date": "2026-12-29T16:32:44+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 2,
-   "title": "TGS bags fresh West African seismic work",
-   "source": "Splash247",
-   "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry ou",
-   "img": "https://splash247.com/wp-content/uploads/2024/07/TGS-OBN-1.jpg",
-   "date": "2026-12-29T16:30:11+00:00"
   },
   {
    "tag": "Offshore · Norden",
@@ -179,16 +189,6 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "25 students complete Subsea Engineering Program in Namibia",
-   "source": "TechnipFMC plc",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-25T08:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Nearly 60 Mt/y of LNG Sanctioned in 2026 as Project Moves Ahead Offshore Nigeria",
    "source": "Natural Gas Intelligence",
    "summary": "",
@@ -216,14 +216,24 @@
    "date": "2026-12-27T23:34:40+00:00"
   },
   {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
-   "title": "OceanAlpha’s L42 USV Advances Uncrewed Hydrographic Surveying in African Waters",
-   "source": "Offshore Engineer Magazine",
-   "summary": "",
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Store skader etter brann i tomannsbolig",
+   "source": "NRK Trøndelag",
+   "summary": "Det brøt ut brann i en tomannsbolig på Havstein i Trondheim torsdag morgen.",
    "img": "",
-   "date": "2026-12-24T10:47:52+00:00"
+   "date": "2026-12-31T07:56:15+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Her tar bilen fyr – skader for fem millioner",
+   "source": "NRK Trøndelag",
+   "summary": "En elbil tok fyr hos en bilforhandler i Trondheim natt til torsdag. Totalt ni biler ble utbrent.",
+   "img": "",
+   "date": "2026-12-31T00:16:30+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -246,54 +256,44 @@
    "date": "2026-12-30T06:52:07+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Store skader på bolig i Rørvik etter brann – huseier var ikke hjemme",
-   "source": "NRK Trøndelag",
-   "summary": "Røykdykkere ble sendt inn i huset.",
+   "title": "Warholm «tvingast» til å gjere endringar: – Leif har masa på meg i mange år",
+   "source": "NRK",
+   "summary": "Karsten Warholm mista verdsrekorden og vann ikkje eit einaste løp mot rivalen i 2026. No har han planen klar for å slå tilbake.",
    "img": "",
-   "date": "2026-12-29T14:45:22+00:00"
+   "date": "2026-12-31T11:02:39+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Al Jazeera: TV-fotograf drept i Sudan",
+   "title": "Fullt snøkaos og kraftig vind kan stoppe Tour de Ski: – Sikkerhet er det viktigste",
    "source": "NRK",
-   "summary": "TV-fotografen Al-Tayeb Hassan er drept i et angrep i Sudan, melder nyhetskanalen Al Jazeera. Hassan ble drept i et droneangrep på et hotell i byen Gedaref, sørøst i Sudan, melder kanalen. Det har vært sammenstøt de siste dagene nær grensebyen Gallabat, melder ",
+   "summary": "Været i de franske alpene kan sette en stopper for Tour de Ski-åpningen fredag. Krisemøter avholdes på arenaen.",
    "img": "",
-   "date": "2026-12-31T01:45:15+00:00"
+   "date": "2026-12-31T11:02:17+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Biler brant ved bilforretning",
+   "title": "Desse endringane slår ut i lommeboka di i 2027",
    "source": "NRK",
-   "summary": "Nødetatene rykket ut etter at flere biler tok fyr utenfor en bilforretning på Flatåsen i Trondheim.",
+   "summary": "Nyttår betyr endringar i kvardagsøkonomien over heile landet. Her er sju ting som blir dyrare, sju ting som blir billigare – og sju ting som kan slå begge vegar.",
    "img": "",
-   "date": "2026-12-31T00:16:30+00:00"
+   "date": "2026-12-31T10:57:56+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
+   "title": "Jenny evakuerer hestane før rakettane smell",
    "source": "NRK",
-   "summary": "Mot Liverpool hadde Aston Villa full kontroll. Men noen sekunders hodemist fra Aston-Villa-stopperen ble til slutt skjebnesvangert.",
+   "summary": "Mange dyr lèt seg skremme på nyttårsaftan. I Julsundet har det blitt ein tradisjon å sende Goliat og Prins til seters.",
    "img": "",
-   "date": "2026-12-30T22:17:43+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Dovrebana open att",
-   "source": "NRK",
-   "summary": "Toglinja vart stengd mellom Lillehammer og Moelv. Feilen er no retta, opplyser Bane Nor seint onsdag kveld.",
-   "img": "",
-   "date": "2026-12-30T21:18:33+00:00"
+   "date": "2026-12-31T10:24:46+00:00"
   }
  ]
 }
