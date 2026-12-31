@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:32:57.450522+00:00",
+ "updated": "2026-12-31T03:52:26.429041+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -44,26 +44,6 @@
    "summary": "OSLO, Norway (28 December 2026) - TGS, a leading global provider of energy data and intelligence, is pleased to announce the award of an ocean bottom node (OBN) acquisition contract in West Africa.",
    "img": "",
    "date": "2026-12-28T06:00:01.534Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "NOL: New share capital registered",
-   "source": "Northern Ocean Ltd.",
-   "summary": "Reference is made to the stock exchange announcement made by Northern Ocean Ltd. (\"NOL\") on 18 December 2026 regarding the final results of a subsequent offering of 2,280,302 offer shares (the \"Offer Shares\") at a subscription price of NOK 6.50 per share (the …",
-   "img": "",
-   "date": "2026-12-23T11:40:26.338Z"
-  },
-  {
-   "tag": "Oslo Børs",
-   "cls": "t-bors",
-   "weight": 3,
-   "title": "Solstad Maritime ASA - Contract extension for CSV Normand Subsea",
-   "source": "Solstad Maritime ASA",
-   "summary": "Solstad Maritime ASA (\"SOMA\") is pleased to announce that Subsea7 has declared a 1-year option for Normand Subsea, extending the firm contract period until the end of 2028. The contract has two remaining 1-year options.",
-   "img": "",
-   "date": "2026-12-23T07:30:08.792Z"
   },
   {
    "tag": "Offshore · Globalt",
@@ -219,21 +199,21 @@
    "tag": "Offshore · Afrika",
    "cls": "t-afrika",
    "weight": 3,
-   "title": "BP advances deepwater exploration deal offshore Gabon",
-   "source": "Offshore Magazine",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-27T23:34:40+00:00"
-  },
-  {
-   "tag": "Offshore · Afrika",
-   "cls": "t-afrika",
-   "weight": 3,
    "title": "Saipem wins $3-billion Sub-Saharan Africa EPCI contract",
    "source": "World Oil",
    "summary": "",
    "img": "",
    "date": "2026-12-30T21:13:15+00:00"
+  },
+  {
+   "tag": "Offshore · Afrika",
+   "cls": "t-afrika",
+   "weight": 3,
+   "title": "BP advances deepwater exploration deal offshore Gabon",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-27T23:34:40+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -279,6 +259,26 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Al Jazeera: TV-fotograf drept i Sudan",
+   "source": "NRK",
+   "summary": "TV-fotografen Al-Tayeb Hassan er drept i et angrep i Sudan, melder nyhetskanalen Al Jazeera. Hassan ble drept i et droneangrep på et hotell i byen Gedaref, sørøst i Sudan, melder kanalen. Det har vært sammenstøt de siste dagene nær grensebyen Gallabat, melder ",
+   "img": "",
+   "date": "2026-12-31T01:45:15+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Biler brant ved bilforretning",
+   "source": "NRK",
+   "summary": "Nødetatene rykket ut etter at flere biler tok fyr utenfor en bilforretning på Flatåsen i Trondheim.",
+   "img": "",
+   "date": "2026-12-31T00:16:30+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
    "source": "NRK",
    "summary": "Mot Liverpool hadde Aston Villa full kontroll. Men noen sekunders hodemist fra Aston-Villa-stopperen ble til slutt skjebnesvangert.",
@@ -294,26 +294,6 @@
    "summary": "Toglinja vart stengd mellom Lillehammer og Moelv. Feilen er no retta, opplyser Bane Nor seint onsdag kveld.",
    "img": "",
    "date": "2026-12-30T21:18:33+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Fikk oppdrettsanlegg til jul: – En stor sorg",
-   "source": "NRK",
-   "summary": "Få oppdrettsklager fører fram. Mens Ingjerd Sigmundstad Nicolaysen fremdeles venter på svar, fikk hun ny utsikt fra barndomshjemmet.",
-   "img": "",
-   "date": "2026-12-30T21:20:58+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
-   "source": "NRK",
-   "summary": "Det er stengt for togtrafikk mellom Moelv og Lillehammer som følge av en feil på sporet. Det skriver Bane Nor litt over halv ti onsdag kveld. En ny oppdatering om situasjonen er ventet om en time. Feilen kan påvirke linje F6 mellom Oslo og Trondheim, samt RE10",
-   "img": "",
-   "date": "2026-12-30T21:15:33+00:00"
   }
  ]
 }
