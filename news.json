@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:25:50.655072+00:00",
+ "updated": "2027-01-01T07:24:05.697043+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -186,16 +186,6 @@
    "date": "2026-12-28T19:37:25+00:00"
   },
   {
-   "tag": "Offshore · Globalt",
-   "cls": "t-global",
-   "weight": 2,
-   "title": "Finder Awards SLB OneSubsea EPC Contract For KTJ Subsea Production System",
-   "source": "Ocean News & Technology",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-28T15:27:46+00:00"
-  },
-  {
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
@@ -204,6 +194,16 @@
    "summary": "",
    "img": "",
    "date": "2026-12-25T08:00:00+00:00"
+  },
+  {
+   "tag": "Offshore · Norden",
+   "cls": "t-norden",
+   "weight": 3,
+   "title": "Bacalhau: Offshore Project unites Schlumberger and Equinor",
+   "source": "Energynews.pro",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-28T19:34:00+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -269,41 +269,41 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "No kan du stemme på årets idrettsnamn i Noreg",
+   "source": "NRK",
+   "summary": "21 kandidatar, kven er din favoritt?",
+   "img": "",
+   "date": "2027-01-01T05:00:00+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Trump: Fikk opplysninger om at Mar-a-Lago kunne være mål for droner",
+   "source": "NRK",
+   "summary": "Donald Trump fikk opplysninger fra israelsk etterretning om at cubanske droner kunne sendes mot Mar-a-Lago. Det sier den amerikanske presidenten i et intervju med NBC News. Mar-a-Lago er Trumps private residens i Palm Beach i Florida. – Det er ikke farlig så l",
+   "img": "",
+   "date": "2027-01-01T04:36:25+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Politiet: Person skal ha blitt knivstukket i Vadsø",
+   "source": "NRK",
+   "summary": "En person skal natt til fredag ha blitt knivstukket i Vadsø, opplyser Finnmark politidistrikt. – Politiet er kommet over en person som skal være utsatt for vold ved knivstikking, skriver operasjonsleder Jan Arne Pettersen i politiloggen. Ifølge politiet skal p",
+   "img": "",
+   "date": "2027-01-01T01:44:36+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
    "source": "NRK",
    "summary": "En gutt i tenårene er alvorlig skadet etter en ulykke i Flesberg i Buskerud, opplyser Sør-Øst politidistrikt. Gutten skal ha blitt påkjørt av en beltevogn. – Det blir beskrevet som alvorlig personskade, og han er nå ivaretatt av helsevesenet og hentet av lufta",
    "img": "",
    "date": "2026-12-31T22:27:33+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Her «regner» fellesfyrverkeriet i Bodø over publikum: – Kom i sinnssyk fart",
-   "source": "NRK",
-   "summary": "– Det har nok har vært en produksjonsfeil i luftbomben, sier selskapet som står bak.",
-   "img": "",
-   "date": "2026-12-31T19:37:07+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Kontroll på kraftig bilbrann i Drammen",
-   "source": "NRK",
-   "summary": "Torsdag kveld sto flere biler i brann i en parkeringskjeller i Drammen. Like over klokken 20.00 skriver politiet at det ikke er spredningsfare til andre biler eller bygg. Det smalt kraftig fra brannen, ifølge politiet. De ba folk holde seg unna området.",
-   "img": "",
-   "date": "2026-12-31T18:55:48+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Nyttårstale om takksemd",
-   "source": "NRK",
-   "summary": "Kong Haakon VIII held sin første nyttårstale som konge. Kongen skildrar eit krevjande år, men fokuserer på dei gode stundene.",
-   "img": "",
-   "date": "2026-12-31T18:31:52+00:00"
   }
  ]
 }
