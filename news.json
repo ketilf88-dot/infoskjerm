@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:02:27.259850+00:00",
+ "updated": "2027-01-01T00:25:50.655072+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -269,9 +269,29 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kraftig bilbrann i parkeringskjeller i Drammen: – Smeller kraftig",
+   "title": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
    "source": "NRK",
-   "summary": "Det brenner i en parkeringskjeller i Drammen. Det skal være snakk om brann i flere biler. Det smeller kraftig fra brannen, ifølge politiet. De ber folk holde seg unna området. – En del ungdommer kom løpende ut av parkeringskjelleren i det brannen startet. En e",
+   "summary": "En gutt i tenårene er alvorlig skadet etter en ulykke i Flesberg i Buskerud, opplyser Sør-Øst politidistrikt. Gutten skal ha blitt påkjørt av en beltevogn. – Det blir beskrevet som alvorlig personskade, og han er nå ivaretatt av helsevesenet og hentet av lufta",
+   "img": "",
+   "date": "2026-12-31T22:27:33+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Her «regner» fellesfyrverkeriet i Bodø over publikum: – Kom i sinnssyk fart",
+   "source": "NRK",
+   "summary": "– Det har nok har vært en produksjonsfeil i luftbomben, sier selskapet som står bak.",
+   "img": "",
+   "date": "2026-12-31T19:37:07+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "Kontroll på kraftig bilbrann i Drammen",
+   "source": "NRK",
+   "summary": "Torsdag kveld sto flere biler i brann i en parkeringskjeller i Drammen. Like over klokken 20.00 skriver politiet at det ikke er spredningsfare til andre biler eller bygg. Det smalt kraftig fra brannen, ifølge politiet. De ba folk holde seg unna området.",
    "img": "",
    "date": "2026-12-31T18:55:48+00:00"
   },
@@ -284,26 +304,6 @@
    "summary": "Kong Haakon VIII held sin første nyttårstale som konge. Kongen skildrar eit krevjande år, men fokuserer på dei gode stundene.",
    "img": "",
    "date": "2026-12-31T18:31:52+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Alt for kongen",
-   "source": "NRK",
-   "summary": "Hans Majestet Kongens Garde har vært kongehusets livgarde i 170 år. I år fikk soldatene bruk for alt de har lært.",
-   "img": "",
-   "date": "2026-12-31T17:36:23+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "– Det pregar et heilt lokalsamfunn",
-   "source": "NRK",
-   "summary": "Mange undommar samla seg i kyrkja i Ålesund nyttårsaften, for å minnast den 16 år gamle guten som mista livet på Strandafjellet onsdag.",
-   "img": "",
-   "date": "2026-12-31T10:24:01+00:00"
   }
  ]
 }
