@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:24:05.697043+00:00",
+ "updated": "2027-01-01T15:56:27.570023+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -189,21 +189,21 @@
    "tag": "Offshore · Norden",
    "cls": "t-norden",
    "weight": 3,
-   "title": "North Sea - Fishing, Shipping, Oil",
-   "source": "Britannica",
-   "summary": "",
-   "img": "",
-   "date": "2026-12-25T08:00:00+00:00"
-  },
-  {
-   "tag": "Offshore · Norden",
-   "cls": "t-norden",
-   "weight": 3,
    "title": "Bacalhau: Offshore Project unites Schlumberger and Equinor",
    "source": "Energynews.pro",
    "summary": "",
    "img": "",
    "date": "2026-12-28T19:34:00+00:00"
+  },
+  {
+   "tag": "Offshore · Globalt",
+   "cls": "t-global",
+   "weight": 2,
+   "title": "Aikido Technologies to deploy floating data center powered by offshore wind",
+   "source": "Offshore Magazine",
+   "summary": "",
+   "img": "",
+   "date": "2026-12-30T02:05:31+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -229,6 +229,26 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Nyttårsbarnet født klokken 00.01",
+   "source": "NRK Trøndelag",
+   "summary": "Årets første verdensborger kom til verden på St. Olavs i Trondheim med minst mulig margin. Det samme gjorde jordmoren hans for 32 år siden.",
+   "img": "",
+   "date": "2027-01-01T10:22:10+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Hektisk nyttårsnatt for politiet: – Ein del har nok ikkje hatt den beste starten på 2027",
+   "source": "NRK Trøndelag",
+   "summary": "Politiet har hatt meir enn nok å gjera i natt.",
+   "img": "",
+   "date": "2027-01-01T09:28:22+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Disse sakene preget nyhetsbildet i Trøndelag i 2026",
    "source": "NRK Trøndelag",
    "summary": "To brannmenn mistet livet i brannen i Verdal, kong Harald gikk bort, Rosenborg fikk nye trenere, Norge tok OL-gull, og Åge Aleksandersen ble hedret med en kongelig utmerkelse. Dette er noen av sakene som preget året.",
@@ -246,64 +266,44 @@
    "date": "2026-12-31T14:26:48+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Store skader etter brann i tomannsbolig",
-   "source": "NRK Trøndelag",
-   "summary": "Det brøt ut brann i en tomannsbolig på Havstein i Trondheim torsdag morgen.",
+   "title": "Må dele garderobe med kvinnene: – Arrangørfeil",
+   "source": "NRK",
+   "summary": "I hoppuka må herrene og kvinnene dele garderobe. Det skaper utfordringer.",
    "img": "",
-   "date": "2026-12-31T07:56:15+00:00"
-  },
-  {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
-   "weight": 1,
-   "title": "Her tar bilen fyr – skader for fem millioner",
-   "source": "NRK Trøndelag",
-   "summary": "En elbil tok fyr hos en bilforhandler i Trondheim natt til torsdag. Totalt ni biler ble utbrent.",
-   "img": "",
-   "date": "2026-12-31T00:16:30+00:00"
+   "date": "2027-01-01T13:11:57+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "No kan du stemme på årets idrettsnamn i Noreg",
+   "title": "Ti år gamle Farez rydder opp etter nyttårsaften",
    "source": "NRK",
-   "summary": "21 kandidatar, kven er din favoritt?",
+   "summary": "Mens andre sover ut bakrusen, rydder det lille trossamfunnet søppel i hele Norge.",
    "img": "",
-   "date": "2027-01-01T05:00:00+00:00"
+   "date": "2027-01-01T12:43:25+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Trump: Fikk opplysninger om at Mar-a-Lago kunne være mål for droner",
+   "title": "Så mye romsøppel svevet over Norge på nyttårsaften",
    "source": "NRK",
-   "summary": "Donald Trump fikk opplysninger fra israelsk etterretning om at cubanske droner kunne sendes mot Mar-a-Lago. Det sier den amerikanske presidenten i et intervju med NBC News. Mar-a-Lago er Trumps private residens i Palm Beach i Florida. – Det er ikke farlig så l",
+   "summary": "NRK har kartlagt verdensrommets avfall, langt over fyrverkeriet.",
    "img": "",
-   "date": "2027-01-01T04:36:25+00:00"
+   "date": "2027-01-01T12:17:50+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Politiet: Person skal ha blitt knivstukket i Vadsø",
+   "title": "To drept av fyrverkeri i Tyskland",
    "source": "NRK",
-   "summary": "En person skal natt til fredag ha blitt knivstukket i Vadsø, opplyser Finnmark politidistrikt. – Politiet er kommet over en person som skal være utsatt for vold ved knivstikking, skriver operasjonsleder Jan Arne Pettersen i politiloggen. Ifølge politiet skal p",
+   "summary": "To personer mistet livet i fyrverkeriulykker i Tyskland i natt. Det har satt fyr på forbudsdebatten.",
    "img": "",
-   "date": "2027-01-01T01:44:36+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
-   "source": "NRK",
-   "summary": "En gutt i tenårene er alvorlig skadet etter en ulykke i Flesberg i Buskerud, opplyser Sør-Øst politidistrikt. Gutten skal ha blitt påkjørt av en beltevogn. – Det blir beskrevet som alvorlig personskade, og han er nå ivaretatt av helsevesenet og hentet av lufta",
-   "img": "",
-   "date": "2026-12-31T22:27:33+00:00"
+   "date": "2027-01-01T11:41:56+00:00"
   }
  ]
 }
