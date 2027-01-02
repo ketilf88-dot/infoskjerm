@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:19:54.011021+00:00",
+ "updated": "2027-01-02T09:25:34.587579+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -229,6 +229,16 @@
    "tag": "Trøndelag",
    "cls": "t-trond",
    "weight": 1,
+   "title": "Bilbrann i Levanger i natt: – Kjente at det begynte å lukte svidd da han køyrde",
+   "source": "NRK Trøndelag",
+   "summary": "Sjåføren og passasjeren kom seg ut av bilen utan å bli skadd.",
+   "img": "",
+   "date": "2027-01-02T07:32:25+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
    "title": "Nyttårsbarnet født klokken 00.01",
    "source": "NRK Trøndelag",
    "summary": "Årets første verdensborger kom til verden på St. Olavs i Trondheim med minst mulig margin. Det samme gjorde jordmoren hans for 32 år siden.",
@@ -256,44 +266,44 @@
    "date": "2026-12-31T15:21:06+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Mann flydd til sykehus etter snøskuterulykke i Røros",
-   "source": "NRK Trøndelag",
-   "summary": "Ulykken skjedde i 14-tiden på nyttårsaften.",
+   "title": "USAs ambassade i Saudi-Arabia i brann etter angrep",
+   "source": "NRK",
+   "summary": "USAs ambassade i Saudi-Arabias hovedstad Riyadh er rammet av droner, opplyser vestlige diplomater til nyhetsbyrået AFP. Ambassaden står i brann etter at den er truffet minst to ganger, ifølge SVT. Samtidig melder det irakiske militæret at USAs ambassade i Bagd",
    "img": "",
-   "date": "2026-12-31T14:26:48+00:00"
+   "date": "2027-01-02T07:58:44+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Israel: Iran har skutt missiler mot Israel",
+   "title": "Kvinne angripen med kniv på Jessheim",
    "source": "NRK",
-   "summary": "Iran har skutt missiler mot Israel, ifølge det israelske miliæret. Det melder nyhetsbyrået AFP. Både USA og Israel bekrefter at de har gått til angrep på Iran natt til lørdag.",
+   "summary": "Ei tjukk jakke skal ha hindra at ho blei fysisk skadd, ifølgje politiet.",
    "img": "",
-   "date": "2027-01-01T23:57:03+00:00"
+   "date": "2027-01-02T08:03:49+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "AFP: Eksplosjoner i Teheran",
+   "title": "Trump sier Irans øverste leder var mål for angrepet natt til lørdag",
    "source": "NRK",
-   "summary": "Det er hørt eksplosjoner i Irans hovedstad Teheran. Det melder en journalist fra AFP. Også statskontrollerte medier i Iran melder om eksplosjoner i den iranske hovedstaden. I tillegg er det meldt om eksplosjoner i byen Mashhad nordøst i Iran.",
+   "summary": "USAs president sier til New York Times at ett av målene for angrepet mot Iran natt til lørdag var et møte der landets øverste leder skulle delta. Irans øverste leder er Mojtaba Khamenei. Khamenei ble utpekt som ny leder i Iran i mars i fjor. I tillegg til Kham",
    "img": "",
-   "date": "2027-01-01T22:45:51+00:00"
+   "date": "2027-01-02T03:48:00+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Frankrike: Kopiar av 70.000 ID-kort kan vera på avvegar",
+   "title": "Iranske medier: Iransk sjefforhandler er drept",
    "source": "NRK",
-   "summary": "Fire cyberåtak har råka Frankrike på få dagar. Styresmaktene trur same aktør som står bak dei alle.",
+   "summary": "Flere iranske medier, inkludert Mehr, Tasnim og Rajanews melder at den iranske sjefforhandleren Ali Bagheri Kani er død. Kani var også visegeneralsekretær i Irans øverste nasjonale sikkerhetsråd. Mellom 2021 og 2024 var han viseutenriksminister for politiske s",
    "img": "",
-   "date": "2027-01-01T21:36:03+00:00"
+   "date": "2027-01-02T04:15:03+00:00"
   }
  ]
 }
