@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:25:34.587579+00:00",
+ "updated": "2027-01-02T16:28:31.959469+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -199,11 +199,11 @@
    "tag": "Offshore · Globalt",
    "cls": "t-global",
    "weight": 2,
-   "title": "Aikido Technologies to deploy floating data center powered by offshore wind",
-   "source": "Offshore Magazine",
+   "title": "Oil, gas, and LNG players line up seven upcoming FIDs for 2027",
+   "source": "Offshore Energy",
    "summary": "",
    "img": "",
-   "date": "2026-12-30T02:05:31+00:00"
+   "date": "2027-01-01T13:00:00+00:00"
   },
   {
    "tag": "Offshore · Afrika",
@@ -223,7 +223,17 @@
    "source": "Offshore Magazine",
    "summary": "",
    "img": "",
-   "date": "2026-12-27T23:34:40+00:00"
+   "date": "2026-12-27T23:35:17+00:00"
+  },
+  {
+   "tag": "Trøndelag",
+   "cls": "t-trond",
+   "weight": 1,
+   "title": "Rosenborg henter keeper",
+   "source": "NRK Trøndelag",
+   "summary": "23-år gamle Leander Øy er klar for klubben.",
+   "img": "",
+   "date": "2027-01-02T11:52:58+00:00"
   },
   {
    "tag": "Trøndelag",
@@ -256,54 +266,44 @@
    "date": "2027-01-01T09:28:22+00:00"
   },
   {
-   "tag": "Trøndelag",
-   "cls": "t-trond",
+   "tag": "Norge",
+   "cls": "t-norge",
    "weight": 1,
-   "title": "Disse sakene preget nyhetsbildet i Trøndelag i 2026",
-   "source": "NRK Trøndelag",
-   "summary": "To brannmenn mistet livet i brannen i Verdal, kong Harald gikk bort, Rosenborg fikk nye trenere, Norge tok OL-gull, og Åge Aleksandersen ble hedret med en kongelig utmerkelse. Dette er noen av sakene som preget året.",
+   "title": "USA hevder Iran planla angrep med narkotisk stoff",
+   "source": "NRK",
+   "summary": "Donald Trump hevder Iran planla å gjennomføre et angrep med kjemiske våpen. Han hevder det er snakk om fentanyl.",
    "img": "",
-   "date": "2026-12-31T15:21:06+00:00"
+   "date": "2027-01-02T14:40:57+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "USAs ambassade i Saudi-Arabia i brann etter angrep",
+   "title": "Full kollaps med snø i våpenet: – Visste ikke hva jeg skulle gjøre",
    "source": "NRK",
-   "summary": "USAs ambassade i Saudi-Arabias hovedstad Riyadh er rammet av droner, opplyser vestlige diplomater til nyhetsbyrået AFP. Ambassaden står i brann etter at den er truffet minst to ganger, ifølge SVT. Samtidig melder det irakiske militæret at USAs ambassade i Bagd",
+   "summary": "Maren Kirkeeidet skulle skyte laget tilbake på pallen. Et mageplask utenfor løypa ødela alt.",
    "img": "",
-   "date": "2027-01-02T07:58:44+00:00"
+   "date": "2027-01-02T14:22:17+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Kvinne angripen med kniv på Jessheim",
+   "title": "Brøt Uniteds seiersrekke – trekkes fram som tittelutfordrer",
    "source": "NRK",
-   "summary": "Ei tjukk jakke skal ha hindra at ho blei fysisk skadd, ifølgje politiet.",
+   "summary": "Målene rant inn da Manchester United gjestet Brighton. Nå brukes det store ord om hjemmelaget.",
    "img": "",
-   "date": "2027-01-02T08:03:49+00:00"
+   "date": "2027-01-02T14:24:05+00:00"
   },
   {
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
-   "title": "Trump sier Irans øverste leder var mål for angrepet natt til lørdag",
+   "title": "Trump vil fortsette krigen mot Iran",
    "source": "NRK",
-   "summary": "USAs president sier til New York Times at ett av målene for angrepet mot Iran natt til lørdag var et møte der landets øverste leder skulle delta. Irans øverste leder er Mojtaba Khamenei. Khamenei ble utpekt som ny leder i Iran i mars i fjor. I tillegg til Kham",
+   "summary": "USAs president Donald Trump sier krigen mot Iran vil fortsette slik at USA kan erklære seier.",
    "img": "",
-   "date": "2027-01-02T03:48:00+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Iranske medier: Iransk sjefforhandler er drept",
-   "source": "NRK",
-   "summary": "Flere iranske medier, inkludert Mehr, Tasnim og Rajanews melder at den iranske sjefforhandleren Ali Bagheri Kani er død. Kani var også visegeneralsekretær i Irans øverste nasjonale sikkerhetsråd. Mellom 2021 og 2024 var han viseutenriksminister for politiske s",
-   "img": "",
-   "date": "2027-01-02T04:15:03+00:00"
+   "date": "2027-01-02T14:22:20+00:00"
   }
  ]
 }
