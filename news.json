@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:55:08.679591+00:00",
+ "updated": "2027-01-02T02:19:54.011021+00:00",
  "sources": 8,
  "failed": [
   "Offshore Energy"
@@ -269,41 +269,31 @@
    "tag": "Norge",
    "cls": "t-norge",
    "weight": 1,
+   "title": "Israel: Iran har skutt missiler mot Israel",
+   "source": "NRK",
+   "summary": "Iran har skutt missiler mot Israel, ifølge det israelske miliæret. Det melder nyhetsbyrået AFP. Både USA og Israel bekrefter at de har gått til angrep på Iran natt til lørdag.",
+   "img": "",
+   "date": "2027-01-01T23:57:03+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
+   "title": "AFP: Eksplosjoner i Teheran",
+   "source": "NRK",
+   "summary": "Det er hørt eksplosjoner i Irans hovedstad Teheran. Det melder en journalist fra AFP. Også statskontrollerte medier i Iran melder om eksplosjoner i den iranske hovedstaden. I tillegg er det meldt om eksplosjoner i byen Mashhad nordøst i Iran.",
+   "img": "",
+   "date": "2027-01-01T22:45:51+00:00"
+  },
+  {
+   "tag": "Norge",
+   "cls": "t-norge",
+   "weight": 1,
    "title": "Frankrike: Kopiar av 70.000 ID-kort kan vera på avvegar",
    "source": "NRK",
    "summary": "Fire cyberåtak har råka Frankrike på få dagar. Styresmaktene trur same aktør som står bak dei alle.",
    "img": "",
    "date": "2027-01-01T21:36:03+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Gucci-eier kasserte 157.000 vesker og andre lærprodukter i 2025",
-   "source": "NRK",
-   "summary": "En ny EU-lov slår ned på praksisen, og pålegger samtidig selskapene å oppgi hvor mye de kaster og hvorfor.",
-   "img": "",
-   "date": "2027-01-01T21:37:16+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Støre skroter «eldrebølgen»: – Jeg vil heller kalle det «eldrekraften»",
-   "source": "NRK",
-   "summary": "I fjor var demokrati det viktigste i statsministerens nyttårstale. Denne gangen lå fokuset på det norske helsevesenet.",
-   "img": "",
-   "date": "2027-01-01T18:21:18+00:00"
-  },
-  {
-   "tag": "Norge",
-   "cls": "t-norge",
-   "weight": 1,
-   "title": "Redningsaksjon på Voss: Far og sønn reddet ned fra fjellet",
-   "source": "NRK",
-   "summary": "Et redningshelikopter hentet to personer ned fra bratt terreng under fjellet Lønahorgi i Bavallen på Voss. De to er kalde, men uskadde.",
-   "img": "",
-   "date": "2027-01-01T18:04:25+00:00"
   }
  ]
 }
